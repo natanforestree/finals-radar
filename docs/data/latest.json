@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T17:40:30Z",
+ "generatedAt": "2026-11-28T17:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-28T17:35:32Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 31,
  "allActive": 342,
  "rubyShare": 0.0906,
- "steamPlayers": 14039,
+ "steamPlayers": 14082,
  "rubyCutoff": 50821,
  "grinding": [
   {
@@ -163,7 +163,7 @@
    "delta": -75,
    "rankScore": 54430,
    "club": "XIMRZ",
-   "twitch": "biggiz_qc"
+   "twitch": null
   },
   {
    "rank": 260,
@@ -264,35 +264,32 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-28T17:40:30Z",
-  "totalStreams": 166,
+  "checkedAt": "2026-11-28T17:50:31Z",
+  "totalStreams": 171,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "(TGM Drops) DAY 2 IRL WATCH ALONG & FUN",
-    "viewers": 74,
+    "viewers": 73,
     "startedAt": "2026-11-28T11:38:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
     "name": "perzzonTTV#5485",
     "rankScore": 68659,
     "matchedBy": "name"
-   },
-   {
-    "login": "biggiz_qc",
-    "displayName": "biggiz_qc",
-    "title": "FNLS GRIND QC",
-    "viewers": 2,
-    "startedAt": "2026-11-28T15:06:12Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_biggiz_qc-{width}x{height}.jpg",
-    "rank": 246,
-    "name": "Biggiz_QC#0629",
-    "rankScore": 54430,
-    "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
+    "viewers": 1,
+    "startedAt": "2026-11-28T17:45:14Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

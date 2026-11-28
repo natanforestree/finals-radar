@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T16:10:30Z",
+ "generatedAt": "2026-11-28T16:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-28T16:03:46Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 43,
  "allActive": 324,
  "rubyShare": 0.1327,
- "steamPlayers": 12425,
+ "steamPlayers": 12549,
  "rubyCutoff": 50827,
  "grinding": [
   {
@@ -203,7 +203,7 @@
    "delta": -179,
    "rankScore": 54948,
    "club": "GOONU",
-   "twitch": "antiparty"
+   "twitch": null
   },
   {
    "rank": 221,
@@ -360,31 +360,19 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-28T16:10:30Z",
-  "totalStreams": 138,
+  "checkedAt": "2026-11-28T16:20:31Z",
+  "totalStreams": 130,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "(TGM Drops) DAY 2 IRL WATCH ALONG & FUN",
-    "viewers": 73,
+    "viewers": 81,
     "startedAt": "2026-11-28T11:38:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
     "name": "perzzonTTV#5485",
     "rankScore": 68659,
-    "matchedBy": "name"
-   },
-   {
-    "login": "antiparty",
-    "displayName": "Antiparty",
-    "title": "[DROPS] RANKED - !FinalsRS !yt !discord",
-    "viewers": 19,
-    "startedAt": "2026-11-28T11:21:44Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
-    "rank": 220,
-    "name": "Antiparty#0866",
-    "rankScore": 54948,
     "matchedBy": "name"
    },
    {

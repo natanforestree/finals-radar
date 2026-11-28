@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-28T22:20:30Z",
+ "generatedAt": "2026-11-28T22:30:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-28T22:03:54Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 53,
  "allActive": 437,
  "rubyShare": 0.1213,
- "steamPlayers": 15849,
+ "steamPlayers": 15708,
  "rubyCutoff": 50913,
  "grinding": [
   {
@@ -107,7 +107,7 @@
    "delta": 123,
    "rankScore": 60006,
    "club": "AIMRZ",
-   "twitch": null
+   "twitch": "sushxy"
   },
   {
    "rank": 81,
@@ -440,14 +440,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-28T22:20:30Z",
-  "totalStreams": 203,
+  "checkedAt": "2026-11-28T22:30:31Z",
+  "totalStreams": 222,
   "rubyLive": [
    {
     "login": "jumparau",
     "displayName": "jumparau",
     "title": "[Drops] Top 20 ruby- !res !sens !mouse !size",
-    "viewers": 23,
+    "viewers": 26,
     "startedAt": "2026-11-28T20:01:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jumparau-{width}x{height}.jpg",
     "rank": 17,
@@ -456,10 +456,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "sushxy",
+    "displayName": "Sushxy",
+    "title": "[Drops] Top 100 ranked (missing out on sweden sadly)  LFT",
+    "viewers": 2,
+    "startedAt": "2026-11-28T20:10:16Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sushxy-{width}x{height}.jpg",
+    "rank": 75,
+    "name": "Sushxy.TTV#9802",
+    "rankScore": 60006,
+    "matchedBy": "name"
+   },
+   {
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "Rusty Baby Deagles player",
-    "viewers": 16,
+    "viewers": 20,
     "startedAt": "2026-11-28T19:11:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 106,
@@ -509,9 +521,17 @@
     "login": "nervdurf",
     "displayName": "nervdurf",
     "title": "GOING to ruby",
-    "viewers": 4,
+    "viewers": 5,
     "startedAt": "2026-11-28T21:14:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nervdurf-{width}x{height}.jpg"
+   },
+   {
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
+    "viewers": 2,
+    "startedAt": "2026-11-28T17:45:14Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    },
    {
     "login": "fourevvr",
@@ -520,14 +540,6 @@
     "viewers": 1,
     "startedAt": "2026-11-28T19:34:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fourevvr-{width}x{height}.jpg"
-   },
-   {
-    "login": "lucas03gs",
-    "displayName": "lucas03gs",
-    "title": "Sabor Ruby?, TheFinals",
-    "viewers": 1,
-    "startedAt": "2026-11-28T17:45:14Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    }
   ]
  },

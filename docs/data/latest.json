@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T15:50:30Z",
+ "generatedAt": "2026-11-29T16:00:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-29T15:34:34Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 304,
  "rubyShare": 0.1118,
- "steamPlayers": 13088,
+ "steamPlayers": 13450,
  "rubyCutoff": 50971,
  "grinding": [
   {
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-29T15:50:30Z",
-  "totalStreams": 145,
+  "checkedAt": "2026-11-29T16:00:30Z",
+  "totalStreams": 149,
   "rubyLive": [
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 26,
+    "viewers": 24,
     "startedAt": "2026-11-29T06:53:17Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 97,
@@ -304,27 +304,27 @@
     "matchedBy": "name"
    },
    {
+    "login": "bobiduity",
+    "displayName": "bobiduity",
+    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
+    "viewers": 1,
+    "startedAt": "2026-11-29T15:46:01Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
+    "rank": 330,
+    "name": "bobiduity#2959",
+    "rankScore": 53149,
+    "matchedBy": "name"
+   },
+   {
     "login": "appoh",
     "displayName": "Appoh",
     "title": "TGM Dreamhack POV",
-    "viewers": 102,
+    "viewers": 95,
     "startedAt": "2026-11-29T15:39:55Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 340,
     "name": "Appoh#9173",
     "rankScore": 53070,
-    "matchedBy": "name"
-   },
-   {
-    "login": "sp4rtan_ttv",
-    "displayName": "sp4rtan_ttv",
-    "title": "Soloq Alt ranked > Main : Ruby | !sens !settings !pad",
-    "viewers": 3,
-    "startedAt": "2026-11-29T13:19:25Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sp4rtan_ttv-{width}x{height}.jpg",
-    "rank": 500,
-    "name": "SP4RTAN#6118",
-    "rankScore": 50971,
     "matchedBy": "name"
    }
   ],

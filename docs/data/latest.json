@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T02:50:30Z",
+ "generatedAt": "2026-11-29T03:00:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-29T02:38:31Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 35,
  "allActive": 349,
  "rubyShare": 0.1003,
- "steamPlayers": 12601,
+ "steamPlayers": 12637,
  "rubyCutoff": 50953,
  "grinding": [
   {
@@ -43,7 +43,7 @@
    "delta": 91,
    "rankScore": 60573,
    "club": "AIMRZ",
-   "twitch": null
+   "twitch": "sushxy"
   },
   {
    "rank": 104,
@@ -296,15 +296,36 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-29T02:50:30Z",
-  "totalStreams": 183,
-  "rubyLive": [],
+  "checkedAt": "2026-11-29T03:00:31Z",
+  "totalStreams": 179,
+  "rubyLive": [
+   {
+    "login": "sushxy",
+    "displayName": "Sushxy",
+    "title": "[Drops] Top 100 ranked (missing out on sweden sadly)  LFT",
+    "viewers": 2,
+    "startedAt": "2026-11-28T20:10:16Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sushxy-{width}x{height}.jpg",
+    "rank": 61,
+    "name": "Sushxy.TTV#9802",
+    "rankScore": 60573,
+    "matchedBy": "name"
+   }
+  ],
   "titleMentions": [
    {
     "login": "opportunehook9",
     "displayName": "OpportuneHook9",
     "title": "Diamond Player striving for Ruby",
-    "viewers": 2,
+    "viewers": 1,
+    "startedAt": "2026-11-29T02:43:36Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+   },
+   {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 1,
     "startedAt": "2026-11-29T02:43:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
@@ -312,17 +333,9 @@
     "login": "facethemo0",
     "displayName": "facethemo0",
     "title": "new season ruby grindf",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-11-29T02:04:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_facethemo0-{width}x{height}.jpg"
-   },
-   {
-    "login": "lucas03gs",
-    "displayName": "lucas03gs",
-    "title": "Sabor Ruby?, TheFinals",
-    "viewers": 1,
-    "startedAt": "2026-11-29T00:25:57Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    }
   ]
  },

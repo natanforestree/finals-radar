@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T18:20:31Z",
+ "generatedAt": "2026-11-29T18:30:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-29T18:09:51Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 421,
  "rubyShare": 0.0974,
- "steamPlayers": 15797,
+ "steamPlayers": 15958,
  "rubyCutoff": 51046,
  "grinding": [
   {
@@ -344,19 +344,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-29T18:20:31Z",
-  "totalStreams": 154,
+  "checkedAt": "2026-11-29T18:30:34Z",
+  "totalStreams": 156,
   "rubyLive": [
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 52,
+    "viewers": 51,
     "startedAt": "2026-11-29T06:53:17Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 91,
     "name": "Ilprune#5174",
     "rankScore": 59400,
+    "matchedBy": "name"
+   },
+   {
+    "login": "bobiduity",
+    "displayName": "bobiduity",
+    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
+    "viewers": 0,
+    "startedAt": "2026-11-29T18:24:49Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
+    "rank": 331,
+    "name": "bobiduity#2959",
+    "rankScore": 53149,
     "matchedBy": "name"
    }
   ],

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T03:20:31Z",
+ "generatedAt": "2026-11-29T03:30:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-29T03:13:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 322,
  "rubyShare": 0.1056,
- "steamPlayers": 12728,
+ "steamPlayers": 12782,
  "rubyCutoff": 50953,
  "grinding": [
   {
@@ -288,19 +288,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-29T03:20:31Z",
-  "totalStreams": 169,
+  "checkedAt": "2026-11-29T03:30:32Z",
+  "totalStreams": 180,
   "rubyLive": [
    {
     "login": "sushxy",
     "displayName": "Sushxy",
     "title": "[Drops] Top 50 ranked (missing out on sweden sadly)  LFT",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-11-28T20:10:16Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sushxy-{width}x{height}.jpg",
     "rank": 61,
     "name": "Sushxy.TTV#9802",
     "rankScore": 60573,
+    "matchedBy": "name"
+   },
+   {
+    "login": "bobiduity",
+    "displayName": "bobiduity",
+    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
+    "viewers": 0,
+    "startedAt": "2026-11-29T03:29:27Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
+    "rank": 352,
+    "name": "bobiduity#2959",
+    "rankScore": 52716,
     "matchedBy": "name"
    }
   ],
@@ -320,6 +332,22 @@
     "viewers": 1,
     "startedAt": "2026-11-29T00:25:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
+   },
+   {
+    "login": "sun7x3",
+    "displayName": "Sun7x3",
+    "title": "FINALS W/ Boots & Ruby !DROPS :] 11/28/26",
+    "viewers": 1,
+    "startedAt": "2026-11-29T03:19:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sun7x3-{width}x{height}.jpg"
+   },
+   {
+    "login": "facethemo0",
+    "displayName": "facethemo0",
+    "title": "new season ruby grindf",
+    "viewers": 0,
+    "startedAt": "2026-11-29T03:27:18Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_facethemo0-{width}x{height}.jpg"
    }
   ]
  },

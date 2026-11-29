@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-29T13:20:31Z",
+ "generatedAt": "2026-11-29T13:30:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-29T13:03:21Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 28,
  "allActive": 231,
  "rubyShare": 0.1212,
- "steamPlayers": 10618,
+ "steamPlayers": 10790,
  "rubyCutoff": 50953,
  "grinding": [
   {
@@ -240,14 +240,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-29T13:20:31Z",
-  "totalStreams": 133,
+  "checkedAt": "2026-11-29T13:30:32Z",
+  "totalStreams": 134,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "(TGM DROPSx999) FINAL DAY WATCH ALONG FROM DREAMHACK",
-    "viewers": 49,
+    "viewers": 40,
     "startedAt": "2026-11-29T10:02:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -271,7 +271,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "TGM Dreamhack POV",
-    "viewers": 28,
+    "viewers": 35,
     "startedAt": "2026-11-29T13:09:02Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 340,
@@ -294,20 +294,20 @@
   ],
   "titleMentions": [
    {
-    "login": "laiiird",
-    "displayName": "laiiird",
-    "title": "SOLOQ TO RUBY",
-    "viewers": 2,
-    "startedAt": "2026-11-29T12:32:42Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laiiird-{width}x{height}.jpg"
-   },
-   {
     "login": "sp4rtan_ttv",
     "displayName": "sp4rtan_ttv",
     "title": "Soloq Alt ranked > Main : Ruby | !sens !settings !pad",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-11-29T13:19:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sp4rtan_ttv-{width}x{height}.jpg"
+   },
+   {
+    "login": "laiiird",
+    "displayName": "laiiird",
+    "title": "SOLOQ TO RUBY",
+    "viewers": 1,
+    "startedAt": "2026-11-29T12:32:42Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_laiiird-{width}x{height}.jpg"
    }
   ]
  },

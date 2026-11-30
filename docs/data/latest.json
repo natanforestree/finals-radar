@@ -1,150 +1,139 @@
 {
- "generatedAt": "2026-11-30T12:40:31Z",
+ "generatedAt": "2026-11-30T12:50:36Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2026-11-30T12:09:16Z",
+ "leaderboardUpdatedAt": "2026-11-30T12:40:02Z",
  "window": {
-  "from": "2026-11-30T11:39:01Z",
-  "to": "2026-11-30T12:09:16Z",
-  "minutes": 30.3
+  "from": "2026-11-30T12:09:16Z",
+  "to": "2026-11-30T12:40:02Z",
+  "minutes": 30.8
  },
- "rubyActive": 15,
+ "rubyActive": 12,
  "allActive": 154,
- "rubyShare": 0.0974,
+ "rubyShare": 0.0779,
  "steamPlayers": 7135,
  "rubyCutoff": 51133,
  "grinding": [
   {
    "rank": 5,
    "name": "shaman#4170",
-   "delta": -58,
-   "rankScore": 66612,
+   "delta": -78,
+   "rankScore": 66534,
    "club": "ENVY",
    "twitch": null
   },
   {
-   "rank": 11,
-   "name": "Avion#8636",
-   "delta": 50,
-   "rankScore": 64317,
-   "club": "TF",
-   "twitch": null
-  },
-  {
-   "rank": 17,
+   "rank": 19,
    "name": "ryze#6212",
-   "delta": -106,
-   "rankScore": 63619,
+   "delta": -144,
+   "rankScore": 63475,
    "club": "WAIM",
    "twitch": null
   },
   {
-   "rank": 33,
+   "rank": 27,
    "name": "Shadow#0466",
-   "delta": 70,
-   "rankScore": 62417,
+   "delta": 68,
+   "rankScore": 62485,
    "club": "LIAR",
    "twitch": null
   },
   {
-   "rank": 66,
+   "rank": 69,
    "name": "CHIGO#1751",
-   "delta": -166,
-   "rankScore": 60756,
+   "delta": -225,
+   "rankScore": 60531,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 97,
-   "name": "SkreyDeen#2116",
-   "delta": 108,
-   "rankScore": 59355,
-   "club": "MORI",
+   "rank": 130,
+   "name": "BlackMamba#5962",
+   "delta": 127,
+   "rankScore": 58064,
+   "club": "G0LOD",
    "twitch": null
   },
   {
-   "rank": 107,
-   "name": "Toom#5976",
-   "delta": -164,
-   "rankScore": 59134,
-   "club": "00M",
-   "twitch": null
-  },
-  {
-   "rank": 122,
-   "name": "Ego#4999",
-   "delta": 121,
-   "rankScore": 58433,
-   "club": "TOP40",
-   "twitch": null
-  },
-  {
-   "rank": 237,
+   "rank": 224,
    "name": "CheemTain#0793",
-   "delta": 176,
-   "rankScore": 54984,
+   "delta": 174,
+   "rankScore": 55158,
    "club": "KNGZ",
    "twitch": null
   },
   {
-   "rank": 286,
-   "name": "FlyEXE#4499",
-   "delta": 192,
-   "rankScore": 54142,
-   "club": "HAKER",
+   "rank": 232,
+   "name": "Laki29#7307",
+   "delta": 75,
+   "rankScore": 55084,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 347,
+   "rank": 259,
+   "name": "MommyIssues#0456",
+   "delta": 183,
+   "rankScore": 54640,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 330,
    "name": "Lee#4449",
-   "delta": 213,
-   "rankScore": 53000,
+   "delta": 210,
+   "rankScore": 53210,
    "club": "3PROS",
    "twitch": null
   },
   {
-   "rank": 375,
-   "name": "Y_Ymoon_jf#6165",
-   "delta": -321,
-   "rankScore": 52594,
-   "club": "00M",
-   "twitch": null
-  },
-  {
-   "rank": 425,
-   "name": "XxiaOuO#5979",
-   "delta": -563,
-   "rankScore": 51959,
-   "club": "W2778",
-   "twitch": null
-  },
-  {
-   "rank": 468,
-   "name": "DomTheCoco#9582",
-   "delta": 246,
-   "rankScore": 51406,
-   "club": "MORI",
-   "twitch": null
-  },
-  {
-   "rank": 472,
-   "name": "mec#0490",
-   "delta": 246,
-   "rankScore": 51399,
+   "rank": 344,
+   "name": "IamBedman#2251",
+   "delta": 213,
+   "rankScore": 53048,
    "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 362,
+   "name": "alli#1120",
+   "delta": -53,
+   "rankScore": 52778,
+   "club": "AVOW",
+   "twitch": null
+  },
+  {
+   "rank": 419,
+   "name": "XxiaOuO#5979",
+   "delta": 82,
+   "rankScore": 52041,
+   "club": "W2778",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-30T12:40:31Z",
-  "totalStreams": 61,
-  "rubyLive": [],
+  "checkedAt": "2026-11-30T12:50:36Z",
+  "totalStreams": 60,
+  "rubyLive": [
+   {
+    "login": "skreydeen",
+    "displayName": "SkreyDeen",
+    "title": "Rusty Baby Deagles player + i'm cold",
+    "viewers": 2,
+    "startedAt": "2026-11-30T12:39:40Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
+    "rank": 97,
+    "name": "SkreyDeen#2116",
+    "rankScore": 59355,
+    "matchedBy": "name"
+   }
+  ],
   "titleMentions": [
    {
     "login": "readmyname_",
     "displayName": "ReadMyName_",
     "title": "FINALS clanker Ruby grind",
-    "viewers": 13,
+    "viewers": 15,
     "startedAt": "2026-11-30T10:40:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_readmyname_-{width}x{height}.jpg"
    },
@@ -152,7 +141,7 @@
     "login": "kilobitkit",
     "displayName": "KilobitKit",
     "title": "Temu Ruby Dagger",
-    "viewers": 12,
+    "viewers": 10,
     "startedAt": "2026-11-30T02:28:27Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kilobitkit-{width}x{height}.jpg"
    },
@@ -169,30 +158,30 @@
  "regions": {
   "ready": true,
   "placed": {
-   "ruby": 446,
-   "all": 5943
+   "ruby": 445,
+   "all": 5944
   },
   "rubyByRegion": {
    "am": 194,
-   "eu": 170,
+   "eu": 169,
    "ap": 82
   },
   "window": {
    "am": {
     "ruby": 4,
-    "all": 12
+    "all": 10
    },
    "eu": {
     "ruby": 4,
-    "all": 43
+    "all": 52
    },
    "ap": {
-    "ruby": 4,
-    "all": 47
+    "ruby": 1,
+    "all": 45
    },
    "unplaced": {
     "ruby": 3,
-    "all": 52
+    "all": 47
    }
   }
  },

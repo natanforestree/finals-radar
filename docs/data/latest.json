@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-30T05:10:35Z",
+ "generatedAt": "2026-11-30T05:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-11-30T05:03:07Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 32,
  "allActive": 295,
  "rubyShare": 0.1085,
- "steamPlayers": 10347,
+ "steamPlayers": 9933,
  "rubyCutoff": 51112,
  "grinding": [
   {
@@ -147,7 +147,7 @@
    "delta": 190,
    "rankScore": 54790,
    "club": "GOONU",
-   "twitch": "antiparty"
+   "twitch": null
   },
   {
    "rank": 257,
@@ -272,14 +272,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-11-30T05:10:35Z",
-  "totalStreams": 130,
+  "checkedAt": "2026-11-30T05:20:31Z",
+  "totalStreams": 127,
   "rubyLive": [
    {
     "login": "sushxy",
     "displayName": "Sushxy",
     "title": "[Drops] Top 50 ranked (missing out on sweden sadly)  LFT",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-11-30T03:13:33Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sushxy-{width}x{height}.jpg",
     "rank": 60,
@@ -288,10 +288,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "digcron",
+    "displayName": "digcron",
+    "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
+    "viewers": 39,
+    "startedAt": "2026-11-30T05:03:49Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
+    "rank": 82,
+    "name": "Digcron.TTV#3309",
+    "rankScore": 59935,
+    "matchedBy": "name"
+   },
+   {
     "login": "cueteepai",
     "displayName": "cueteepai",
     "title": "FASTEST HEAVY | DUO QUEUEING WITH APPLES",
-    "viewers": 23,
+    "viewers": 18,
     "startedAt": "2026-11-30T03:59:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
     "rank": 199,
@@ -300,22 +312,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "antiparty",
-    "displayName": "Antiparty",
-    "title": "[DROPS] ranked again // someone test my website :3",
-    "viewers": 37,
-    "startedAt": "2026-11-30T01:58:59Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
-    "rank": 248,
-    "name": "Antiparty#0866",
-    "rankScore": 54790,
-    "matchedBy": "name"
-   },
-   {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": ":DROPSx2 GET THEM:  !GIVEAWAY 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 68,
+    "viewers": 60,
     "startedAt": "2026-11-30T00:44:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 406,
@@ -326,12 +326,12 @@
   ],
   "titleMentions": [
    {
-    "login": "lucas03gs",
-    "displayName": "lucas03gs",
-    "title": "Sabor Ruby?, TheFinals",
-    "viewers": 3,
-    "startedAt": "2026-11-29T21:00:45Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
+    "login": "ymandalorian",
+    "displayName": "ymandalorian",
+    "title": "POWERSHIFT COMMUNITY lowkey OP, Ruby shifting with RecruitRyan [DROPS ON]",
+    "viewers": 4,
+    "startedAt": "2026-11-30T02:31:25Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ymandalorian-{width}x{height}.jpg"
    },
    {
     "login": "kilobitkit",
@@ -342,18 +342,18 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kilobitkit-{width}x{height}.jpg"
    },
    {
-    "login": "ymandalorian",
-    "displayName": "ymandalorian",
-    "title": "POWERSHIFT COMMUNITY lowkey OP, Ruby shifting with RecruitRyan [DROPS ON]",
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
     "viewers": 3,
-    "startedAt": "2026-11-30T02:31:25Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ymandalorian-{width}x{height}.jpg"
+    "startedAt": "2026-11-29T21:00:45Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    },
    {
     "login": "s3v3ri7y",
     "displayName": "S3V3Ri7Y",
     "title": "TGM '26 WAS BOOORING | TDM TOP 100 GRIND | DROPS ON!!",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-11-29T23:33:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_s3v3ri7y-{width}x{height}.jpg"
    },
@@ -369,9 +369,25 @@
     "login": "lordgrillcheese",
     "displayName": "LordGrillCheese",
     "title": "[drops]DIAMOND Riot Shield MAIN / Road to Ruby",
-    "viewers": 0,
+    "viewers": 1,
     "startedAt": "2026-11-30T04:13:49Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lordgrillcheese-{width}x{height}.jpg"
+   },
+   {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 0,
+    "startedAt": "2026-11-30T05:12:33Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+   },
+   {
+    "login": "bono001",
+    "displayName": "bono001",
+    "title": "top 250 cod top 500 the finlas",
+    "viewers": 0,
+    "startedAt": "2026-11-30T05:18:33Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bono001-{width}x{height}.jpg"
    }
   ]
  },

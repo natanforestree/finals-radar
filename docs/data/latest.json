@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T23:20:32Z",
+ "generatedAt": "2026-12-01T23:30:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-01T23:15:02Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 38,
  "allActive": 358,
  "rubyShare": 0.1061,
- "steamPlayers": 0,
+ "steamPlayers": 9825,
  "rubyCutoff": 51256,
  "grinding": [
   {
@@ -320,14 +320,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-01T23:20:32Z",
-  "totalStreams": 147,
+  "checkedAt": "2026-12-01T23:30:36Z",
+  "totalStreams": 156,
   "rubyLive": [
    {
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "finally home",
-    "viewers": 76,
+    "viewers": 77,
     "startedAt": "2026-12-01T20:28:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 80,
@@ -339,7 +339,7 @@
     "login": "matotm",
     "displayName": "MatoTM",
     "title": "Maybe My Stream Won't Crash Today",
-    "viewers": 14,
+    "viewers": 16,
     "startedAt": "2026-12-01T21:34:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_matotm-{width}x{height}.jpg",
     "rank": 466,
@@ -351,7 +351,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "Гоняем с Витьком Убивастой",
-    "viewers": 33,
+    "viewers": 28,
     "startedAt": "2026-12-01T21:59:29Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 477,
@@ -362,20 +362,36 @@
   ],
   "titleMentions": [
    {
+    "login": "ultrafizz_tv",
+    "displayName": "UltraFizz_TV",
+    "title": "solo ranked queue | ruby grind",
+    "viewers": 4,
+    "startedAt": "2026-12-01T22:11:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ultrafizz_tv-{width}x{height}.jpg"
+   },
+   {
+    "login": "fedor_tf",
+    "displayName": "fedor_tf",
+    "title": "chill gaming ((asmr glaspad sounds)ruby)",
+    "viewers": 4,
+    "startedAt": "2026-12-01T23:20:50Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_fedor_tf-{width}x{height}.jpg"
+   },
+   {
+    "login": "bl1nkzyyy",
+    "displayName": "Bl1nkzyyy",
+    "title": "| day 1 of ruby grind | passion and improvement is key | smile always :) | !t1pz",
+    "viewers": 4,
+    "startedAt": "2026-12-01T23:25:48Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bl1nkzyyy-{width}x{height}.jpg"
+   },
+   {
     "login": "tufi_legit",
     "displayName": "tufi_legit",
     "title": "ranked to ruby",
     "viewers": 3,
     "startedAt": "2026-12-01T20:58:14Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tufi_legit-{width}x{height}.jpg"
-   },
-   {
-    "login": "ultrafizz_tv",
-    "displayName": "UltraFizz_TV",
-    "title": "solo ranked queue | ruby grind",
-    "viewers": 2,
-    "startedAt": "2026-12-01T22:11:43Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ultrafizz_tv-{width}x{height}.jpg"
    }
   ]
  },

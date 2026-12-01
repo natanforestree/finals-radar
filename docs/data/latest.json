@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T11:40:32Z",
+ "generatedAt": "2026-12-01T11:50:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-01T11:38:10Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 21,
  "allActive": 152,
  "rubyShare": 0.1382,
- "steamPlayers": 6271,
+ "steamPlayers": 6388,
  "rubyCutoff": 51120,
  "grinding": [
   {
@@ -184,14 +184,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-01T11:40:32Z",
-  "totalStreams": 59,
+  "checkedAt": "2026-12-01T11:50:32Z",
+  "totalStreams": 64,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // Got The TGM Plague... !youtube !discord !coaching",
-    "viewers": 174,
+    "viewers": 179,
     "startedAt": "2026-12-01T08:04:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -203,7 +203,7 @@
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "Playing Ranked|TOP 50 RUBY",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-01T07:27:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 55,
@@ -215,7 +215,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby SOLO Q | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 78,
+    "viewers": 75,
     "startedAt": "2026-12-01T03:10:41Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 76,
@@ -224,7 +224,16 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "cas_tff",
+    "displayName": "cas_tff",
+    "title": "Ruby ranked",
+    "viewers": 1,
+    "startedAt": "2026-12-01T11:47:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cas_tff-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

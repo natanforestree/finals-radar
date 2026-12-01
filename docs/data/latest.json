@@ -1,146 +1,490 @@
 {
- "generatedAt": "2026-12-01T09:30:32Z",
+ "generatedAt": "2026-12-01T09:40:40Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2026-12-01T09:05:41Z",
+ "leaderboardUpdatedAt": "2026-12-01T09:36:19Z",
  "window": {
-  "from": "2026-12-01T08:35:03Z",
-  "to": "2026-12-01T09:05:41Z",
+  "from": "2026-12-01T09:05:41Z",
+  "to": "2026-12-01T09:36:19Z",
   "minutes": 30.6
  },
- "rubyActive": 14,
- "allActive": 156,
- "rubyShare": 0.0897,
- "steamPlayers": 5427,
- "rubyCutoff": 51192,
+ "rubyActive": 57,
+ "allActive": 578,
+ "rubyShare": 0.0986,
+ "steamPlayers": 5358,
+ "rubyCutoff": 51172,
  "grinding": [
+  {
+   "rank": 1,
+   "name": "perzzonTTV#5485",
+   "delta": 17,
+   "rankScore": 68676,
+   "club": "NF",
+   "twitch": "perzzon"
+  },
+  {
+   "rank": 9,
+   "name": "Avion#8636",
+   "delta": 87,
+   "rankScore": 64714,
+   "club": "TF",
+   "twitch": null
+  },
+  {
+   "rank": 27,
+   "name": "Shadow#0466",
+   "delta": 111,
+   "rankScore": 62704,
+   "club": "LIAR",
+   "twitch": null
+  },
+  {
+   "rank": 36,
+   "name": "Msj#5683",
+   "delta": 38,
+   "rankScore": 62322,
+   "club": "T0GGL",
+   "twitch": null
+  },
+  {
+   "rank": 39,
+   "name": "Papercutz99#0736",
+   "delta": 24,
+   "rankScore": 62228,
+   "club": "MORI",
+   "twitch": null
+  },
   {
    "rank": 58,
    "name": "Sly#1640",
    "delta": 81,
-   "rankScore": 61397,
+   "rankScore": 61478,
    "club": null,
    "twitch": "sly_mee"
   },
   {
-   "rank": 90,
-   "name": "TTVKNOT4LONG#3794",
-   "delta": -230,
-   "rankScore": 59752,
-   "club": "ALL",
+   "rank": 59,
+   "name": "CHIGO#1751",
+   "delta": 21,
+   "rankScore": 61307,
+   "club": "FYR",
    "twitch": null
   },
   {
-   "rank": 112,
+   "rank": 64,
+   "name": "fayky#0333",
+   "delta": 86,
+   "rankScore": 60965,
+   "club": "HAKER",
+   "twitch": null
+  },
+  {
+   "rank": 66,
+   "name": "GIANLU#2859",
+   "delta": 88,
+   "rankScore": 60866,
+   "club": "MORI",
+   "twitch": null
+  },
+  {
+   "rank": 68,
+   "name": "jax#6927",
+   "delta": -35,
+   "rankScore": 60837,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 74,
+   "name": "Tanny#7941",
+   "delta": 31,
+   "rankScore": 60525,
+   "club": "FYR",
+   "twitch": null
+  },
+  {
+   "rank": 75,
+   "name": "DixonMayas#6128",
+   "delta": -11,
+   "rankScore": 60495,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 79,
+   "name": "Foxtrody#0716",
+   "delta": 95,
+   "rankScore": 60368,
+   "club": "KNGZ",
+   "twitch": null
+  },
+  {
+   "rank": 80,
+   "name": "Digcron.TTV#3309",
+   "delta": 95,
+   "rankScore": 60352,
+   "club": "MOON",
+   "twitch": "digcron"
+  },
+  {
+   "rank": 97,
+   "name": "paparazzi#4462",
+   "delta": -32,
+   "rankScore": 59406,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 102,
+   "name": "Viz#5368",
+   "delta": -43,
+   "rankScore": 59278,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 110,
+   "name": "Ego#4999",
+   "delta": 221,
+   "rankScore": 59165,
+   "club": "TOP40",
+   "twitch": null
+  },
+  {
+   "rank": 114,
    "name": "quantum#1319",
-   "delta": -208,
-   "rankScore": 59018,
+   "delta": -45,
+   "rankScore": 58973,
    "club": "NARAE",
    "twitch": null
   },
   {
-   "rank": 145,
+   "rank": 121,
+   "name": "7res#5114",
+   "delta": 117,
+   "rankScore": 58677,
+   "club": "MORI",
+   "twitch": null
+  },
+  {
+   "rank": 126,
+   "name": "Jimbo#0115",
+   "delta": -48,
+   "rankScore": 58453,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 139,
+   "name": "Fllyyii#3166",
+   "delta": 111,
+   "rankScore": 57950,
+   "club": "TOP40",
+   "twitch": null
+  },
+  {
+   "rank": 141,
    "name": "QT#2379",
-   "delta": 134,
-   "rankScore": 57587,
+   "delta": 131,
+   "rankScore": 57718,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 149,
+   "name": "DBChargers#0655",
+   "delta": 48,
+   "rankScore": 57491,
+   "club": "NIM",
+   "twitch": null
+  },
+  {
+   "rank": 155,
+   "name": "DG#7726",
+   "delta": 10,
+   "rankScore": 57382,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 166,
+   "name": "HakBat#2080",
+   "delta": 18,
+   "rankScore": 57025,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 174,
+   "name": "yukiyukiyukiyuki#1337",
+   "delta": 91,
+   "rankScore": 56747,
+   "club": "MOON",
+   "twitch": null
+  },
+  {
+   "rank": 214,
+   "name": "CheemTain#0793",
+   "delta": 272,
+   "rankScore": 55700,
+   "club": "KNGZ",
+   "twitch": null
+  },
+  {
+   "rank": 217,
+   "name": "unknowN#4378",
+   "delta": 200,
+   "rankScore": 55650,
+   "club": "NF",
+   "twitch": null
+  },
+  {
+   "rank": 237,
+   "name": "rpf#1598",
+   "delta": 74,
+   "rankScore": 55092,
+   "club": "ONFNL",
+   "twitch": null
+  },
+  {
+   "rank": 248,
+   "name": "UniverseSlayer67#7006",
+   "delta": 177,
+   "rankScore": 54975,
    "club": null,
    "twitch": null
   },
   {
    "rank": 258,
-   "name": "UniverseSlayer67#7006",
-   "delta": 180,
-   "rankScore": 54798,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 264,
-   "name": "CallMeJenga#3471",
-   "delta": 183,
-   "rankScore": 54688,
-   "club": "FRE5H",
-   "twitch": null
-  },
-  {
-   "rank": 275,
-   "name": "8laze#0105",
-   "delta": 186,
-   "rankScore": 54445,
-   "club": "KNGZ",
+   "name": "Melon_Pan#5563",
+   "delta": -72,
+   "rankScore": 54809,
+   "club": "SIL1Y",
    "twitch": null
   },
   {
    "rank": 277,
+   "name": "ORC#4432",
+   "delta": 156,
+   "rankScore": 54373,
+   "club": "BEACH",
+   "twitch": null
+  },
+  {
+   "rank": 284,
+   "name": "Impieux#3147",
+   "delta": 203,
+   "rankScore": 54281,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 286,
    "name": "Kneepulse#7326",
-   "delta": -346,
-   "rankScore": 54342,
+   "delta": -77,
+   "rankScore": 54265,
    "club": "MOON",
    "twitch": null
   },
   {
-   "rank": 312,
+   "rank": 302,
+   "name": "Izuna#6747",
+   "delta": 270,
+   "rankScore": 53978,
+   "club": "1C9",
+   "twitch": null
+  },
+  {
+   "rank": 304,
    "name": "Barb#9966",
-   "delta": 199,
-   "rankScore": 53772,
+   "delta": 195,
+   "rankScore": 53967,
    "club": "ABG4",
    "twitch": null
   },
   {
-   "rank": 388,
-   "name": "XxiaOuO#5979",
-   "delta": 225,
-   "rankScore": 52625,
-   "club": "W2778",
+   "rank": 309,
+   "name": "Lee#4449",
+   "delta": 326,
+   "rankScore": 53862,
+   "club": "3PROS",
    "twitch": null
   },
   {
-   "rank": 395,
-   "name": "RoyalPoop#0407",
-   "delta": 224,
-   "rankScore": 52519,
+   "rank": 314,
+   "name": "WinchHunteRr#1033",
+   "delta": -48,
+   "rankScore": 53776,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 328,
+   "name": "ChubbyBunny#0328",
+   "delta": 34,
+   "rankScore": 53493,
+   "club": "NIM",
+   "twitch": null
+  },
+  {
+   "rank": 330,
+   "name": "GEEZY#6138",
+   "delta": 202,
+   "rankScore": 53475,
+   "club": "PML4",
+   "twitch": null
+  },
+  {
+   "rank": 341,
+   "name": "PZz4NG#0484",
+   "delta": 61,
+   "rankScore": 53347,
+   "club": "EZFM",
+   "twitch": null
+  },
+  {
+   "rank": 343,
+   "name": "Revern#7068",
+   "delta": 77,
+   "rankScore": 53278,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 358,
+   "name": "miaomiaomiao#5189",
+   "delta": 154,
+   "rankScore": 53060,
+   "club": "IOMOI",
+   "twitch": null
+  },
+  {
+   "rank": 360,
+   "name": "Colgate#0052",
+   "delta": 180,
+   "rankScore": 53036,
    "club": "FRE5H",
    "twitch": null
   },
   {
+   "rank": 362,
+   "name": "If#6152",
+   "delta": 317,
+   "rankScore": 53021,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 369,
+   "name": "Novemori#4230",
+   "delta": 111,
+   "rankScore": 52952,
+   "club": "REACT",
+   "twitch": null
+  },
+  {
+   "rank": 381,
+   "name": "Grim#8316",
+   "delta": 181,
+   "rankScore": 52726,
+   "club": "TOP40",
+   "twitch": null
+  },
+  {
+   "rank": 389,
+   "name": "ExaltedSmiley#5610",
+   "delta": 303,
+   "rankScore": 52597,
+   "club": "PML4",
+   "twitch": null
+  },
+  {
+   "rank": 398,
+   "name": "mxrsh#6262",
+   "delta": 225,
+   "rankScore": 52439,
+   "club": "AYNON",
+   "twitch": null
+  },
+  {
+   "rank": 402,
+   "name": "KimChokko#0312",
+   "delta": 80,
+   "rankScore": 52389,
+   "club": "NARAE",
+   "twitch": null
+  },
+  {
+   "rank": 427,
+   "name": "CROW#0912",
+   "delta": 168,
+   "rankScore": 52046,
+   "club": "BAN",
+   "twitch": null
+  },
+  {
+   "rank": 428,
+   "name": "YellOw#3646",
+   "delta": 164,
+   "rankScore": 52043,
+   "club": "KNGZ",
+   "twitch": null
+  },
+  {
+   "rank": 440,
+   "name": "Drippy#3855",
+   "delta": 56,
+   "rankScore": 51912,
+   "club": "SALT",
+   "twitch": null
+  },
+  {
+   "rank": 459,
+   "name": "ur_nv#0740",
+   "delta": 99,
+   "rankScore": 51645,
+   "club": "0AKLY",
+   "twitch": null
+  },
+  {
    "rank": 473,
-   "name": "YAHAHA#4304",
-   "delta": 245,
-   "rankScore": 51481,
-   "club": null,
+   "name": "Kaneki#2185",
+   "delta": 279,
+   "rankScore": 51474,
+   "club": "ENSO",
    "twitch": null
   },
   {
-   "rank": 490,
+   "rank": 475,
    "name": "xaw_ttv#7619",
-   "delta": 252,
-   "rankScore": 51329,
+   "delta": 116,
+   "rankScore": 51445,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 500,
+   "rank": 476,
    "name": "ItsWizTv#1160",
-   "delta": 251,
-   "rankScore": 51192,
+   "delta": 246,
+   "rankScore": 51438,
    "club": "FRE5H",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-01T09:30:32Z",
-  "totalStreams": 61,
+  "checkedAt": "2026-12-01T09:40:40Z",
+  "totalStreams": 63,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // Got The TGM Plague... !youtube !discord",
-    "viewers": 111,
+    "viewers": 119,
     "startedAt": "2026-12-01T08:04:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
     "name": "perzzonTTV#5485",
-    "rankScore": 68659,
+    "rankScore": 68676,
     "matchedBy": "name"
    },
    {
@@ -152,19 +496,19 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 58,
     "name": "Sly#1640",
-    "rankScore": 61397,
+    "rankScore": 61478,
     "matchedBy": "name"
    },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby SOLO Q | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 73,
+    "viewers": 69,
     "startedAt": "2026-12-01T03:10:41Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
-    "rank": 82,
+    "rank": 80,
     "name": "Digcron.TTV#3309",
-    "rankScore": 60257,
+    "rankScore": 60352,
     "matchedBy": "name"
    },
    {
@@ -183,10 +527,10 @@
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "(on the front page on the 3rd at 12am)  !GIVEAWAY 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 49,
+    "viewers": 52,
     "startedAt": "2026-12-01T05:00:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
-    "rank": 421,
+    "rank": 420,
     "name": "Snake_Nade#0401",
     "rankScore": 52165,
     "matchedBy": "name"
@@ -197,30 +541,30 @@
  "regions": {
   "ready": true,
   "placed": {
-   "ruby": 450,
-   "all": 5944
+   "ruby": 451,
+   "all": 5951
   },
   "rubyByRegion": {
-   "am": 191,
+   "am": 192,
    "eu": 170,
    "ap": 89
   },
   "window": {
    "am": {
-    "ruby": 3,
-    "all": 23
+    "ruby": 14,
+    "all": 166
    },
    "eu": {
-    "ruby": 3,
-    "all": 17
+    "ruby": 16,
+    "all": 97
    },
    "ap": {
-    "ruby": 6,
-    "all": 64
+    "ruby": 22,
+    "all": 173
    },
    "unplaced": {
-    "ruby": 2,
-    "all": 52
+    "ruby": 5,
+    "all": 142
    }
   }
  },

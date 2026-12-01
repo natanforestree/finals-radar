@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-01T13:30:32Z",
+ "generatedAt": "2026-12-01T13:40:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-01T13:09:54Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 30,
  "allActive": 202,
  "rubyShare": 0.1485,
- "steamPlayers": 7588,
+ "steamPlayers": 7918,
  "rubyCutoff": 51115,
  "grinding": [
   {
@@ -59,7 +59,7 @@
    "delta": 47,
    "rankScore": 61538,
    "club": null,
-   "twitch": "sly_mee"
+   "twitch": null
   },
   {
    "rank": 59,
@@ -256,31 +256,19 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-01T13:30:32Z",
-  "totalStreams": 70,
+  "checkedAt": "2026-12-01T13:40:35Z",
+  "totalStreams": 74,
   "rubyLive": [
    {
     "login": "blad3r__",
     "displayName": "blad3r__",
     "title": "back to korea",
-    "viewers": 5,
+    "viewers": 11,
     "startedAt": "2026-12-01T12:27:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_blad3r__-{width}x{height}.jpg",
     "rank": 11,
     "name": "BLAD3R#2825",
     "rankScore": 64468,
-    "matchedBy": "name"
-   },
-   {
-    "login": "sly_mee",
-    "displayName": "sly_mee",
-    "title": "Playing Ranked|TOP 50 RUBY",
-    "viewers": 17,
-    "startedAt": "2026-12-01T07:27:34Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
-    "rank": 55,
-    "name": "Sly#1640",
-    "rankScore": 61538,
     "matchedBy": "name"
    }
   ],

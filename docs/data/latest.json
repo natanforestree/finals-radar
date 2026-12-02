@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:50:33Z",
+ "generatedAt": "2026-12-02T17:00:40Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-02T16:39:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 28,
  "allActive": 269,
  "rubyShare": 0.1041,
- "steamPlayers": 10092,
+ "steamPlayers": 10540,
  "rubyCutoff": 51323,
  "grinding": [
   {
@@ -19,7 +19,7 @@
    "delta": 17,
    "rankScore": 68697,
    "club": "NF",
-   "twitch": "perzzon"
+   "twitch": null
   },
   {
    "rank": 4,
@@ -240,26 +240,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-02T16:50:33Z",
-  "totalStreams": 106,
+  "checkedAt": "2026-12-02T17:00:40Z",
+  "totalStreams": 109,
   "rubyLive": [
-   {
-    "login": "perzzon",
-    "displayName": "Perzzon",
-    "title": "RANK #1 // Got The TGM Plague... !youtube !discord !coaching",
-    "viewers": 120,
-    "startedAt": "2026-12-02T10:43:34Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
-    "rank": 1,
-    "name": "perzzonTTV#5485",
-    "rankScore": 68697,
-    "matchedBy": "name"
-   },
    {
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "vibing",
-    "viewers": 80,
+    "viewers": 108,
     "startedAt": "2026-12-02T13:38:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 69,
@@ -271,7 +259,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 13,
+    "viewers": 10,
     "startedAt": "2026-12-02T13:55:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 81,
@@ -295,12 +283,24 @@
     "login": "varieyn",
     "displayName": "varieyn",
     "title": "awesome guy gives you his 7th place pov | TRYING FASTER SENS 220 ---> 265 | BUY KCP BUNDLE",
-    "viewers": 1,
+    "viewers": 7,
     "startedAt": "2026-12-02T16:45:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_varieyn-{width}x{height}.jpg",
     "rank": 124,
     "name": "varieyn#1933",
     "rankScore": 58863,
+    "matchedBy": "name"
+   },
+   {
+    "login": "antiparty",
+    "displayName": "Antiparty",
+    "title": "[DROPS] ranked again // someone test my website :3",
+    "viewers": 5,
+    "startedAt": "2026-12-02T16:50:01Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
+    "rank": 194,
+    "name": "Antiparty#0866",
+    "rankScore": 56423,
     "matchedBy": "name"
    }
   ],
@@ -309,7 +309,7 @@
     "login": "jaydenneirbo",
     "displayName": "jaydenneirbo",
     "title": "BACK ON THE CASHOUT GRIND | TOP 100 CASHOUT PLAYER | GET IN HERE | !youtube !discord",
-    "viewers": 3,
+    "viewers": 5,
     "startedAt": "2026-12-02T16:35:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
    }

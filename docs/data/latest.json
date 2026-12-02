@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T16:10:32Z",
+ "generatedAt": "2026-12-02T16:20:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-02T16:09:13Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 43,
  "allActive": 263,
  "rubyShare": 0.1635,
- "steamPlayers": 9216,
+ "steamPlayers": 9491,
  "rubyCutoff": 51323,
  "grinding": [
   {
@@ -360,14 +360,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-02T16:10:32Z",
-  "totalStreams": 89,
+  "checkedAt": "2026-12-02T16:20:32Z",
+  "totalStreams": 85,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // Got The TGM Plague... !youtube !discord !coaching",
-    "viewers": 122,
+    "viewers": 110,
     "startedAt": "2026-12-02T10:43:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -379,7 +379,7 @@
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "vibing",
-    "viewers": 86,
+    "viewers": 94,
     "startedAt": "2026-12-02T13:38:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 69,
@@ -400,16 +400,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "tufi_legit",
-    "displayName": "tufi_legit",
-    "title": "ranked to ruby",
-    "viewers": 5,
-    "startedAt": "2026-12-02T13:09:50Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tufi_legit-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

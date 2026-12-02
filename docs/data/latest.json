@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T05:40:31Z",
+ "generatedAt": "2026-12-02T05:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-02T05:35:55Z",
  "window": {
@@ -35,7 +35,7 @@
    "delta": 78,
    "rankScore": 61694,
    "club": null,
-   "twitch": "sly_mee"
+   "twitch": null
   },
   {
    "rank": 59,
@@ -115,7 +115,7 @@
    "delta": 168,
    "rankScore": 55490,
    "club": "NTMR",
-   "twitch": "stewj"
+   "twitch": null
   },
   {
    "rank": 228,
@@ -264,26 +264,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-02T05:40:31Z",
-  "totalStreams": 135,
+  "checkedAt": "2026-12-02T05:50:31Z",
+  "totalStreams": 129,
   "rubyLive": [
-   {
-    "login": "sly_mee",
-    "displayName": "sly_mee",
-    "title": "Playing Ranked SOLO Q?|TOP 50 RUBY",
-    "viewers": 1,
-    "startedAt": "2026-12-02T04:50:12Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
-    "rank": 54,
-    "name": "Sly#1640",
-    "rankScore": 61694,
-    "matchedBy": "name"
-   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby SOLO Q | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 76,
+    "viewers": 107,
     "startedAt": "2026-12-02T01:11:49Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 68,
@@ -292,22 +280,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "stewj",
-    "displayName": "stewj",
-    "title": "TGM26 Majors Champion! Holy, I did it..... | Ranked Gaming | Top Light Gameplay",
-    "viewers": 106,
-    "startedAt": "2026-12-02T01:19:51Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
-    "rank": 227,
-    "name": "stewj#8610",
-    "rankScore": 55490,
-    "matchedBy": "name"
-   },
-   {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "(on the front page on the 3rd at 12am)  !GIVEAWAY 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 20,
+    "viewers": 23,
     "startedAt": "2026-12-02T05:21:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 422,
@@ -319,7 +295,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "щупаю Америку",
-    "viewers": 15,
+    "viewers": 23,
     "startedAt": "2026-12-02T05:11:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 481,
@@ -333,7 +309,15 @@
     "login": "xtr3vex",
     "displayName": "xtr3vex",
     "title": "Oooiiiweeee The Finals!!! Comp - SOLO Grind To Ruby!!!???!!?!?!?!",
-    "viewers": 1,
+    "viewers": 2,
+    "startedAt": "2026-12-01T23:35:50Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+   },
+   {
+    "login": "xtr3vex",
+    "displayName": "xtr3vex",
+    "title": "Oooiiiweeee The Finals!!! Comp - SOLO Grind To Ruby!!!???!!?!?!?!",
+    "viewers": 2,
     "startedAt": "2026-12-01T23:35:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
    },
@@ -346,12 +330,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    },
    {
-    "login": "xtr3vex",
-    "displayName": "xtr3vex",
-    "title": "Oooiiiweeee The Finals!!! Comp - SOLO Grind To Ruby!!!???!!?!?!?!",
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
     "viewers": 1,
-    "startedAt": "2026-12-01T23:35:50Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+    "startedAt": "2026-12-02T05:34:25Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+   },
+   {
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
+    "viewers": 1,
+    "startedAt": "2026-12-02T02:07:44Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    }
   ]
  },

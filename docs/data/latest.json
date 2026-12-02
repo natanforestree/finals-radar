@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-02T13:20:33Z",
+ "generatedAt": "2026-12-02T13:30:33Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-02T13:13:41Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 33,
  "allActive": 203,
  "rubyShare": 0.1626,
- "steamPlayers": 7391,
+ "steamPlayers": 7489,
  "rubyCutoff": 51326,
  "grinding": [
   {
@@ -280,19 +280,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-02T13:20:33Z",
-  "totalStreams": 72,
+  "checkedAt": "2026-12-02T13:30:33Z",
+  "totalStreams": 81,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // Got The TGM Plague... !youtube !discord !coaching",
-    "viewers": 94,
+    "viewers": 100,
     "startedAt": "2026-12-02T10:43:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
     "name": "perzzonTTV#5485",
     "rankScore": 68719,
+    "matchedBy": "name"
+   },
+   {
+    "login": "lasagnattv",
+    "displayName": "LasagnaTTV",
+    "title": "(DROPS)im sick short stream |TGM25/26 WINNER",
+    "viewers": 51,
+    "startedAt": "2026-12-02T13:21:20Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lasagnattv-{width}x{height}.jpg",
+    "rank": 151,
+    "name": "LasagnaTTV#4865",
+    "rankScore": 57654,
     "matchedBy": "name"
    },
    {
@@ -313,7 +325,7 @@
     "login": "tufi_legit",
     "displayName": "tufi_legit",
     "title": "ranked to ruby",
-    "viewers": 3,
+    "viewers": 1,
     "startedAt": "2026-12-02T13:09:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tufi_legit-{width}x{height}.jpg"
    }

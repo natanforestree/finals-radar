@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T22:50:32Z",
+ "generatedAt": "2026-12-03T23:00:33Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-03T22:35:12Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 37,
  "allActive": 361,
  "rubyShare": 0.1025,
- "steamPlayers": 11650,
+ "steamPlayers": 11308,
  "rubyCutoff": 51462,
  "grinding": [
   {
@@ -312,14 +312,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-03T22:50:32Z",
-  "totalStreams": 143,
+  "checkedAt": "2026-12-03T23:00:33Z",
+  "totalStreams": 161,
   "rubyLive": [
+   {
+    "login": "zyllm",
+    "displayName": "Zyllm",
+    "title": "Working man works on mechanics",
+    "viewers": 0,
+    "startedAt": "2026-12-03T23:00:04Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
+    "rank": 226,
+    "name": "ZyllmTv#0249",
+    "rankScore": 55941,
+    "matchedBy": "name"
+   },
    {
     "login": "impieux",
     "displayName": "impieux",
     "title": "RUBY RANKED :  x55 ruby clanka",
-    "viewers": 36,
+    "viewers": 22,
     "startedAt": "2026-12-03T18:37:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 263,
@@ -328,10 +340,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "vankog404",
+    "displayName": "vankog404",
+    "title": "Mgl32 ранкед",
+    "viewers": 1,
+    "startedAt": "2026-12-03T22:58:02Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
+    "rank": 463,
+    "name": "ttv-vankog404#7659",
+    "rankScore": 51911,
+    "matchedBy": "name"
+   },
+   {
     "login": "matotm",
     "displayName": "MatoTM",
     "title": "I Lost My Life Savings to a 3rd Party",
-    "viewers": 33,
+    "viewers": 23,
     "startedAt": "2026-12-03T21:13:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_matotm-{width}x{height}.jpg",
     "rank": 494,
@@ -340,7 +364,24 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "tufi_legit",
+    "displayName": "tufi_legit",
+    "title": "ranked to ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-03T20:12:31Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tufi_legit-{width}x{height}.jpg"
+   },
+   {
+    "login": "thek1ngtiago",
+    "displayName": "thek1ngtiago",
+    "title": "Solo Ranked grind Ruby here i come lmao",
+    "viewers": 0,
+    "startedAt": "2026-12-03T23:00:05Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_thek1ngtiago-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

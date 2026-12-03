@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T15:40:33Z",
+ "generatedAt": "2026-12-03T15:50:38Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-03T15:35:03Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 37,
  "allActive": 237,
  "rubyShare": 0.1561,
- "steamPlayers": 9539,
+ "steamPlayers": 9688,
  "rubyCutoff": 51378,
  "grinding": [
   {
@@ -83,7 +83,7 @@
    "delta": 74,
    "rankScore": 62053,
    "club": "5F",
-   "twitch": "naghostx6"
+   "twitch": null
   },
   {
    "rank": 56,
@@ -291,7 +291,7 @@
    "delta": -234,
    "rankScore": 52020,
    "club": "CRNIT",
-   "twitch": "sp4rtan_ttv"
+   "twitch": null
   },
   {
    "rank": 481,
@@ -312,14 +312,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-03T15:40:33Z",
-  "totalStreams": 87,
+  "checkedAt": "2026-12-03T15:50:38Z",
+  "totalStreams": 89,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 !youtube !discord !coaching",
-    "viewers": 83,
+    "viewers": 85,
     "startedAt": "2026-12-03T09:39:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -328,22 +328,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "naghostx6",
-    "displayName": "NAGHOSTX6",
-    "title": "alert french ranked",
-    "viewers": 52,
-    "startedAt": "2026-12-03T09:12:26Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
-    "rank": 52,
-    "name": "NAGHOSTX6#0212",
-    "rankScore": 62053,
-    "matchedBy": "name"
-   },
-   {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 13,
+    "viewers": 15,
     "startedAt": "2026-12-03T14:22:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 81,
@@ -355,7 +343,7 @@
     "login": "etelco",
     "displayName": "Etelco",
     "title": "HELLO PEOPLE (I'm sick) | Embark Partner 💎 !coaching",
-    "viewers": 29,
+    "viewers": 35,
     "startedAt": "2026-12-03T09:22:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
     "rank": 165,
@@ -367,24 +355,12 @@
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "(frontpage) 100usd in !GIVEAWAY (in muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 367,
+    "viewers": 358,
     "startedAt": "2026-12-03T03:54:10Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 406,
     "name": "Snake_Nade#0401",
     "rankScore": 52635,
-    "matchedBy": "name"
-   },
-   {
-    "login": "sp4rtan_ttv",
-    "displayName": "sp4rtan_ttv",
-    "title": "Ranked Main  | !sens !settings !pad",
-    "viewers": 1,
-    "startedAt": "2026-12-03T13:39:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sp4rtan_ttv-{width}x{height}.jpg",
-    "rank": 453,
-    "name": "SP4RTAN#6118",
-    "rankScore": 52020,
     "matchedBy": "name"
    }
   ],
@@ -393,9 +369,17 @@
     "login": "tufi_legit",
     "displayName": "tufi_legit",
     "title": "ranked to ruby",
-    "viewers": 5,
+    "viewers": 6,
     "startedAt": "2026-12-03T13:36:54Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tufi_legit-{width}x{height}.jpg"
+   },
+   {
+    "login": "teoma96",
+    "displayName": "Teoma96",
+    "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
+    "viewers": 1,
+    "startedAt": "2026-12-03T15:40:42Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    }
   ]
  },

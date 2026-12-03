@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-03T04:40:32Z",
+ "generatedAt": "2026-12-03T04:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-03T04:34:47Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 32,
  "allActive": 288,
  "rubyShare": 0.1111,
- "steamPlayers": 10360,
+ "steamPlayers": 10130,
  "rubyCutoff": 51360,
  "grinding": [
   {
@@ -272,14 +272,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-03T04:40:32Z",
-  "totalStreams": 174,
+  "checkedAt": "2026-12-03T04:50:31Z",
+  "totalStreams": 190,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "Playing Ranked SOLO Q?|TOP 50 RUBY",
-    "viewers": 29,
+    "viewers": 28,
     "startedAt": "2026-12-03T02:45:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 45,
@@ -291,7 +291,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 48,
+    "viewers": 56,
     "startedAt": "2026-12-03T02:57:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 75,
@@ -300,10 +300,34 @@
     "matchedBy": "name"
    },
    {
+    "login": "normalize",
+    "displayName": "normalize",
+    "title": "ranked with TGM 26 MVP & juker",
+    "viewers": 29,
+    "startedAt": "2026-12-03T04:39:57Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
+    "rank": 177,
+    "name": "normalize#0130",
+    "rankScore": 56979,
+    "matchedBy": "name"
+   },
+   {
+    "login": "stewj",
+    "displayName": "stewj",
+    "title": "TGM26 Winner | Ranked Gaming",
+    "viewers": 43,
+    "startedAt": "2026-12-03T04:35:38Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
+    "rank": 227,
+    "name": "stewj#8610",
+    "rankScore": 55655,
+    "matchedBy": "name"
+   },
+   {
     "login": "appoh",
     "displayName": "Appoh",
     "title": "TESTING New Mice/Mousepads - The Mine Guy IG? - !Coach - Embark Partner - VGG Coach",
-    "viewers": 68,
+    "viewers": 70,
     "startedAt": "2026-12-03T02:16:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 395,
@@ -315,7 +339,7 @@
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "(frontpage) 100usd in !GIVEAWAY (in muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 52,
+    "viewers": 47,
     "startedAt": "2026-12-03T03:54:10Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 401,
@@ -327,7 +351,7 @@
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] Ekazo ALMOST stayed eepy",
-    "viewers": 28,
+    "viewers": 26,
     "startedAt": "2026-12-03T01:49:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 487,
@@ -341,17 +365,9 @@
     "login": "zphfy",
     "displayName": "zphfy",
     "title": "Top 500 push",
-    "viewers": 1,
+    "viewers": 3,
     "startedAt": "2026-12-03T02:35:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zphfy-{width}x{height}.jpg"
-   },
-   {
-    "login": "heartbrokem",
-    "displayName": "Heartbrokem",
-    "title": "ruby ranked",
-    "viewers": 1,
-    "startedAt": "2026-12-03T02:05:58Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_heartbrokem-{width}x{height}.jpg"
    },
    {
     "login": "egman39",
@@ -360,6 +376,14 @@
     "viewers": 1,
     "startedAt": "2026-12-03T04:07:30Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
+   },
+   {
+    "login": "heartbrokem",
+    "displayName": "Heartbrokem",
+    "title": "ruby ranked",
+    "viewers": 1,
+    "startedAt": "2026-12-03T02:05:58Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_heartbrokem-{width}x{height}.jpg"
    }
   ]
  },

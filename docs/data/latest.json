@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T09:40:32Z",
+ "generatedAt": "2026-12-04T09:50:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-04T09:37:01Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 67,
  "allActive": 683,
  "rubyShare": 0.0981,
- "steamPlayers": 5198,
+ "steamPlayers": 5169,
  "rubyCutoff": 51514,
  "grinding": [
   {
@@ -251,7 +251,7 @@
    "delta": 82,
    "rankScore": 57327,
    "club": null,
-   "twitch": null
+   "twitch": "sepstar"
   },
   {
    "rank": 184,
@@ -552,14 +552,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-04T09:40:32Z",
+  "checkedAt": "2026-12-04T09:50:32Z",
   "totalStreams": 60,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "Playing Ranked|TOP 50 RUBY",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-04T09:01:09Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 37,
@@ -571,7 +571,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 70,
+    "viewers": 81,
     "startedAt": "2026-12-04T02:54:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 77,
@@ -583,12 +583,24 @@
     "login": "elfloridogaming",
     "displayName": "ElFloridoGaming",
     "title": "BACK TO THE FINALS",
-    "viewers": 5,
+    "viewers": 17,
     "startedAt": "2026-12-04T08:18:19Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
     "rank": 102,
     "name": "FloridoGamingTTV#1606",
     "rankScore": 59904,
+    "matchedBy": "name"
+   },
+   {
+    "login": "sepstar",
+    "displayName": "Sepstar",
+    "title": "RankS W/ Pija Gaming ( Florido ) ♦️",
+    "viewers": 3,
+    "startedAt": "2026-12-04T09:33:29Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sepstar-{width}x{height}.jpg",
+    "rank": 178,
+    "name": "Sepstar#3539",
+    "rankScore": 57327,
     "matchedBy": "name"
    }
   ],

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T04:40:32Z",
+ "generatedAt": "2026-12-04T04:50:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-04T04:32:21Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 47,
  "allActive": 315,
  "rubyShare": 0.1492,
- "steamPlayers": 10457,
+ "steamPlayers": 10284,
  "rubyCutoff": 51403,
  "grinding": [
   {
@@ -27,7 +27,7 @@
    "delta": -250,
    "rankScore": 62138,
    "club": null,
-   "twitch": null
+   "twitch": "sly_mee"
   },
   {
    "rank": 67,
@@ -392,14 +392,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-04T04:40:32Z",
+  "checkedAt": "2026-12-04T04:50:30Z",
   "totalStreams": 174,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "Playing Ranked SOLO Q?|TOP 50 RUBY",
+    "viewers": 1,
+    "startedAt": "2026-12-04T04:11:02Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 50,
+    "name": "Sly#1640",
+    "rankScore": 62138,
+    "matchedBy": "name"
+   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 64,
+    "viewers": 53,
     "startedAt": "2026-12-04T02:54:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 67,
@@ -411,7 +423,7 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "ranked with stn & juker",
-    "viewers": 54,
+    "viewers": 49,
     "startedAt": "2026-12-04T03:09:17Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 152,
@@ -423,7 +435,7 @@
     "login": "elmeromeyer",
     "displayName": "elmeromeyer",
     "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!",
-    "viewers": 4,
+    "viewers": 2,
     "startedAt": "2026-12-04T00:13:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
     "rank": 309,
@@ -435,7 +447,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "Lightest mouse I've used - The Mine Guy IG? - !Coach - Embark Partner - VGG Coach",
-    "viewers": 65,
+    "viewers": 61,
     "startedAt": "2026-12-04T01:11:01Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 337,
@@ -447,7 +459,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "Mgl32 ранкед",
-    "viewers": 25,
+    "viewers": 24,
     "startedAt": "2026-12-03T22:58:02Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 479,
@@ -461,7 +473,7 @@
     "login": "cl_bubbles",
     "displayName": "cl_bubbles",
     "title": "The only ruby cl-40 -Belly slappin - [Noobin on my toob]",
-    "viewers": 13,
+    "viewers": 11,
     "startedAt": "2026-12-03T23:28:55Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl_bubbles-{width}x{height}.jpg"
    },
@@ -469,7 +481,7 @@
     "login": "ymandalorian",
     "displayName": "ymandalorian",
     "title": "Total domination today, Ruby shifting [DROPS ON]",
-    "viewers": 1,
+    "viewers": 4,
     "startedAt": "2026-12-04T02:23:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ymandalorian-{width}x{height}.jpg"
    },
@@ -488,14 +500,6 @@
     "viewers": 1,
     "startedAt": "2026-12-04T03:18:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raycrazy_-{width}x{height}.jpg"
-   },
-   {
-    "login": "ymandalorian",
-    "displayName": "ymandalorian",
-    "title": "Total domination today, Ruby shifting [DROPS ON]",
-    "viewers": 1,
-    "startedAt": "2026-12-04T02:23:38Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ymandalorian-{width}x{height}.jpg"
    }
   ]
  },

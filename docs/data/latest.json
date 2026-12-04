@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-04T00:10:46Z",
+ "generatedAt": "2026-12-04T00:20:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-04T00:06:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 39,
  "allActive": 336,
  "rubyShare": 0.1161,
- "steamPlayers": 10803,
+ "steamPlayers": 10795,
  "rubyCutoff": 51400,
  "grinding": [
   {
@@ -328,14 +328,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-04T00:10:46Z",
-  "totalStreams": 150,
+  "checkedAt": "2026-12-04T00:20:32Z",
+  "totalStreams": 160,
   "rubyLive": [
    {
     "login": "zyllm",
     "displayName": "Zyllm",
     "title": "Working man works on mechanics",
-    "viewers": 14,
+    "viewers": 13,
     "startedAt": "2026-12-03T23:00:04Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
     "rank": 226,
@@ -356,10 +356,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "elmeromeyer",
+    "displayName": "elmeromeyer",
+    "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!",
+    "viewers": 2,
+    "startedAt": "2026-12-04T00:13:44Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
+    "rank": 326,
+    "name": "Elmeromeyer#3391",
+    "rankScore": 53906,
+    "matchedBy": "name"
+   },
+   {
     "login": "nebulaxv7",
     "displayName": "NebulaXV7",
     "title": "Ruby Ranked Solo Que, the game still sucks! (Controller cam)",
-    "viewers": 2,
+    "viewers": 4,
     "startedAt": "2026-12-03T23:33:14Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_nebulaxv7-{width}x{height}.jpg",
     "rank": 421,
@@ -385,7 +397,7 @@
     "login": "cl_bubbles",
     "displayName": "cl_bubbles",
     "title": "The only ruby cl-40 -Belly slappin - [Noobin on my toob]",
-    "viewers": 5,
+    "viewers": 8,
     "startedAt": "2026-12-03T23:28:55Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl_bubbles-{width}x{height}.jpg"
    }

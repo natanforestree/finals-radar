@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T05:40:33Z",
+ "generatedAt": "2026-12-05T05:50:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-05T05:32:09Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 32,
  "allActive": 296,
  "rubyShare": 0.1081,
- "steamPlayers": 11532,
+ "steamPlayers": 11445,
  "rubyCutoff": 51531,
  "grinding": [
   {
@@ -203,7 +203,7 @@
    "delta": 262,
    "rankScore": 53768,
    "club": "VGG",
-   "twitch": "appoh"
+   "twitch": null
   },
   {
    "rank": 364,
@@ -272,14 +272,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-05T05:40:33Z",
-  "totalStreams": 173,
+  "checkedAt": "2026-12-05T05:50:30Z",
+  "totalStreams": 171,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "Playing Ranked|TOP 40 RUBY",
+    "viewers": 2,
+    "startedAt": "2026-12-05T04:47:30Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 35,
+    "name": "Sly#1640",
+    "rankScore": 62640,
+    "matchedBy": "name"
+   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 62,
+    "viewers": 77,
     "startedAt": "2026-12-05T03:25:09Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 79,
@@ -291,7 +303,7 @@
     "login": "antiparty",
     "displayName": "Antiparty",
     "title": "[DROPS] so tired - !finalsRS !yt !discord",
-    "viewers": 8,
+    "viewers": 10,
     "startedAt": "2026-12-05T05:21:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
     "rank": 185,
@@ -300,22 +312,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "appoh",
-    "displayName": "Appoh",
-    "title": "I napped, am eepy gonna chill - !Coach - Embark Partner - VGG Coach",
-    "viewers": 73,
-    "startedAt": "2026-12-04T21:16:26Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
-    "rank": 340,
-    "name": "Appoh#9173",
-    "rankScore": 53768,
-    "matchedBy": "name"
-   },
-   {
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] Ze webcam is here",
-    "viewers": 33,
+    "viewers": 54,
     "startedAt": "2026-12-05T01:36:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 382,
@@ -327,7 +327,7 @@
     "login": "zuki",
     "displayName": "zuki",
     "title": "NTMR Coach | analyzing TGM 26 | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 16,
+    "viewers": 32,
     "startedAt": "2026-12-05T04:13:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 419,
@@ -339,7 +339,7 @@
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "100usd in !GIVEAWAY (in muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 21,
+    "viewers": 29,
     "startedAt": "2026-12-05T05:07:04Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 425,
@@ -351,7 +351,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "Лифты ждите нас!",
-    "viewers": 30,
+    "viewers": 32,
     "startedAt": "2026-12-04T20:12:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 429,
@@ -363,7 +363,7 @@
     "login": "def_noxttv",
     "displayName": "def_noxTTV",
     "title": "Ranked with the BEST Tier 4 Pro (DROPS)",
-    "viewers": 4,
+    "viewers": 2,
     "startedAt": "2026-12-05T04:36:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
     "rank": 454,
@@ -374,20 +374,20 @@
   ],
   "titleMentions": [
    {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 2,
+    "startedAt": "2026-12-05T05:36:08Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+   },
+   {
     "login": "egman39",
     "displayName": "egman39",
     "title": "TOP 500 GRIND W/ FOLLOWERS",
     "viewers": 1,
     "startedAt": "2026-12-05T04:03:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   },
-   {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-05T05:36:08Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T05:10:30Z",
+ "generatedAt": "2026-12-05T05:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-05T05:08:54Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 47,
  "allActive": 298,
  "rubyShare": 0.1577,
- "steamPlayers": 11999,
+ "steamPlayers": 11735,
  "rubyCutoff": 51531,
  "grinding": [
   {
@@ -43,7 +43,7 @@
    "delta": 11,
    "rankScore": 62640,
    "club": null,
-   "twitch": "sly_mee"
+   "twitch": null
   },
   {
    "rank": 36,
@@ -363,7 +363,7 @@
    "delta": -358,
    "rankScore": 52277,
    "club": "NADE",
-   "twitch": null
+   "twitch": "snake_nade"
   },
   {
    "rank": 467,
@@ -392,26 +392,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-05T05:10:30Z",
-  "totalStreams": 190,
+  "checkedAt": "2026-12-05T05:20:31Z",
+  "totalStreams": 175,
   "rubyLive": [
-   {
-    "login": "sly_mee",
-    "displayName": "sly_mee",
-    "title": "Playing Ranked|TOP 40 RUBY",
-    "viewers": 1,
-    "startedAt": "2026-12-05T04:47:30Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
-    "rank": 35,
-    "name": "Sly#1640",
-    "rankScore": 62640,
-    "matchedBy": "name"
-   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 62,
+    "viewers": 49,
     "startedAt": "2026-12-05T03:25:09Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 79,
@@ -423,7 +411,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "I napped, am eepy gonna chill - !Coach - Embark Partner - VGG Coach",
-    "viewers": 71,
+    "viewers": 78,
     "startedAt": "2026-12-04T21:16:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 349,
@@ -435,7 +423,7 @@
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] Ze webcam is here",
-    "viewers": 33,
+    "viewers": 27,
     "startedAt": "2026-12-05T01:36:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 404,
@@ -447,7 +435,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "Лифты ждите нас!",
-    "viewers": 31,
+    "viewers": 27,
     "startedAt": "2026-12-04T20:12:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 426,
@@ -459,7 +447,7 @@
     "login": "zuki",
     "displayName": "zuki",
     "title": "NTMR Coach | playing ranked | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 16,
+    "viewers": 21,
     "startedAt": "2026-12-05T04:13:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 433,
@@ -468,10 +456,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "snake_nade",
+    "displayName": "Snake_Nade",
+    "title": "100usd in !GIVEAWAY (in muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
+    "viewers": 16,
+    "startedAt": "2026-12-05T05:07:04Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
+    "rank": 445,
+    "name": "Snake_Nade#0401",
+    "rankScore": 52277,
+    "matchedBy": "name"
+   },
+   {
     "login": "def_noxttv",
     "displayName": "def_noxTTV",
     "title": "Ranked with the BEST Tier 4 Pro (DROPS)",
-    "viewers": 3,
+    "viewers": 5,
     "startedAt": "2026-12-05T04:36:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
     "rank": 467,
@@ -482,20 +482,20 @@
   ],
   "titleMentions": [
    {
-    "login": "egman39",
-    "displayName": "egman39",
-    "title": "TOP 500 GRIND W/ FOLLOWERS",
-    "viewers": 1,
-    "startedAt": "2026-12-05T04:03:21Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   },
-   {
     "login": "xtr3vex",
     "displayName": "xtr3vex",
     "title": "Oooiiiweeee The Finals!!! Comp - SOLO Grind To Ruby!!!???!!?!?!?",
     "viewers": 1,
     "startedAt": "2026-12-05T04:37:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+   },
+   {
+    "login": "egman39",
+    "displayName": "egman39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 1,
+    "startedAt": "2026-12-05T04:03:21Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T21:10:35Z",
+ "generatedAt": "2026-12-05T21:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-05T21:07:39Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 48,
  "allActive": 439,
  "rubyShare": 0.1093,
- "steamPlayers": 16399,
+ "steamPlayers": 16378,
  "rubyCutoff": 51694,
  "grinding": [
   {
@@ -400,14 +400,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-05T21:10:35Z",
-  "totalStreams": 197,
+  "checkedAt": "2026-12-05T21:20:31Z",
+  "totalStreams": 203,
   "rubyLive": [
    {
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "really short strim v2",
-    "viewers": 42,
+    "viewers": 60,
     "startedAt": "2026-12-05T20:51:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 24,
@@ -419,7 +419,7 @@
     "login": "zyllm",
     "displayName": "Zyllm",
     "title": "Working man works on mechanics | Wrist Improving",
-    "viewers": 4,
+    "viewers": 3,
     "startedAt": "2026-12-05T20:53:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
     "rank": 240,
@@ -443,7 +443,7 @@
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 87,
+    "viewers": 83,
     "startedAt": "2026-12-05T19:20:59Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 490,
@@ -452,7 +452,16 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
+    "viewers": 1,
+    "startedAt": "2026-12-05T18:12:34Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

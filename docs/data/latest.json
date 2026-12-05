@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T01:10:38Z",
+ "generatedAt": "2026-12-05T01:20:39Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-05T01:05:56Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 42,
  "allActive": 337,
  "rubyShare": 0.1246,
- "steamPlayers": 11380,
+ "steamPlayers": 11441,
  "rubyCutoff": 51528,
  "grinding": [
   {
@@ -35,7 +35,7 @@
    "delta": 29,
    "rankScore": 62561,
    "club": null,
-   "twitch": "sly_mee"
+   "twitch": null
   },
   {
    "rank": 53,
@@ -352,26 +352,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-05T01:10:38Z",
-  "totalStreams": 196,
+  "checkedAt": "2026-12-05T01:20:39Z",
+  "totalStreams": 202,
   "rubyLive": [
-   {
-    "login": "sly_mee",
-    "displayName": "sly_mee",
-    "title": "Playing Ranked|TOP 50 RUBY",
-    "viewers": 4,
-    "startedAt": "2026-12-05T00:05:08Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
-    "rank": 35,
-    "name": "Sly#1640",
-    "rankScore": 62561,
-    "matchedBy": "name"
-   },
    {
     "login": "tiger5016",
     "displayName": "Tiger5016",
     "title": "FINISHING MY LAST SPONSOR!!!",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-12-04T15:23:42Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tiger5016-{width}x{height}.jpg",
     "rank": 201,
@@ -383,7 +371,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "I napped, am eepy gonna chill - !Coach - Embark Partner - VGG Coach",
-    "viewers": 120,
+    "viewers": 109,
     "startedAt": "2026-12-04T21:16:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 375,
@@ -395,7 +383,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "Лифты ждите нас!",
-    "viewers": 33,
+    "viewers": 31,
     "startedAt": "2026-12-04T20:12:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 427,
@@ -414,6 +402,14 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luiboolin-{width}x{height}.jpg"
    },
    {
+    "login": "etycolgnd",
+    "displayName": "EtycoLGND",
+    "title": "✅[NUEVOS DROPS]✅🔥SE LLEGÓ A RUBY!! (EL CARNIFEX NO YO)🔥",
+    "viewers": 6,
+    "startedAt": "2026-12-05T01:11:01Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etycolgnd-{width}x{height}.jpg"
+   },
+   {
     "login": "leftclicksnipe",
     "displayName": "LeftClickSnipe",
     "title": "Dual Blades Ranking until I get Ruby back!",
@@ -425,7 +421,7 @@
     "login": "skittles_diff",
     "displayName": "skittles_diff",
     "title": "Is Plat a Dream? | Top 500 in tomfoolery | TGM !drops",
-    "viewers": 3,
+    "viewers": 4,
     "startedAt": "2026-12-04T21:04:05Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skittles_diff-{width}x{height}.jpg"
    },

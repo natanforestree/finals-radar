@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-05T11:50:36Z",
+ "generatedAt": "2026-12-05T12:00:33Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-05T11:36:08Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 29,
  "allActive": 181,
  "rubyShare": 0.1602,
- "steamPlayers": 8390,
+ "steamPlayers": 8531,
  "rubyCutoff": 51571,
  "grinding": [
   {
@@ -248,14 +248,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-05T11:50:36Z",
-  "totalStreams": 72,
+  "checkedAt": "2026-12-05T12:00:33Z",
+  "totalStreams": 75,
   "rubyLive": [
+   {
+    "login": "perzzon",
+    "displayName": "Perzzon",
+    "title": "RANK #1 !youtube !discord !coaching",
+    "viewers": 31,
+    "startedAt": "2026-12-05T11:52:37Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
+    "rank": 1,
+    "name": "perzzonTTV#5485",
+    "rankScore": 69056,
+    "matchedBy": "name"
+   },
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "Playing Ranked|TOP 30 ON RANKED LEADERBOARD",
-    "viewers": 6,
+    "viewers": 5,
     "startedAt": "2026-12-05T08:08:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 32,
@@ -281,7 +293,7 @@
     "login": "teoma96",
     "displayName": "Teoma96",
     "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 4,
+    "viewers": 6,
     "startedAt": "2026-12-05T11:36:37Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },

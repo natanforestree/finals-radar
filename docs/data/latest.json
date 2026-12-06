@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T19:20:30Z",
+ "generatedAt": "2026-12-06T19:30:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-06T19:11:01Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 48,
  "allActive": 408,
  "rubyShare": 0.1176,
- "steamPlayers": 16203,
+ "steamPlayers": 16329,
  "rubyCutoff": 51826,
  "grinding": [
   {
@@ -400,14 +400,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-06T19:20:30Z",
-  "totalStreams": 139,
+  "checkedAt": "2026-12-06T19:30:30Z",
+  "totalStreams": 152,
   "rubyLive": [
+   {
+    "login": "naghostx6",
+    "displayName": "NAGHOSTX6",
+    "title": "really short strim v4",
+    "viewers": 30,
+    "startedAt": "2026-12-06T19:23:19Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
+    "rank": 23,
+    "name": "NAGHOSTX6#0212",
+    "rankScore": 64091,
+    "matchedBy": "name"
+   },
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 26,
+    "viewers": 23,
     "startedAt": "2026-12-06T09:52:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 88,
@@ -419,7 +431,7 @@
     "login": "notbubbaa_",
     "displayName": "notbubbaa_",
     "title": "[DROPS 100x] Early Morning Ranked | TGM skin giveaway later | !insta !discord",
-    "viewers": 59,
+    "viewers": 67,
     "startedAt": "2026-12-06T18:28:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_notbubbaa_-{width}x{height}.jpg",
     "rank": 135,
@@ -431,7 +443,7 @@
     "login": "lasagnattv",
     "displayName": "LasagnaTTV",
     "title": "solo que ranked |TGM25/26 WINNER",
-    "viewers": 100,
+    "viewers": 93,
     "startedAt": "2026-12-06T18:26:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lasagnattv-{width}x{height}.jpg",
     "rank": 168,
@@ -455,7 +467,7 @@
     "login": "bobiduity",
     "displayName": "bobiduity",
     "title": "Prime Time BABY | The Finals | Ruby Speed Run",
-    "viewers": 1,
+    "viewers": 3,
     "startedAt": "2026-12-06T16:19:39Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
     "rank": 224,
@@ -467,7 +479,7 @@
     "login": "zyllm",
     "displayName": "Zyllm",
     "title": "Last Ruby !why | Wrist Improving | Claw Mates v2",
-    "viewers": 33,
+    "viewers": 28,
     "startedAt": "2026-12-06T15:44:30Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
     "rank": 243,
@@ -490,14 +502,6 @@
   ],
   "titleMentions": [
    {
-    "login": "ultrafizz_tv",
-    "displayName": "UltraFizz_TV",
-    "title": "ranked queue fun with the ygm | ruby grind",
-    "viewers": 3,
-    "startedAt": "2026-12-06T16:30:48Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ultrafizz_tv-{width}x{height}.jpg"
-   },
-   {
     "login": "xtr3vex",
     "displayName": "xtr3vex",
     "title": "Oooiiiweeee The Finals!!! Comp - SOLO Grind To Ruby!!!???!!?!?!?",
@@ -506,10 +510,18 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
    },
    {
+    "login": "ultrafizz_tv",
+    "displayName": "UltraFizz_TV",
+    "title": "ranked queue fun with the ygm | ruby grind",
+    "viewers": 2,
+    "startedAt": "2026-12-06T16:30:48Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ultrafizz_tv-{width}x{height}.jpg"
+   },
+   {
     "login": "progamerdx1",
     "displayName": "progamerdx1",
     "title": "1vs1 KING The Finals top 500",
-    "viewers": 0,
+    "viewers": 1,
     "startedAt": "2026-12-06T19:15:01Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
    }

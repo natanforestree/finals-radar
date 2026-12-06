@@ -1,231 +1,263 @@
 {
- "generatedAt": "2026-12-06T07:30:31Z",
+ "generatedAt": "2026-12-06T07:40:30Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2026-12-06T07:04:08Z",
+ "leaderboardUpdatedAt": "2026-12-06T07:34:25Z",
  "window": {
-  "from": "2026-12-06T06:33:55Z",
-  "to": "2026-12-06T07:04:08Z",
-  "minutes": 30.2
+  "from": "2026-12-06T07:04:08Z",
+  "to": "2026-12-06T07:34:25Z",
+  "minutes": 30.3
  },
- "rubyActive": 26,
- "allActive": 240,
- "rubyShare": 0.1083,
- "steamPlayers": 9370,
- "rubyCutoff": 51695,
+ "rubyActive": 30,
+ "allActive": 243,
+ "rubyShare": 0.1235,
+ "steamPlayers": 9097,
+ "rubyCutoff": 51699,
  "grinding": [
   {
-   "rank": 65,
+   "rank": 33,
+   "name": "Puerto#7450",
+   "delta": 28,
+   "rankScore": 62798,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 41,
+   "name": "Locked#6080",
+   "delta": 29,
+   "rankScore": 62473,
+   "club": "SW0RD",
+   "twitch": null
+  },
+  {
+   "rank": 63,
+   "name": "SLIMETIME#3167",
+   "delta": 33,
+   "rankScore": 61709,
+   "club": "FESTR",
+   "twitch": null
+  },
+  {
+   "rank": 64,
    "name": "GetJiggy#3035",
    "delta": 78,
-   "rankScore": 61617,
+   "rankScore": 61695,
    "club": "AUREA",
+   "twitch": null
+  },
+  {
+   "rank": 86,
+   "name": "Digcron.TTV#3309",
+   "delta": 89,
+   "rankScore": 60815,
+   "club": "MOON",
+   "twitch": "digcron"
+  },
+  {
+   "rank": 88,
+   "name": "XiaoDer#1645",
+   "delta": 89,
+   "rankScore": 60765,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 110,
+   "name": "chi#0702",
+   "delta": 99,
+   "rankScore": 59979,
+   "club": "KNGZ",
    "twitch": null
   },
   {
    "rank": 115,
    "name": "Ouroboros_N#9809",
-   "delta": -90,
-   "rankScore": 59749,
+   "delta": 43,
+   "rankScore": 59792,
    "club": "0AKLY",
    "twitch": null
   },
   {
-   "rank": 127,
-   "name": "S_R#2155",
-   "delta": 107,
-   "rankScore": 59398,
-   "club": "LUMN",
-   "twitch": null
-  },
-  {
-   "rank": 137,
-   "name": "uBuffy_ttv#2557",
-   "delta": -45,
-   "rankScore": 59052,
+   "rank": 144,
+   "name": "A9#3294",
+   "delta": -47,
+   "rankScore": 58727,
    "club": null,
    "twitch": null
   },
   {
    "rank": 146,
    "name": "CheemTain#0793",
-   "delta": -103,
-   "rankScore": 58636,
+   "delta": 49,
+   "rankScore": 58685,
    "club": "KNGZ",
    "twitch": null
   },
   {
-   "rank": 166,
-   "name": "WarDoctor#0654",
-   "delta": 128,
-   "rankScore": 57926,
-   "club": "KFOUR",
-   "twitch": null
-  },
-  {
-   "rank": 174,
-   "name": "liar#6760",
-   "delta": 56,
-   "rankScore": 57635,
-   "club": "HSTK",
-   "twitch": null
-  },
-  {
-   "rank": 190,
-   "name": "BaoBao#7125",
-   "delta": 59,
-   "rankScore": 57303,
-   "club": "HSTK",
-   "twitch": null
-  },
-  {
-   "rank": 211,
-   "name": "Nazerius#7413",
-   "delta": 148,
-   "rankScore": 56724,
-   "club": "GFX",
-   "twitch": null
-  },
-  {
-   "rank": 219,
-   "name": "YangDoun#0398",
-   "delta": 157,
-   "rankScore": 56622,
+   "rank": 177,
+   "name": "hard.error#3908",
+   "delta": 135,
+   "rankScore": 57505,
    "club": "APES",
-   "twitch": "yangdoun"
+   "twitch": null
+  },
+  {
+   "rank": 178,
+   "name": "liar#6760",
+   "delta": -137,
+   "rankScore": 57498,
+   "club": "HSTK",
+   "twitch": null
+  },
+  {
+   "rank": 189,
+   "name": "Jetta#4627",
+   "delta": 137,
+   "rankScore": 57322,
+   "club": "067MS",
+   "twitch": null
+  },
+  {
+   "rank": 194,
+   "name": "BaoBao#7125",
+   "delta": -142,
+   "rankScore": 57161,
+   "club": "HSTK",
+   "twitch": null
   },
   {
    "rank": 222,
+   "name": "nekefirwonderful#7150",
+   "delta": 150,
+   "rankScore": 56543,
+   "club": "KEEKI",
+   "twitch": null
+  },
+  {
+   "rank": 237,
    "name": "rpf#1598",
-   "delta": -153,
-   "rankScore": 56469,
+   "delta": -288,
+   "rankScore": 56181,
    "club": "ONFNL",
    "twitch": null
   },
   {
-   "rank": 250,
+   "rank": 249,
    "name": "ThaGeeSpotClanka#1945",
-   "delta": -65,
-   "rankScore": 55783,
+   "delta": 160,
+   "rankScore": 55943,
    "club": null,
    "twitch": null
   },
   {
    "rank": 251,
    "name": "CZ4R#1777",
-   "delta": -66,
-   "rankScore": 55746,
+   "delta": 161,
+   "rankScore": 55907,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 264,
+   "rank": 254,
    "name": "K1shin#9422",
-   "delta": -68,
-   "rankScore": 55465,
+   "delta": 165,
+   "rankScore": 55630,
    "club": "TOXIK",
    "twitch": null
   },
   {
-   "rank": 276,
-   "name": "noum#8785",
-   "delta": 172,
-   "rankScore": 55233,
-   "club": "TF",
+   "rank": 283,
+   "name": "BACON#5575",
+   "delta": -71,
+   "rankScore": 55050,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 279,
-   "name": "Yuta.SJ#5149",
-   "delta": 73,
-   "rankScore": 55174,
-   "club": "AVOW",
-   "twitch": null
-  },
-  {
-   "rank": 293,
+   "rank": 317,
    "name": "mfourKNY#6092",
-   "delta": 214,
-   "rankScore": 54850,
+   "delta": -417,
+   "rankScore": 54433,
    "club": "G3FAM",
    "twitch": null
   },
   {
-   "rank": 294,
-   "name": "404error#0615",
-   "delta": -72,
-   "rankScore": 54830,
-   "club": "QUALM",
+   "rank": 338,
+   "name": "Txlentless#0692",
+   "delta": 195,
+   "rankScore": 54014,
+   "club": "RS1",
    "twitch": null
   },
   {
-   "rank": 302,
-   "name": "LocalFavMed#0458",
-   "delta": 182,
-   "rankScore": 54673,
-   "club": "LWHOE",
-   "twitch": null
-  },
-  {
-   "rank": 327,
-   "name": "lotm#6125",
-   "delta": -77,
-   "rankScore": 54265,
-   "club": "SYPHN",
-   "twitch": null
-  },
-  {
-   "rank": 339,
-   "name": "CrazyWrangler#6568",
-   "delta": 268,
-   "rankScore": 53999,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 353,
+   "rank": 344,
    "name": "Amok#2981",
-   "delta": 201,
-   "rankScore": 53671,
+   "delta": 197,
+   "rankScore": 53868,
    "club": "KCP",
    "twitch": null
   },
   {
-   "rank": 391,
+   "rank": 387,
+   "name": "zuki#8633",
+   "delta": 226,
+   "rankScore": 53286,
+   "club": "NTMR",
+   "twitch": "zuki"
+  },
+  {
+   "rank": 392,
    "name": "Metro#1140",
-   "delta": 232,
-   "rankScore": 53235,
+   "delta": 11,
+   "rankScore": 53246,
    "club": "APES",
    "twitch": null
   },
   {
-   "rank": 415,
-   "name": "Messi#5170",
-   "delta": 92,
-   "rankScore": 52827,
-   "club": "ALL",
+   "rank": 403,
+   "name": "Az#1693",
+   "delta": 231,
+   "rankScore": 52993,
+   "club": "TF",
    "twitch": null
   },
   {
-   "rank": 423,
-   "name": "OnErm#6413",
-   "delta": 220,
-   "rankScore": 52667,
-   "club": "ATK",
+   "rank": 436,
+   "name": "Microchip#0352",
+   "delta": 226,
+   "rankScore": 52421,
+   "club": "MOON",
    "twitch": null
   },
   {
-   "rank": 451,
-   "name": "BRICKY#0565",
+   "rank": 448,
+   "name": "RustyPete69#5061",
    "delta": 227,
-   "rankScore": 52320,
+   "rankScore": 52333,
+   "club": "YUNCZ",
+   "twitch": null
+  },
+  {
+   "rank": 479,
+   "name": "xaw_ttv#7619",
+   "delta": 228,
+   "rankScore": 52021,
    "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 497,
+   "name": "Marcusssss#9466",
+   "delta": 237,
+   "rankScore": 51832,
+   "club": "TFBOY",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-06T07:30:31Z",
-  "totalStreams": 129,
+  "checkedAt": "2026-12-06T07:40:30Z",
+  "totalStreams": 116,
   "rubyLive": [
    {
     "login": "sly_mee",
@@ -243,19 +275,19 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 67,
+    "viewers": 59,
     "startedAt": "2026-12-06T02:16:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
-    "rank": 87,
+    "rank": 86,
     "name": "Digcron.TTV#3309",
-    "rankScore": 60726,
+    "rankScore": 60815,
     "matchedBy": "name"
    },
    {
     "login": "yangdoun",
     "displayName": "yangdoun",
     "title": "Finally, fully recovered",
-    "viewers": 25,
+    "viewers": 22,
     "startedAt": "2026-12-06T03:07:06Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yangdoun-{width}x{height}.jpg",
     "rank": 219,
@@ -267,12 +299,12 @@
     "login": "zuki",
     "displayName": "zuki",
     "title": "NTMR Coach | playing point break | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 68,
+    "viewers": 83,
     "startedAt": "2026-12-06T03:02:29Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
-    "rank": 399,
+    "rank": 387,
     "name": "zuki#8633",
-    "rankScore": 53060,
+    "rankScore": 53286,
     "matchedBy": "name"
    }
   ],
@@ -306,30 +338,30 @@
  "regions": {
   "ready": true,
   "placed": {
-   "ruby": 452,
-   "all": 5824
+   "ruby": 453,
+   "all": 5828
   },
   "rubyByRegion": {
    "am": 196,
-   "eu": 169,
-   "ap": 87
+   "eu": 168,
+   "ap": 89
   },
   "window": {
    "am": {
-    "ruby": 17,
-    "all": 130
+    "ruby": 13,
+    "all": 116
    },
    "eu": {
-    "ruby": 2,
+    "ruby": 1,
     "all": 7
    },
    "ap": {
-    "ruby": 6,
-    "all": 53
+    "ruby": 12,
+    "all": 72
    },
    "unplaced": {
-    "ruby": 1,
-    "all": 50
+    "ruby": 4,
+    "all": 48
    }
   }
  },

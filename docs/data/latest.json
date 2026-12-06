@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T11:50:32Z",
+ "generatedAt": "2026-12-06T12:00:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-06T11:35:25Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 199,
  "rubyShare": 0.1709,
- "steamPlayers": 8833,
+ "steamPlayers": 9003,
  "rubyCutoff": 51803,
  "grinding": [
   {
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-06T11:50:32Z",
-  "totalStreams": 54,
+  "checkedAt": "2026-12-06T12:00:31Z",
+  "totalStreams": 48,
   "rubyLive": [
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 13,
+    "viewers": 14,
     "startedAt": "2026-12-06T09:52:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 88,
@@ -307,7 +307,7 @@
     "login": "antiparty",
     "displayName": "Antiparty",
     "title": "[DROPS] Casual with @its_gdawg - !finalsRS !yt !discord",
-    "viewers": 33,
+    "viewers": 34,
     "startedAt": "2026-12-06T07:01:02Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
     "rank": 179,
@@ -330,8 +330,8 @@
    {
     "login": "val3nvesp",
     "displayName": "val3nvesp",
-    "title": "TOP 500 soloQ roller player",
-    "viewers": 0,
+    "title": "TOP 500 roller player",
+    "viewers": 1,
     "startedAt": "2026-12-06T11:49:03Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_val3nvesp-{width}x{height}.jpg",
     "rank": 436,
@@ -343,7 +343,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "MGL32 Ранкед",
-    "viewers": 34,
+    "viewers": 40,
     "startedAt": "2026-12-05T23:12:46Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 477,
@@ -352,16 +352,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "twan_mclovin",
-    "displayName": "twan_mclovin",
-    "title": "The Finals, Ranked D1-Ruby, #1 Revo ?",
-    "viewers": 1,
-    "startedAt": "2026-12-05T21:20:32Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_twan_mclovin-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-06T22:10:31Z",
+ "generatedAt": "2026-12-06T22:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-06T22:02:50Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 44,
  "allActive": 457,
  "rubyShare": 0.0963,
- "steamPlayers": 15711,
+ "steamPlayers": 15410,
  "rubyCutoff": 51840,
  "grinding": [
   {
@@ -75,7 +75,7 @@
    "delta": 41,
    "rankScore": 60190,
    "club": "KCP",
-   "twitch": "varieyn"
+   "twitch": null
   },
   {
    "rank": 111,
@@ -368,26 +368,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-06T22:10:31Z",
-  "totalStreams": 177,
+  "checkedAt": "2026-12-06T22:20:31Z",
+  "totalStreams": 165,
   "rubyLive": [
-   {
-    "login": "varieyn",
-    "displayName": "varieyn",
-    "title": "making the number go up",
-    "viewers": 27,
-    "startedAt": "2026-12-06T19:36:51Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_varieyn-{width}x{height}.jpg",
-    "rank": 104,
-    "name": "varieyn#1933",
-    "rankScore": 60190,
-    "matchedBy": "name"
-   },
    {
     "login": "notbubbaa_",
     "displayName": "notbubbaa_",
     "title": "[DROPS 100x] Early Morning Ranked | TGM skin giveaway later | !insta !discord",
-    "viewers": 65,
+    "viewers": 60,
     "startedAt": "2026-12-06T18:28:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_notbubbaa_-{width}x{height}.jpg",
     "rank": 127,
@@ -399,7 +387,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "Watch me lose",
-    "viewers": 11,
+    "viewers": 12,
     "startedAt": "2026-12-06T20:14:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 162,
@@ -447,7 +435,7 @@
     "login": "elmeromeyer",
     "displayName": "elmeromeyer",
     "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!",
-    "viewers": 6,
+    "viewers": 8,
     "startedAt": "2026-12-06T21:13:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
     "rank": 285,
@@ -459,36 +447,16 @@
     "login": "lamp",
     "displayName": "lamp",
     "title": "whats up party people, no cam for a bit hella tech issues. | lampischiller Lampiscute lamphasrizz #verseclipcontest",
-    "viewers": 107,
+    "viewers": 109,
     "startedAt": "2026-12-06T21:21:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 322,
     "name": "lamp#5944",
     "rankScore": 54325,
     "matchedBy": "name"
-   },
-   {
-    "login": "lepitch0u",
-    "displayName": "lePitch0u",
-    "title": "Le Retour du Fou en Mode Chill | La last",
-    "viewers": 2,
-    "startedAt": "2026-12-06T19:04:02Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lepitch0u-{width}x{height}.jpg",
-    "rank": 485,
-    "name": "LePitch0uTTV#3428",
-    "rankScore": 52059,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
-   {
-    "login": "lucas03gs",
-    "displayName": "lucas03gs",
-    "title": "Sabor Ruby?, TheFinals",
-    "viewers": 3,
-    "startedAt": "2026-12-06T19:44:46Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
-   },
    {
     "login": "xtr3vex",
     "displayName": "xtr3vex",
@@ -496,6 +464,14 @@
     "viewers": 2,
     "startedAt": "2026-12-06T14:55:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+   },
+   {
+    "login": "lucas03gs",
+    "displayName": "lucas03gs",
+    "title": "Sabor Ruby?, TheFinals",
+    "viewers": 2,
+    "startedAt": "2026-12-06T19:44:46Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    },
    {
     "login": "s3v3ri7y",

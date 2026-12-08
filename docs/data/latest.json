@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T13:40:32Z",
+ "generatedAt": "2026-12-08T13:50:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-08T13:35:33Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 24,
  "allActive": 149,
  "rubyShare": 0.1611,
- "steamPlayers": 7756,
+ "steamPlayers": 7942,
  "rubyCutoff": 52039,
  "grinding": [
   {
@@ -83,7 +83,7 @@
    "delta": 88,
    "rankScore": 60872,
    "club": "VGG",
-   "twitch": null
+   "twitch": "etelco"
   },
   {
    "rank": 103,
@@ -208,14 +208,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-08T13:40:32Z",
-  "totalStreams": 55,
+  "checkedAt": "2026-12-08T13:50:30Z",
+  "totalStreams": 62,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // BUY THE NFINITE BUNDLE !youtube !discord !coaching",
-    "viewers": 66,
+    "viewers": 69,
     "startedAt": "2026-12-08T09:52:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -227,7 +227,7 @@
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "really short strim v7",
-    "viewers": 70,
+    "viewers": 74,
     "startedAt": "2026-12-08T08:49:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 22,
@@ -239,7 +239,7 @@
     "login": "elfloridogaming",
     "displayName": "ElFloridoGaming",
     "title": "BACK TO THE FINALS",
-    "viewers": 33,
+    "viewers": 30,
     "startedAt": "2026-12-08T08:37:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
     "rank": 67,
@@ -251,23 +251,35 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 5,
+    "viewers": 7,
     "startedAt": "2026-12-08T13:13:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 95,
     "name": "Ilprune#5174",
     "rankScore": 60906,
     "matchedBy": "name"
+   },
+   {
+    "login": "etelco",
+    "displayName": "Etelco",
+    "title": "BRUH | Embark Partner 💎 !coaching",
+    "viewers": 11,
+    "startedAt": "2026-12-08T13:38:13Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
+    "rank": 96,
+    "name": "Etelco#8323",
+    "rankScore": 60872,
+    "matchedBy": "name"
    }
   ],
   "titleMentions": [
    {
-    "login": "niceboyx_x",
-    "displayName": "NiceBoyx_x",
-    "title": "Solo Ranked Grinding!? Top 500 Ruby Heavy!",
-    "viewers": 14,
-    "startedAt": "2026-12-08T08:41:08Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_niceboyx_x-{width}x{height}.jpg"
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 0,
+    "startedAt": "2026-12-08T13:35:33Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    }
   ]
  },

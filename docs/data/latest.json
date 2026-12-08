@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T02:00:31Z",
+ "generatedAt": "2026-12-08T02:10:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-08T01:43:55Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 50,
  "allActive": 326,
  "rubyShare": 0.1534,
- "steamPlayers": 11388,
+ "steamPlayers": 11344,
  "rubyCutoff": 51999,
  "grinding": [
   {
@@ -416,19 +416,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-08T02:00:31Z",
-  "totalStreams": 208,
+  "checkedAt": "2026-12-08T02:10:31Z",
+  "totalStreams": 200,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "TGM26 Winner | Ranked Gaming",
-    "viewers": 78,
+    "viewers": 80,
     "startedAt": "2026-12-07T19:52:54Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 170,
     "name": "stewj#8610",
     "rankScore": 58024,
+    "matchedBy": "name"
+   },
+   {
+    "login": "antiparty",
+    "displayName": "Antiparty",
+    "title": "[DROPS] gimmie a random red  - !finalsRS !yt !discord",
+    "viewers": 4,
+    "startedAt": "2026-12-08T01:12:30Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
+    "rank": 188,
+    "name": "Antiparty#0866",
+    "rankScore": 57529,
     "matchedBy": "name"
    },
    {
@@ -447,7 +459,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "World's Oldest Living Man Plays Game(Real I'm 157yrs old) - !Coach - Embark Partner - VGG Coach",
-    "viewers": 51,
+    "viewers": 54,
     "startedAt": "2026-12-08T01:13:42Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 339,
@@ -459,7 +471,7 @@
     "login": "vankog404",
     "displayName": "vankog404",
     "title": "mgl32 Ранкед",
-    "viewers": 18,
+    "viewers": 16,
     "startedAt": "2026-12-08T00:36:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_vankog404-{width}x{height}.jpg",
     "rank": 406,
@@ -470,20 +482,12 @@
   ],
   "titleMentions": [
    {
-    "login": "cl_bubbles",
-    "displayName": "cl_bubbles",
-    "title": "The only ruby cl-40 -Belly slappin - [Noobin on my toob]",
-    "viewers": 3,
-    "startedAt": "2026-12-07T23:54:40Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl_bubbles-{width}x{height}.jpg"
-   },
-   {
-    "login": "xtr3vex",
-    "displayName": "xtr3vex",
-    "title": "Oooiiiweeee The Finals!!! Comp - WE GOT A TEAM!!!!!!! Grind To Ruby!!!???!!?!?!?",
-    "viewers": 3,
-    "startedAt": "2026-12-08T01:58:16Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+    "login": "epi_1108",
+    "displayName": "Epi_1108",
+    "title": "| S3-S9 RUBY SWORD PLAYER |",
+    "viewers": 4,
+    "startedAt": "2026-12-08T01:52:06Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epi_1108-{width}x{height}.jpg"
    },
    {
     "login": "progamerdx1",
@@ -492,6 +496,22 @@
     "viewers": 2,
     "startedAt": "2026-12-07T20:26:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
+   },
+   {
+    "login": "cl_bubbles",
+    "displayName": "cl_bubbles",
+    "title": "The only ruby cl-40 -Belly slappin - [Noobin on my toob]",
+    "viewers": 2,
+    "startedAt": "2026-12-07T23:54:40Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl_bubbles-{width}x{height}.jpg"
+   },
+   {
+    "login": "xtr3vex",
+    "displayName": "xtr3vex",
+    "title": "Oooiiiweeee The Finals!!! Comp - WE GOT A TEAM!!!!!!! Grind To Ruby!!!???!!?!?!?",
+    "viewers": 2,
+    "startedAt": "2026-12-08T01:58:16Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
    }
   ]
  },

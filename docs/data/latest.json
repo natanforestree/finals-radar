@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:50:31Z",
+ "generatedAt": "2026-12-08T16:00:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-08T15:39:51Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 225,
  "rubyShare": 0.1511,
- "steamPlayers": 9544,
+ "steamPlayers": 9676,
  "rubyCutoff": 52100,
  "grinding": [
   {
@@ -163,7 +163,7 @@
    "delta": 85,
    "rankScore": 61129,
    "club": "VGG",
-   "twitch": "etelco"
+   "twitch": null
   },
   {
    "rank": 105,
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-08T15:50:31Z",
-  "totalStreams": 70,
+  "checkedAt": "2026-12-08T16:00:34Z",
+  "totalStreams": 68,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "Viewer Custom Games // BUY THE NFINITE BUNDLE !youtube !discord !coaching",
-    "viewers": 128,
+    "viewers": 160,
     "startedAt": "2026-12-08T09:52:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -304,22 +304,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "etelco",
-    "displayName": "Etelco",
-    "title": "BRUH | Embark Partner 💎 !coaching",
-    "viewers": 66,
-    "startedAt": "2026-12-08T13:38:13Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
-    "rank": 89,
-    "name": "Etelco#8323",
-    "rankScore": 61129,
-    "matchedBy": "name"
-   },
-   {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 10,
+    "viewers": 13,
     "startedAt": "2026-12-08T13:13:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 96,
@@ -333,9 +321,17 @@
     "login": "jaydenneirbo",
     "displayName": "jaydenneirbo",
     "title": "CASHOUT GRINDAGE | TOP 100 CASHOUT PLAYER | GET IN HERE | !youtube !discord",
-    "viewers": 9,
+    "viewers": 14,
     "startedAt": "2026-12-08T15:33:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
+   },
+   {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-08T13:35:33Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
    {
     "login": "pedross",
@@ -346,12 +342,12 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pedross-{width}x{height}.jpg"
    },
    {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-08T13:35:33Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+    "login": "cosegf",
+    "displayName": "coseGF",
+    "title": "💎!THE FINALS SESAON 12 SILVER-RUBY!!💫",
+    "viewers": 0,
+    "startedAt": "2026-12-08T15:47:58Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cosegf-{width}x{height}.jpg"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-08T15:10:32Z",
+ "generatedAt": "2026-12-08T15:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-08T15:09:33Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 28,
  "allActive": 238,
  "rubyShare": 0.1176,
- "steamPlayers": 8993,
+ "steamPlayers": 9124,
  "rubyCutoff": 52084,
  "grinding": [
   {
@@ -59,7 +59,7 @@
    "delta": 47,
    "rankScore": 64655,
    "club": "5F",
-   "twitch": "naghostx6"
+   "twitch": null
   },
   {
    "rank": 29,
@@ -240,14 +240,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-08T15:10:32Z",
+  "checkedAt": "2026-12-08T15:20:31Z",
   "totalStreams": 68,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "RANK #1 // BUY THE NFINITE BUNDLE !youtube !discord !coaching",
-    "viewers": 95,
+    "viewers": 96,
     "startedAt": "2026-12-08T09:52:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -256,22 +256,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "naghostx6",
-    "displayName": "NAGHOSTX6",
-    "title": "really short strim v7",
-    "viewers": 78,
-    "startedAt": "2026-12-08T08:49:34Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
-    "rank": 22,
-    "name": "NAGHOSTX6#0212",
-    "rankScore": 64655,
-    "matchedBy": "name"
-   },
-   {
     "login": "etelco",
     "displayName": "Etelco",
     "title": "BRUH | Embark Partner 💎 !coaching",
-    "viewers": 35,
+    "viewers": 34,
     "startedAt": "2026-12-08T13:38:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
     "rank": 90,
@@ -283,7 +271,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 7,
+    "viewers": 5,
     "startedAt": "2026-12-08T13:13:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 96,
@@ -293,6 +281,14 @@
    }
   ],
   "titleMentions": [
+   {
+    "login": "pedross",
+    "displayName": "Pedross",
+    "title": "SEASON 12 [CZ,ENG] FINALS | DIA lobby | Long ride to a RUBY",
+    "viewers": 1,
+    "startedAt": "2026-12-08T14:11:37Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pedross-{width}x{height}.jpg"
+   },
    {
     "login": "opportunehook9",
     "displayName": "OpportuneHook9",
@@ -308,14 +304,6 @@
     "viewers": 1,
     "startedAt": "2026-12-08T14:13:54Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bono001-{width}x{height}.jpg"
-   },
-   {
-    "login": "pedross",
-    "displayName": "Pedross",
-    "title": "SEASON 12 [CZ,ENG] FINALS | DIA lobby | Long ride to a RUBY",
-    "viewers": 0,
-    "startedAt": "2026-12-08T14:11:37Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pedross-{width}x{height}.jpg"
    }
   ]
  },

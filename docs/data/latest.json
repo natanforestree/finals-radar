@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T16:20:34Z",
+ "generatedAt": "2026-12-09T16:30:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-09T16:16:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 228,
  "rubyShare": 0.1491,
- "steamPlayers": 9000,
+ "steamPlayers": 9306,
  "rubyCutoff": 52269,
  "grinding": [
   {
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-09T16:20:34Z",
-  "totalStreams": 93,
+  "checkedAt": "2026-12-09T16:30:32Z",
+  "totalStreams": 96,
   "rubyLive": [
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 17,
+    "viewers": 20,
     "startedAt": "2026-12-09T13:17:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 99,
@@ -319,12 +319,24 @@
     "login": "lasagnattv",
     "displayName": "LasagnaTTV",
     "title": "solo que ranked |TGM25/26 WINNER",
-    "viewers": 49,
+    "viewers": 78,
     "startedAt": "2026-12-09T16:07:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lasagnattv-{width}x{height}.jpg",
     "rank": 177,
     "name": "LasagnaTTV#4865",
     "rankScore": 58034,
+    "matchedBy": "name"
+   },
+   {
+    "login": "tiger5016",
+    "displayName": "Tiger5016",
+    "title": "RUBY RANKED GAMING!!!",
+    "viewers": 2,
+    "startedAt": "2026-12-09T16:25:47Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tiger5016-{width}x{height}.jpg",
+    "rank": 204,
+    "name": "Tiger5016#9456",
+    "rankScore": 57483,
     "matchedBy": "name"
    }
   ],

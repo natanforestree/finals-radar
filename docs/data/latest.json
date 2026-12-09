@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T03:10:31Z",
+ "generatedAt": "2026-12-09T03:20:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-09T03:04:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 337,
  "rubyShare": 0.1217,
- "steamPlayers": 11634,
+ "steamPlayers": 11565,
  "rubyCutoff": 52160,
  "grinding": [
   {
@@ -163,7 +163,7 @@
    "delta": -136,
    "rankScore": 56242,
    "club": "NTMR",
-   "twitch": null
+   "twitch": "cueteepai"
   },
   {
    "rank": 273,
@@ -344,14 +344,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-09T03:10:31Z",
-  "totalStreams": 179,
+  "checkedAt": "2026-12-09T03:20:32Z",
+  "totalStreams": 189,
   "rubyLive": [
    {
     "login": "hatedvii",
     "displayName": "HatedVII",
     "title": "Top chile light ruby on quick cash |  !discord !clip",
-    "viewers": 5,
+    "viewers": 4,
     "startedAt": "2026-12-09T02:50:19Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_hatedvii-{width}x{height}.jpg",
     "rank": 81,
@@ -363,7 +363,7 @@
     "login": "stewj",
     "displayName": "stewj",
     "title": "TGM26 Winner | Ranked Gaming",
-    "viewers": 128,
+    "viewers": 124,
     "startedAt": "2026-12-08T22:40:16Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 142,
@@ -372,10 +372,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "cueteepai",
+    "displayName": "cueteepai",
+    "title": "THE FASTEST SPEAR HEAVY IN TOP 500! 👑| -1K RS! (causal games, short stream)",
+    "viewers": 4,
+    "startedAt": "2026-12-09T03:09:44Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
+    "rank": 252,
+    "name": "cueteepai.tv#9915",
+    "rankScore": 56242,
+    "matchedBy": "name"
+   },
+   {
     "login": "appoh",
     "displayName": "Appoh",
     "title": "Testing PD 150/151/155 - !Coach - Embark Partner - VGG Coach",
-    "viewers": 49,
+    "viewers": 54,
     "startedAt": "2026-12-09T01:03:45Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 346,

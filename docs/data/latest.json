@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-09T08:20:30Z",
+ "generatedAt": "2026-12-09T08:30:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-09T08:08:36Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 184,
  "rubyShare": 0.2228,
- "steamPlayers": 5884,
+ "steamPlayers": 5711,
  "rubyCutoff": 52241,
  "grinding": [
   {
@@ -35,7 +35,7 @@
    "delta": 58,
    "rankScore": 63499,
    "club": null,
-   "twitch": "sly_mee"
+   "twitch": null
   },
   {
    "rank": 63,
@@ -115,7 +115,7 @@
    "delta": 82,
    "rankScore": 61310,
    "club": "MOON",
-   "twitch": "digcron"
+   "twitch": null
   },
   {
    "rank": 97,
@@ -344,43 +344,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-09T08:20:30Z",
+  "checkedAt": "2026-12-09T08:30:32Z",
   "totalStreams": 78,
   "rubyLive": [
-   {
-    "login": "sly_mee",
-    "displayName": "sly_mee",
-    "title": "Its time to crashout on the cashout|TOP 30 RANKED PLAYER| I GOT AFFILIATE",
-    "viewers": 3,
-    "startedAt": "2026-12-09T04:23:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
-    "rank": 28,
-    "name": "Sly#1640",
-    "rankScore": 63499,
-    "matchedBy": "name"
-   },
-   {
-    "login": "digcron",
-    "displayName": "digcron",
-    "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 98,
-    "startedAt": "2026-12-09T04:22:05Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
-    "rank": 87,
-    "name": "Digcron.TTV#3309",
-    "rankScore": 61310,
-    "matchedBy": "name"
-   },
    {
     "login": "zetoniez",
     "displayName": "zetoniez",
     "title": "Chill late night rank! SOLO que??",
-    "viewers": 16,
+    "viewers": 15,
     "startedAt": "2026-12-09T07:09:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zetoniez-{width}x{height}.jpg",
     "rank": 347,
     "name": "ZeToniezTTV#1849",
     "rankScore": 54419,
+    "matchedBy": "name"
+   },
+   {
+    "login": "snake_nade",
+    "displayName": "Snake_Nade",
+    "title": "100usd in !GIVEAWAY (in muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
+    "viewers": 19,
+    "startedAt": "2026-12-09T08:13:12Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
+    "rank": 353,
+    "name": "Snake_Nade#0401",
+    "rankScore": 54283,
     "matchedBy": "name"
    }
   ],

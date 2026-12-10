@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T07:00:31Z",
+ "generatedAt": "2026-12-10T07:10:39Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-10T06:42:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 26,
  "allActive": 196,
  "rubyShare": 0.1327,
- "steamPlayers": 6397,
+ "steamPlayers": 6145,
  "rubyCutoff": 52309,
  "grinding": [
   {
@@ -224,14 +224,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-10T07:00:31Z",
-  "totalStreams": 107,
+  "checkedAt": "2026-12-10T07:10:39Z",
+  "totalStreams": 104,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "THE FINALS RAGEBAIT|TOP 30 RANKED PLAYER| I GOT AFFILIATE",
-    "viewers": 4,
+    "viewers": 2,
     "startedAt": "2026-12-10T04:43:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 30,
@@ -243,12 +243,24 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 86,
+    "viewers": 71,
     "startedAt": "2026-12-10T04:48:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 91,
     "name": "Digcron.TTV#3309",
     "rankScore": 61272,
+    "matchedBy": "name"
+   },
+   {
+    "login": "yangdoun",
+    "displayName": "yangdoun",
+    "title": "Hello, It's still raining here.",
+    "viewers": 0,
+    "startedAt": "2026-12-10T07:09:00Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yangdoun-{width}x{height}.jpg",
+    "rank": 272,
+    "name": "YangDoun#0398",
+    "rankScore": 55991,
     "matchedBy": "name"
    }
   ],

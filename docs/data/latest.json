@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T03:40:35Z",
+ "generatedAt": "2026-12-10T03:50:33Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-10T03:39:06Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 50,
  "allActive": 309,
  "rubyShare": 0.1618,
- "steamPlayers": 10645,
+ "steamPlayers": 10564,
  "rubyCutoff": 52294,
  "grinding": [
   {
@@ -339,7 +339,7 @@
    "delta": 219,
    "rankScore": 54238,
    "club": "APES",
-   "twitch": "def_noxttv"
+   "twitch": null
   },
   {
    "rank": 382,
@@ -416,14 +416,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-10T03:40:35Z",
-  "totalStreams": 162,
+  "checkedAt": "2026-12-10T03:50:33Z",
+  "totalStreams": 145,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "TGM26 Winner | Ranked Gaming",
-    "viewers": 109,
+    "viewers": 95,
     "startedAt": "2026-12-09T20:28:20Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 105,
@@ -435,7 +435,7 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "finals",
-    "viewers": 65,
+    "viewers": 53,
     "startedAt": "2026-12-09T20:33:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 151,
@@ -447,55 +447,31 @@
     "login": "elmeromeyer",
     "displayName": "elmeromeyer",
     "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!",
-    "viewers": 4,
+    "viewers": 6,
     "startedAt": "2026-12-10T03:19:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
     "rank": 318,
     "name": "Elmeromeyer#3391",
     "rankScore": 54969,
     "matchedBy": "name"
-   },
-   {
-    "login": "def_noxttv",
-    "displayName": "def_noxTTV",
-    "title": "Ranked with Your Favorite Med (DROPS)",
-    "viewers": 3,
-    "startedAt": "2026-12-10T00:19:51Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
-    "rank": 364,
-    "name": "def.nox#9033",
-    "rankScore": 54238,
-    "matchedBy": "name"
-   },
-   {
-    "login": "standbyluke7",
-    "displayName": "StandbyLuke7",
-    "title": "PB For Funziez",
-    "viewers": 4,
-    "startedAt": "2026-12-10T00:05:39Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_standbyluke7-{width}x{height}.jpg",
-    "rank": 475,
-    "name": "StandbyLuke7#3105",
-    "rankScore": 52631,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
    {
-    "login": "egman39",
-    "displayName": "egman39",
-    "title": "TOP 500 GRIND W/ FOLLOWERS",
-    "viewers": 1,
-    "startedAt": "2026-12-10T03:35:09Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   },
-   {
     "login": "evsitn",
     "displayName": "evsitn",
     "title": "[Drops Enabled] Duo Queuing Ruby | 2nd Week On PC | Flex Player | Trying To Join An Esport Team !socials !setup !controller",
-    "viewers": 1,
+    "viewers": 3,
     "startedAt": "2026-12-10T02:59:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
+   },
+   {
+    "login": "egman39",
+    "displayName": "egman39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 2,
+    "startedAt": "2026-12-10T03:35:09Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    },
    {
     "login": "andurilc",
@@ -509,7 +485,7 @@
     "login": "curse_brick",
     "displayName": "curse_brick",
     "title": "On the way to the top 500",
-    "viewers": 0,
+    "viewers": 1,
     "startedAt": "2026-12-10T03:03:20Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_curse_brick-{width}x{height}.jpg"
    }

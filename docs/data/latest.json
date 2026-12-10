@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:20:36Z",
+ "generatedAt": "2026-12-10T05:30:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-10T05:12:41Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 27,
  "allActive": 298,
  "rubyShare": 0.0906,
- "steamPlayers": 8378,
+ "steamPlayers": 8232,
  "rubyCutoff": 52294,
  "grinding": [
   {
@@ -147,7 +147,7 @@
    "delta": -383,
    "rankScore": 54760,
    "club": null,
-   "twitch": "elmeromeyer"
+   "twitch": null
   },
   {
    "rank": 342,
@@ -232,14 +232,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-10T05:20:36Z",
-  "totalStreams": 130,
+  "checkedAt": "2026-12-10T05:30:31Z",
+  "totalStreams": 128,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "THE FINALS RAGEBAIT|TOP 30 RANKED PLAYER| I GOT AFFILIATE",
+    "viewers": 1,
+    "startedAt": "2026-12-10T04:43:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 29,
+    "name": "Sly#1640",
+    "rankScore": 63556,
+    "matchedBy": "name"
+   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 56,
+    "viewers": 49,
     "startedAt": "2026-12-10T04:48:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 90,
@@ -251,7 +263,7 @@
     "login": "stewj",
     "displayName": "stewj",
     "title": "TGM26 Winner | Ranked Gaming",
-    "viewers": 62,
+    "viewers": 61,
     "startedAt": "2026-12-09T20:28:20Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 102,
@@ -263,7 +275,7 @@
     "login": "knot4long",
     "displayName": "knot4long",
     "title": "SOLO Q CASUAL RUBY RANK👻 THE FINALS GOD I LOVE THIS GAME!!!",
-    "viewers": 4,
+    "viewers": 3,
     "startedAt": "2026-12-10T03:48:03Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_knot4long-{width}x{height}.jpg",
     "rank": 141,
@@ -275,24 +287,12 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "finals",
-    "viewers": 42,
+    "viewers": 54,
     "startedAt": "2026-12-09T20:33:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 147,
     "name": "normalize#0130",
     "rankScore": 59365,
-    "matchedBy": "name"
-   },
-   {
-    "login": "elmeromeyer",
-    "displayName": "elmeromeyer",
-    "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!",
-    "viewers": 3,
-    "startedAt": "2026-12-10T03:19:31Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
-    "rank": 331,
-    "name": "Elmeromeyer#3391",
-    "rankScore": 54760,
     "matchedBy": "name"
    }
   ],

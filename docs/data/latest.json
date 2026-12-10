@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-10T05:30:31Z",
+ "generatedAt": "2026-12-10T05:40:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-10T05:12:41Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 27,
  "allActive": 298,
  "rubyShare": 0.0906,
- "steamPlayers": 8232,
+ "steamPlayers": 7876,
  "rubyCutoff": 52294,
  "grinding": [
   {
@@ -35,7 +35,7 @@
    "delta": 87,
    "rankScore": 60943,
    "club": "NTMR",
-   "twitch": "stewj"
+   "twitch": null
   },
   {
    "rank": 120,
@@ -67,7 +67,7 @@
    "delta": 108,
    "rankScore": 59365,
    "club": "LUMN",
-   "twitch": "normalize"
+   "twitch": null
   },
   {
    "rank": 159,
@@ -232,8 +232,8 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-10T05:30:31Z",
-  "totalStreams": 128,
+  "checkedAt": "2026-12-10T05:40:31Z",
+  "totalStreams": 119,
   "rubyLive": [
    {
     "login": "sly_mee",
@@ -251,24 +251,12 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 49,
+    "viewers": 44,
     "startedAt": "2026-12-10T04:48:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 90,
     "name": "Digcron.TTV#3309",
     "rankScore": 61233,
-    "matchedBy": "name"
-   },
-   {
-    "login": "stewj",
-    "displayName": "stewj",
-    "title": "TGM26 Winner | Ranked Gaming",
-    "viewers": 61,
-    "startedAt": "2026-12-09T20:28:20Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
-    "rank": 102,
-    "name": "stewj#8610",
-    "rankScore": 60943,
     "matchedBy": "name"
    },
    {
@@ -281,18 +269,6 @@
     "rank": 141,
     "name": "TTVKNOT4LONG#3794",
     "rankScore": 59601,
-    "matchedBy": "name"
-   },
-   {
-    "login": "normalize",
-    "displayName": "normalize",
-    "title": "finals",
-    "viewers": 54,
-    "startedAt": "2026-12-09T20:33:58Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
-    "rank": 147,
-    "name": "normalize#0130",
-    "rankScore": 59365,
     "matchedBy": "name"
    }
   ],

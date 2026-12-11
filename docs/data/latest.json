@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T17:40:32Z",
+ "generatedAt": "2026-12-11T17:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-11T17:37:24Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 52,
  "allActive": 343,
  "rubyShare": 0.1516,
- "steamPlayers": 12227,
+ "steamPlayers": 12360,
  "rubyCutoff": 52565,
  "grinding": [
   {
@@ -59,7 +59,7 @@
    "delta": 42,
    "rankScore": 65279,
    "club": "5F",
-   "twitch": "naghostx6"
+   "twitch": null
   },
   {
    "rank": 53,
@@ -432,14 +432,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-11T17:40:32Z",
-  "totalStreams": 114,
+  "checkedAt": "2026-12-11T17:50:31Z",
+  "totalStreams": 107,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[99xDROPS] Rank #1 type shii //  // THANK YOU FOR 10K FOLLOWERS !youtube !discord !coaching",
-    "viewers": 156,
+    "viewers": 152,
     "startedAt": "2026-12-11T10:07:45Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -448,34 +448,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "naghostx6",
-    "displayName": "NAGHOSTX6",
-    "title": "[🎁DROPS] MAKE FCAR GREAT AGAIN PLS",
-    "viewers": 98,
-    "startedAt": "2026-12-11T11:16:13Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
-    "rank": 20,
-    "name": "NAGHOSTX6#0212",
-    "rankScore": 65279,
-    "matchedBy": "name"
-   },
-   {
-    "login": "ilprune",
-    "displayName": "Ilprune",
-    "title": "The Finals RANKED",
-    "viewers": 15,
-    "startedAt": "2026-12-11T13:07:04Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
-    "rank": 108,
-    "name": "Ilprune#5174",
-    "rankScore": 60906,
-    "matchedBy": "name"
-   },
-   {
     "login": "impieux",
     "displayName": "impieux",
     "title": "[x99 DROPS] CONTROLLER RUBY RANKED :  x55 ruby clanka",
-    "viewers": 16,
+    "viewers": 15,
     "startedAt": "2026-12-11T17:31:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 280,
@@ -486,20 +462,20 @@
   ],
   "titleMentions": [
    {
-    "login": "jaydenneirbo",
-    "displayName": "jaydenneirbo",
-    "title": "12.7 UPDATE GRINDAGE !patch | TOP 100 CASHOUT PLAYER | GET IN HERE | !youtube !discord",
-    "viewers": 12,
-    "startedAt": "2026-12-11T15:45:52Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
-   },
-   {
     "login": "arkhamatictf",
     "displayName": "arkhamatictf",
     "title": "TOP 500 SOLOQ GAMEPLAY! the best  indian player on the finals!",
-    "viewers": 10,
+    "viewers": 8,
     "startedAt": "2026-12-11T16:48:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_arkhamatictf-{width}x{height}.jpg"
+   },
+   {
+    "login": "jaydenneirbo",
+    "displayName": "jaydenneirbo",
+    "title": "12.7 UPDATE GRINDAGE !patch | TOP 100 CASHOUT PLAYER | GET IN HERE | !youtube !discord",
+    "viewers": 7,
+    "startedAt": "2026-12-11T15:45:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
    }
   ]
  },

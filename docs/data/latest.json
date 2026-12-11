@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-11T07:50:33Z",
+ "generatedAt": "2026-12-11T08:00:38Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-11T07:39:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 216,
  "rubyShare": 0.1574,
- "steamPlayers": 6579,
+ "steamPlayers": 6236,
  "rubyCutoff": 52475,
  "grinding": [
   {
@@ -19,7 +19,7 @@
    "delta": 53,
    "rankScore": 63930,
    "club": null,
-   "twitch": null
+   "twitch": "sly_mee"
   },
   {
    "rank": 57,
@@ -288,14 +288,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-11T07:50:33Z",
-  "totalStreams": 105,
+  "checkedAt": "2026-12-11T08:00:38Z",
+  "totalStreams": 102,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "TIME TO JINGLE MY BELLS|TOP 30 RANKED THE FINALS PLAYER| I GOT AFFILIATE",
+    "viewers": 1,
+    "startedAt": "2026-12-11T03:54:03Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 26,
+    "name": "Sly#1640",
+    "rankScore": 63930,
+    "matchedBy": "name"
+   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 149,
+    "viewers": 142,
     "startedAt": "2026-12-11T04:11:27Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 95,
@@ -307,7 +319,7 @@
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] LIGHT BUFFS FOR SOME REASON YAY",
-    "viewers": 60,
+    "viewers": 50,
     "startedAt": "2026-12-11T04:23:24Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 307,
@@ -319,7 +331,7 @@
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "drops!  !GIVEAWAY (muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 143,
+    "viewers": 135,
     "startedAt": "2026-12-11T05:00:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 327,
@@ -331,7 +343,7 @@
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 256,
+    "viewers": 263,
     "startedAt": "2026-12-10T23:03:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 399,
@@ -352,16 +364,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 2,
-    "startedAt": "2026-12-11T05:28:44Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T04:10:32Z",
+ "generatedAt": "2026-12-12T04:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-12T04:03:47Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 53,
  "allActive": 330,
  "rubyShare": 0.1606,
- "steamPlayers": 12741,
+ "steamPlayers": 12713,
  "rubyCutoff": 52645,
  "grinding": [
   {
@@ -163,7 +163,7 @@
    "delta": 131,
    "rankScore": 57721,
    "club": "NTMR",
-   "twitch": "cueteepai"
+   "twitch": null
   },
   {
    "rank": 212,
@@ -371,7 +371,7 @@
    "delta": 196,
    "rankScore": 53958,
    "club": "FRE5H",
-   "twitch": "itswiztv"
+   "twitch": null
   },
   {
    "rank": 432,
@@ -440,14 +440,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-12T04:10:32Z",
-  "totalStreams": 213,
+  "checkedAt": "2026-12-12T04:20:31Z",
+  "totalStreams": 210,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) CHAMPS BUNDLE OUT NOW!!!! BEST WAY TO SUPPORT ME AND THE TEAM!!!!!!! | TGM26 Winner | Ranked Gaming",
-    "viewers": 55,
+    "viewers": 80,
     "startedAt": "2026-12-12T03:05:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 52,
@@ -459,24 +459,12 @@
     "login": "bobiduity",
     "displayName": "bobiduity",
     "title": "Prime Time BABY | The Finals | Ruby Speed Run",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-12T01:38:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
     "rank": 208,
     "name": "bobiduity#2959",
     "rankScore": 57725,
-    "matchedBy": "name"
-   },
-   {
-    "login": "cueteepai",
-    "displayName": "cueteepai",
-    "title": "THE FASTEST SPEAR HEAVY IN TOP 500! 👑| GETTING SOME RS WITH MY TEAM!",
-    "viewers": 8,
-    "startedAt": "2026-12-12T04:01:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
-    "rank": 209,
-    "name": "cueteepai.tv#9915",
-    "rankScore": 57721,
     "matchedBy": "name"
    },
    {
@@ -490,18 +478,6 @@
     "name": "drak#4522",
     "rankScore": 56897,
     "matchedBy": "name"
-   },
-   {
-    "login": "itswiztv",
-    "displayName": "itswiztv",
-    "title": "SCRIMS IN PREP FOR TOURNEY TOMORROW",
-    "viewers": 1,
-    "startedAt": "2026-12-12T00:39:29Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_itswiztv-{width}x{height}.jpg",
-    "rank": 405,
-    "name": "ItsWizTv#1160",
-    "rankScore": 53958,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
@@ -514,10 +490,26 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
    },
    {
+    "login": "crucified02",
+    "displayName": "crucified02",
+    "title": "Playing The Finals solo queue top 500 gameplay",
+    "viewers": 2,
+    "startedAt": "2026-12-12T04:02:56Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crucified02-{width}x{height}.jpg"
+   },
+   {
     "login": "evsitn",
     "displayName": "evsitn",
     "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
-    "viewers": 3,
+    "viewers": 2,
+    "startedAt": "2026-12-12T02:52:19Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
+   },
+   {
+    "login": "evsitn",
+    "displayName": "evsitn",
+    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
+    "viewers": 2,
     "startedAt": "2026-12-12T02:52:19Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    },

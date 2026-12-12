@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T22:40:31Z",
+ "generatedAt": "2026-12-12T22:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-12T22:34:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 48,
  "allActive": 412,
  "rubyShare": 0.1165,
- "steamPlayers": 16104,
+ "steamPlayers": 15784,
  "rubyCutoff": 52822,
  "grinding": [
   {
@@ -51,7 +51,7 @@
    "delta": 49,
    "rankScore": 64376,
    "club": null,
-   "twitch": null
+   "twitch": "sly_mee"
   },
   {
    "rank": 46,
@@ -400,14 +400,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-12T22:40:31Z",
-  "totalStreams": 199,
+  "checkedAt": "2026-12-12T22:50:31Z",
+  "totalStreams": 196,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "CRASHIN OUT ND CASHIN OUT|TOP 30 RANKED THE FINALS PLAYER| I GOT AFFILIATE",
+    "viewers": 3,
+    "startedAt": "2026-12-12T19:55:18Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 25,
+    "name": "Sly#1640",
+    "rankScore": 64376,
+    "matchedBy": "name"
+   },
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "(new drops) i love this game i love this game i love this game | lampischiller lampisgaming lampisgreenlion #verseclipcontest",
-    "viewers": 108,
+    "viewers": 119,
     "startedAt": "2026-12-12T22:00:33Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 94,
@@ -416,22 +428,22 @@
     "matchedBy": "name"
    },
    {
-    "login": "zyllm",
-    "displayName": "Zyllm",
-    "title": "#1 Hungover Uncle | Experimenting",
-    "viewers": 1,
-    "startedAt": "2026-12-12T20:15:26Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
-    "rank": 235,
-    "name": "ZyllmTv#0249",
-    "rankScore": 57255,
+    "login": "kdkiller6021",
+    "displayName": "KDKiller6021",
+    "title": "[DROPS] Short stream today, 93R back?",
+    "viewers": 8,
+    "startedAt": "2026-12-12T22:41:56Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
+    "rank": 320,
+    "name": "KDKiller6021#4000",
+    "rankScore": 55479,
     "matchedBy": "name"
    },
    {
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 94,
+    "viewers": 97,
     "startedAt": "2026-12-12T21:21:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 362,
@@ -443,7 +455,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] ranking myself !sens !roller !socials",
-    "viewers": 13,
+    "viewers": 15,
     "startedAt": "2026-12-12T19:45:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 374,
@@ -455,7 +467,7 @@
     "login": "grad",
     "displayName": "Grad",
     "title": "[drops] throwing shit in the wind | TRYING TO GET PARTNER PLUS! !song !prime !newvid",
-    "viewers": 21,
+    "viewers": 24,
     "startedAt": "2026-12-12T21:59:45Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 380,
@@ -474,20 +486,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    },
    {
-    "login": "bono001",
-    "displayName": "bono001",
-    "title": "top 250 cod top 500 the finlas",
-    "viewers": 2,
-    "startedAt": "2026-12-12T22:08:38Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bono001-{width}x{height}.jpg"
-   },
-   {
     "login": "isoboogs",
     "displayName": "isoboogs",
     "title": "The Best Light in The Game👨🏼‍🍳🦿Road to Ruby Start Now🫯♦️",
     "viewers": 1,
     "startedAt": "2026-12-12T22:23:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_isoboogs-{width}x{height}.jpg"
+   },
+   {
+    "login": "bono001",
+    "displayName": "bono001",
+    "title": "top 250 cod top 500 the finlas",
+    "viewers": 1,
+    "startedAt": "2026-12-12T22:08:38Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bono001-{width}x{height}.jpg"
    }
   ]
  },

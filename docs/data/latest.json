@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-12T05:40:33Z",
+ "generatedAt": "2026-12-12T05:50:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-12T05:32:17Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 40,
  "allActive": 282,
  "rubyShare": 0.1418,
- "steamPlayers": 11753,
+ "steamPlayers": 11479,
  "rubyCutoff": 52645,
  "grinding": [
   {
@@ -35,7 +35,7 @@
    "delta": -21,
    "rankScore": 64073,
    "club": null,
-   "twitch": null
+   "twitch": "sly_mee"
   },
   {
    "rank": 29,
@@ -187,7 +187,7 @@
    "delta": 55,
    "rankScore": 57857,
    "club": "AUREA",
-   "twitch": "bobiduity"
+   "twitch": null
   },
   {
    "rank": 207,
@@ -336,14 +336,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-12T05:40:33Z",
-  "totalStreams": 205,
+  "checkedAt": "2026-12-12T05:50:32Z",
+  "totalStreams": 210,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "TIME TO JINGLE MY BELLS|TOP 30 RANKED THE FINALS PLAYER| I GOT AFFILIATE",
+    "viewers": 2,
+    "startedAt": "2026-12-12T05:01:17Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 25,
+    "name": "Sly#1640",
+    "rankScore": 64073,
+    "matchedBy": "name"
+   },
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) CHAMPS BUNDLE OUT NOW!!!! BEST WAY TO SUPPORT ME AND THE TEAM!!!!!!! | TGM26 Winner | Ranked Gaming",
-    "viewers": 143,
+    "viewers": 127,
     "startedAt": "2026-12-12T03:05:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 45,
@@ -355,7 +367,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 51,
+    "viewers": 56,
     "startedAt": "2026-12-12T04:52:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 95,
@@ -376,22 +388,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "bobiduity",
-    "displayName": "bobiduity",
-    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
-    "viewers": 1,
-    "startedAt": "2026-12-12T01:38:50Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
-    "rank": 205,
-    "name": "bobiduity#2959",
-    "rankScore": 57857,
-    "matchedBy": "name"
-   },
-   {
     "login": "udrakoni",
     "displayName": "udrakoni",
     "title": "(DROPS) ELEVATE BUNDLE! BUY NOW! @elevategg",
-    "viewers": 17,
+    "viewers": 14,
     "startedAt": "2026-12-12T03:05:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_udrakoni-{width}x{height}.jpg",
     "rank": 248,
@@ -422,20 +422,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
    },
    {
-    "login": "egman39",
-    "displayName": "egman39",
-    "title": "TOP 500 GRIND W/ FOLLOWERS",
-    "viewers": 1,
-    "startedAt": "2026-12-12T05:08:11Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   },
-   {
     "login": "crucified02",
     "displayName": "crucified02",
     "title": "Playing The Finals solo queue top 500 gameplay",
     "viewers": 1,
     "startedAt": "2026-12-12T04:02:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crucified02-{width}x{height}.jpg"
+   },
+   {
+    "login": "egman39",
+    "displayName": "egman39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 1,
+    "startedAt": "2026-12-12T05:08:11Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    },
    {
     "login": "opportunehook9",

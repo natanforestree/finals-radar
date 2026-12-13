@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-13T03:10:30Z",
+ "generatedAt": "2026-12-13T03:20:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-13T03:05:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 54,
  "allActive": 324,
  "rubyShare": 0.1667,
- "steamPlayers": 12659,
+ "steamPlayers": 12624,
  "rubyCutoff": 52897,
  "grinding": [
   {
@@ -448,14 +448,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-13T03:10:30Z",
-  "totalStreams": 190,
+  "checkedAt": "2026-12-13T03:20:30Z",
+  "totalStreams": 194,
   "rubyLive": [
+   {
+    "login": "knot4long",
+    "displayName": "knot4long",
+    "title": "SHORT STRIM FINALS👻",
+    "viewers": 3,
+    "startedAt": "2026-12-13T03:16:12Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_knot4long-{width}x{height}.jpg",
+    "rank": 151,
+    "name": "TTVKNOT4LONG#3794",
+    "rankScore": 59601,
+    "matchedBy": "name"
+   },
    {
     "login": "appoh",
     "displayName": "Appoh",
     "title": "(!DROPS) Chillin' bruh - !Coach - Embark Partner - VGG Coach",
-    "viewers": 128,
+    "viewers": 115,
     "startedAt": "2026-12-13T00:40:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 331,
@@ -467,7 +479,7 @@
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 154,
+    "viewers": 151,
     "startedAt": "2026-12-12T21:21:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 339,
@@ -477,22 +489,6 @@
    }
   ],
   "titleMentions": [
-   {
-    "login": "evsitn",
-    "displayName": "evsitn",
-    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
-    "viewers": 4,
-    "startedAt": "2026-12-13T02:44:23Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
-   },
-   {
-    "login": "crucified02",
-    "displayName": "crucified02",
-    "title": "Securing Ruby come watch!!",
-    "viewers": 1,
-    "startedAt": "2026-12-13T01:21:32Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_crucified02-{width}x{height}.jpg"
-   },
    {
     "login": "crucified02",
     "displayName": "crucified02",
@@ -516,6 +512,14 @@
     "viewers": 1,
     "startedAt": "2026-12-12T22:23:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_isoboogs-{width}x{height}.jpg"
+   },
+   {
+    "login": "evsitn",
+    "displayName": "evsitn",
+    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
+    "viewers": 1,
+    "startedAt": "2026-12-13T02:44:23Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    },
    {
     "login": "drswager404",

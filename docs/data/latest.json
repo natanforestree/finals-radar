@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-14T17:40:31Z",
+ "generatedAt": "2026-12-14T17:50:33Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-14T17:32:41Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 42,
  "allActive": 275,
  "rubyShare": 0.1527,
- "steamPlayers": 11899,
+ "steamPlayers": 12352,
  "rubyCutoff": 53053,
  "grinding": [
   {
@@ -267,7 +267,7 @@
    "delta": 160,
    "rankScore": 55928,
    "club": "LZ0",
-   "twitch": "incgii"
+   "twitch": null
   },
   {
    "rank": 330,
@@ -352,14 +352,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-14T17:40:31Z",
-  "totalStreams": 123,
+  "checkedAt": "2026-12-14T17:50:33Z",
+  "totalStreams": 122,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[99xDROPS] Rank #1 World !youtube !discord !coaching",
-    "viewers": 106,
+    "viewers": 94,
     "startedAt": "2026-12-14T09:44:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -371,7 +371,7 @@
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "[🎁DROPS] really short strim v13 // high sens today",
-    "viewers": 172,
+    "viewers": 166,
     "startedAt": "2026-12-14T10:07:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 21,
@@ -383,7 +383,7 @@
     "login": "etelco",
     "displayName": "Etelco",
     "title": "REPEATER MAXING - New 2k monitor, new sens, just trying things | Embark Partner 💎 !coaching",
-    "viewers": 22,
+    "viewers": 31,
     "startedAt": "2026-12-14T15:59:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
     "rank": 113,
@@ -407,7 +407,7 @@
     "login": "zyllm",
     "displayName": "Zyllm",
     "title": "Imagine aim training on the wrong sens (couldn't be me)",
-    "viewers": 5,
+    "viewers": 20,
     "startedAt": "2026-12-14T17:26:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
     "rank": 254,
@@ -416,22 +416,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "incgii",
-    "displayName": "incgii",
-    "title": "LIGNE ZERO / light ruby / RANKEDDDD",
-    "viewers": 4,
-    "startedAt": "2026-12-14T16:33:42Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_incgii-{width}x{height}.jpg",
-    "rank": 317,
-    "name": "IncGII#1058",
-    "rankScore": 55928,
-    "matchedBy": "name"
-   },
-   {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "drops! roller gameplay doing some roller light to better developed my clanker hate   !GIVEAWAY (muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 55,
+    "viewers": 60,
     "startedAt": "2026-12-14T10:07:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 353,
@@ -443,7 +431,7 @@
     "login": "zetoniez",
     "displayName": "zetoniez",
     "title": "1# Sledge early morning rank",
-    "viewers": 31,
+    "viewers": 22,
     "startedAt": "2026-12-14T13:47:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zetoniez-{width}x{height}.jpg",
     "rank": 384,
@@ -457,17 +445,9 @@
     "login": "jaydenneirbo",
     "displayName": "jaydenneirbo",
     "title": "GENERATIONAL PLAYER PLAYING | GOING FOR 1k YT SUBS !youtube | TOP 100 CASHOUT PLAYER | GET IN HERE | !discord",
-    "viewers": 14,
+    "viewers": 13,
     "startedAt": "2026-12-14T15:55:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
-   },
-   {
-    "login": "teoma96",
-    "displayName": "Teoma96",
-    "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 2,
-    "startedAt": "2026-12-14T12:11:16Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },
    {
     "login": "bluastrobot",
@@ -476,6 +456,14 @@
     "viewers": 2,
     "startedAt": "2026-12-14T16:26:41Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bluastrobot-{width}x{height}.jpg"
+   },
+   {
+    "login": "teoma96",
+    "displayName": "Teoma96",
+    "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
+    "viewers": 1,
+    "startedAt": "2026-12-14T12:11:16Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },
    {
     "login": "official_peaches",

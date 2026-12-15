@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T06:20:30Z",
+ "generatedAt": "2026-12-15T06:30:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-15T06:02:17Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 40,
  "allActive": 267,
  "rubyShare": 0.1498,
- "steamPlayers": 8515,
+ "steamPlayers": 8020,
  "rubyCutoff": 53068,
  "grinding": [
   {
@@ -219,7 +219,7 @@
    "delta": 163,
    "rankScore": 55773,
    "club": "EDIH",
-   "twitch": "grad"
+   "twitch": null
   },
   {
    "rank": 331,
@@ -336,14 +336,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-15T06:20:30Z",
-  "totalStreams": 131,
+  "checkedAt": "2026-12-15T06:30:31Z",
+  "totalStreams": 121,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "ALL I WANT FOR CHRISTMAS IS A LATINA|TOP 25 RANKED THE FINALS PLAYER|I GOT AFFILIATE",
-    "viewers": 3,
+    "viewers": 6,
     "startedAt": "2026-12-15T03:50:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 23,
@@ -355,7 +355,7 @@
     "login": "bizzy",
     "displayName": "Bizzy",
     "title": "[DROPS] BUY THE CHAMPS BUNDLE PLEASE | TGM26 WINNER | THANK YOU FOR PARTNER PLUS",
-    "viewers": 77,
+    "viewers": 91,
     "startedAt": "2026-12-15T01:35:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bizzy-{width}x{height}.jpg",
     "rank": 289,
@@ -367,43 +367,31 @@
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 63,
+    "viewers": 80,
     "startedAt": "2026-12-15T04:58:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 295,
     "name": "Sanguine#5740",
     "rankScore": 56464,
     "matchedBy": "name"
-   },
-   {
-    "login": "grad",
-    "displayName": "Grad",
-    "title": "[drops] LARPLARPLARP | TRYING TO GET PARTNER PLUS!  !prime !newvid",
-    "viewers": 179,
-    "startedAt": "2026-12-15T02:18:56Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
-    "rank": 325,
-    "name": "Grad#4550",
-    "rankScore": 55773,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
    {
-    "login": "evsitn",
-    "displayName": "evsitn",
-    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
-    "viewers": 2,
-    "startedAt": "2026-12-15T05:43:21Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
-   },
-   {
     "login": "andurilc",
     "displayName": "andurilc",
     "title": "The finals|top 500 Soloq| New patches join in just chillen",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-12-15T05:32:46Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_andurilc-{width}x{height}.jpg"
+   },
+   {
+    "login": "evsitn",
+    "displayName": "evsitn",
+    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
+    "viewers": 1,
+    "startedAt": "2026-12-15T05:43:21Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    }
   ]
  },

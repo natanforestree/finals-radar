@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-15T09:50:31Z",
+ "generatedAt": "2026-12-15T10:00:37Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-15T09:32:58Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 22,
  "allActive": 142,
  "rubyShare": 0.1549,
- "steamPlayers": 5278,
+ "steamPlayers": 5280,
  "rubyCutoff": 53069,
  "grinding": [
   {
@@ -192,19 +192,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-15T09:50:31Z",
-  "totalStreams": 64,
+  "checkedAt": "2026-12-15T10:00:37Z",
+  "totalStreams": 75,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[99xDROPS] Rank #1 World !youtube !discord !coaching",
-    "viewers": 51,
+    "viewers": 56,
     "startedAt": "2026-12-15T09:25:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
     "name": "perzzonTTV#5485",
     "rankScore": 69998,
+    "matchedBy": "name"
+   },
+   {
+    "login": "pzz4ng",
+    "displayName": "pzz4ng",
+    "title": "grinding top 300",
+    "viewers": 3,
+    "startedAt": "2026-12-15T09:47:32Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pzz4ng-{width}x{height}.jpg",
+    "rank": 431,
+    "name": "TTV_PZz4NG#3263",
+    "rankScore": 54155,
     "matchedBy": "name"
    }
   ],

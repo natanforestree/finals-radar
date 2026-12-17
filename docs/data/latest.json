@@ -1,317 +1,381 @@
 {
- "generatedAt": "2026-12-17T00:40:31Z",
+ "generatedAt": "2026-12-17T00:50:32Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2026-12-17T00:10:51Z",
+ "leaderboardUpdatedAt": "2026-12-17T00:41:00Z",
  "window": {
-  "from": "2026-12-16T23:41:39Z",
-  "to": "2026-12-17T00:10:51Z",
-  "minutes": 29.2
+  "from": "2026-12-17T00:10:51Z",
+  "to": "2026-12-17T00:41:00Z",
+  "minutes": 30.1
  },
- "rubyActive": 36,
- "allActive": 338,
- "rubyShare": 0.1065,
- "steamPlayers": 11308,
- "rubyCutoff": 53321,
+ "rubyActive": 44,
+ "allActive": 333,
+ "rubyShare": 0.1321,
+ "steamPlayers": 11447,
+ "rubyCutoff": 53326,
  "grinding": [
   {
-   "rank": 23,
-   "name": "stewj#8610",
-   "delta": -18,
-   "rankScore": 65125,
-   "club": "NTMR",
+   "rank": 9,
+   "name": "MonsterPig#7402",
+   "delta": 28,
+   "rankScore": 66984,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 33,
-   "name": "lamp#5944",
-   "delta": 54,
-   "rankScore": 63864,
-   "club": "LUMN",
-   "twitch": "lamp"
+   "rank": 11,
+   "name": "Choobz#9757",
+   "delta": 31,
+   "rankScore": 66656,
+   "club": "TF",
+   "twitch": null
+  },
+  {
+   "rank": 24,
+   "name": "stewj#8610",
+   "delta": -44,
+   "rankScore": 65081,
+   "club": "NTMR",
+   "twitch": null
   },
   {
    "rank": 34,
    "name": "CHIGO#1751",
    "delta": 55,
-   "rankScore": 63802,
+   "rankScore": 63857,
    "club": "FYR",
    "twitch": null
   },
   {
-   "rank": 35,
+   "rank": 38,
    "name": "UNI#1741",
-   "delta": -22,
-   "rankScore": 63781,
+   "delta": -57,
+   "rankScore": 63724,
    "club": "ENVY",
    "twitch": null
   },
   {
-   "rank": 104,
+   "rank": 64,
+   "name": "ImmortalSlug#5927",
+   "delta": 66,
+   "rankScore": 62687,
+   "club": "VRMMO",
+   "twitch": null
+  },
+  {
+   "rank": 103,
    "name": "Epic#9309",
-   "delta": 77,
-   "rankScore": 61805,
+   "delta": 76,
+   "rankScore": 61881,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 120,
+   "rank": 117,
    "name": "StN#0278",
-   "delta": 81,
-   "rankScore": 61463,
+   "delta": 79,
+   "rankScore": 61542,
    "club": "KCP",
    "twitch": null
   },
   {
-   "rank": 138,
+   "rank": 136,
    "name": "OnErm#6413",
-   "delta": 86,
-   "rankScore": 61048,
+   "delta": 36,
+   "rankScore": 61084,
    "club": "ATK",
    "twitch": null
   },
   {
-   "rank": 148,
+   "rank": 146,
    "name": "Sir_budz#9750",
-   "delta": 38,
-   "rankScore": 60787,
+   "delta": 87,
+   "rankScore": 60874,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 156,
+   "rank": 155,
    "name": "7res#5114",
-   "delta": 40,
-   "rankScore": 60244,
+   "delta": 41,
+   "rankScore": 60285,
    "club": "MORI",
    "twitch": null
   },
   {
-   "rank": 166,
-   "name": "Lyte#5886",
-   "delta": 43,
-   "rankScore": 59853,
-   "club": "MOON",
+   "rank": 167,
+   "name": "Slothy#0360",
+   "delta": -104,
+   "rankScore": 59763,
+   "club": "TF",
    "twitch": null
   },
   {
-   "rank": 171,
+   "rank": 169,
    "name": "LocalFavMed#0458",
-   "delta": 104,
-   "rankScore": 59689,
+   "delta": 43,
+   "rankScore": 59732,
    "club": "LWHOE",
    "twitch": null
   },
   {
-   "rank": 193,
-   "name": "HOYT#0432",
-   "delta": 113,
-   "rankScore": 58998,
-   "club": "SYPHN",
+   "rank": 172,
+   "name": "ElMeroCapo#7266",
+   "delta": 104,
+   "rankScore": 59672,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 194,
+   "rank": 185,
+   "name": "Antiparty#0866",
+   "delta": -3,
+   "rankScore": 59199,
+   "club": "GOONU",
+   "twitch": null
+  },
+  {
+   "rank": 187,
+   "name": "unfortunate#0650",
+   "delta": -111,
+   "rankScore": 59195,
+   "club": "HFJR",
+   "twitch": null
+  },
+  {
+   "rank": 190,
+   "name": "Hmz#0793",
+   "delta": 110,
+   "rankScore": 59134,
+   "club": "CVRE",
+   "twitch": null
+  },
+  {
+   "rank": 191,
    "name": "joek#0785",
-   "delta": 112,
-   "rankScore": 58997,
+   "delta": 111,
+   "rankScore": 59108,
    "club": "KNUCK",
    "twitch": null
   },
   {
-   "rank": 201,
+   "rank": 194,
+   "name": "HOYT#0432",
+   "delta": 47,
+   "rankScore": 59045,
+   "club": "SYPHN",
+   "twitch": null
+  },
+  {
+   "rank": 202,
    "name": "Sepstar#3539",
-   "delta": 116,
-   "rankScore": 58722,
+   "delta": -36,
+   "rankScore": 58686,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 211,
-   "name": "Kafeneio#3639",
-   "delta": -48,
-   "rankScore": 58524,
-   "club": "AIMRZ",
-   "twitch": null
-  },
-  {
-   "rank": 212,
+   "rank": 206,
    "name": "Tiger5016#9456",
-   "delta": 120,
-   "rankScore": 58509,
+   "delta": 118,
+   "rankScore": 58627,
    "club": "TFVLT",
    "twitch": "tiger5016"
   },
   {
-   "rank": 220,
-   "name": "Habibi#1890",
-   "delta": 52,
-   "rankScore": 58295,
-   "club": "ADUAE",
+   "rank": 215,
+   "name": "Kafeneio#3639",
+   "delta": -123,
+   "rankScore": 58401,
+   "club": "AIMRZ",
    "twitch": null
   },
   {
-   "rank": 250,
+   "rank": 225,
+   "name": "Duffy#5709",
+   "delta": 123,
+   "rankScore": 58236,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 227,
+   "name": "B0oboo#1233",
+   "delta": 125,
+   "rankScore": 58160,
+   "club": "APES",
+   "twitch": null
+  },
+  {
+   "rank": 230,
+   "name": "mati#8571",
+   "delta": 126,
+   "rankScore": 58118,
+   "club": "CVRE",
+   "twitch": null
+  },
+  {
+   "rank": 242,
+   "name": "404error#0615",
+   "delta": 129,
+   "rankScore": 57839,
+   "club": "QUALM",
+   "twitch": null
+  },
+  {
+   "rank": 247,
+   "name": "Sanguine#5740",
+   "delta": 132,
+   "rankScore": 57702,
+   "club": "SCP48",
+   "twitch": "sanguine"
+  },
+  {
+   "rank": 261,
    "name": "feonikz#0069",
-   "delta": 65,
-   "rankScore": 57645,
+   "delta": -137,
+   "rankScore": 57508,
    "club": "43KAR",
    "twitch": null
   },
   {
-   "rank": 271,
+   "rank": 267,
    "name": "xD0m#6014",
-   "delta": 58,
-   "rankScore": 57259,
+   "delta": 137,
+   "rankScore": 57396,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 276,
-   "name": "Grad#4550",
-   "delta": 140,
-   "rankScore": 57187,
-   "club": "EDIH",
-   "twitch": "grad"
-  },
-  {
-   "rank": 281,
+   "rank": 275,
    "name": "juice#0018",
-   "delta": 60,
-   "rankScore": 57050,
+   "delta": 140,
+   "rankScore": 57190,
    "club": "SYRE",
    "twitch": null
   },
   {
-   "rank": 283,
+   "rank": 285,
    "name": "bootybat#2298",
-   "delta": 142,
-   "rankScore": 57035,
+   "delta": -44,
+   "rankScore": 56991,
    "club": "RIKEN",
    "twitch": null
   },
   {
-   "rank": 291,
+   "rank": 304,
    "name": "Lee#4449",
-   "delta": 144,
-   "rankScore": 56898,
+   "delta": -274,
+   "rankScore": 56624,
    "club": "3PROS",
    "twitch": null
   },
   {
-   "rank": 301,
+   "rank": 317,
    "name": "FunTask#6753",
-   "delta": 148,
-   "rankScore": 56699,
+   "delta": -281,
+   "rankScore": 56418,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 316,
+   "rank": 323,
    "name": "BigPeenes#1256",
-   "delta": 74,
-   "rankScore": 56421,
+   "delta": -157,
+   "rankScore": 56264,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 327,
-   "name": "Elmeromeyer#3391",
-   "delta": 156,
-   "rankScore": 56194,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 329,
-   "name": "ilovewinning#3969",
-   "delta": 156,
-   "rankScore": 56158,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 339,
+   "rank": 331,
    "name": "ALE42F#2711",
-   "delta": 171,
-   "rankScore": 55975,
+   "delta": 157,
+   "rankScore": 56132,
    "club": "PROIT",
    "twitch": null
   },
   {
-   "rank": 396,
-   "name": "aloneinnigeria#5572",
-   "delta": -33,
-   "rankScore": 54804,
-   "club": "XIM76",
+   "rank": 352,
+   "name": "Bird#1776",
+   "delta": 166,
+   "rankScore": 55613,
+   "club": "T3F",
    "twitch": null
   },
   {
-   "rank": 417,
-   "name": "omen#4828",
-   "delta": 38,
-   "rankScore": 54572,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 418,
-   "name": "AIMethod#6551",
-   "delta": 184,
-   "rankScore": 54568,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 422,
+   "rank": 410,
    "name": "WhyYouMad#3600",
-   "delta": 79,
-   "rankScore": 54490,
+   "delta": 182,
+   "rankScore": 54672,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 446,
-   "name": "vibes#0871",
-   "delta": 40,
-   "rankScore": 54056,
-   "club": "VANTA",
+   "rank": 413,
+   "name": "AIMethod#6551",
+   "delta": 78,
+   "rankScore": 54646,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 473,
+   "rank": 419,
+   "name": "Yurtake#6308",
+   "delta": 188,
+   "rankScore": 54586,
+   "club": "T0GGL",
+   "twitch": null
+  },
+  {
+   "rank": 467,
    "name": "lesik#2234",
-   "delta": 86,
-   "rankScore": 53656,
+   "delta": 84,
+   "rankScore": 53740,
    "club": "WOTG",
    "twitch": null
   },
   {
-   "rank": 477,
-   "name": "Hitta#2452",
-   "delta": 98,
-   "rankScore": 53573,
-   "club": "LUMN",
+   "rank": 475,
+   "name": "Metro#1140",
+   "delta": 202,
+   "rankScore": 53644,
+   "club": "APES",
    "twitch": null
   },
   {
-   "rank": 480,
+   "rank": 477,
    "name": "Pancake#3168",
-   "delta": 203,
-   "rankScore": 53540,
+   "delta": 86,
+   "rankScore": 53626,
    "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 481,
+   "name": "JoeMama#6989",
+   "delta": 203,
+   "rankScore": 53511,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 493,
+   "name": "Hitta#2452",
+   "delta": -208,
+   "rankScore": 53365,
+   "club": "LUMN",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-17T00:40:31Z",
-  "totalStreams": 151,
+  "checkedAt": "2026-12-17T00:50:32Z",
+  "totalStreams": 143,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) finding and being at the same time rn, will be catboy for ??  | lampischiller lampisenergy lampisgreenlion",
-    "viewers": 143,
+    "viewers": 156,
     "startedAt": "2026-12-16T18:58:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 33,
@@ -323,34 +387,34 @@
     "login": "tiger5016",
     "displayName": "Tiger5016",
     "title": "THE PUSH TO 60K! | RANKED",
-    "viewers": 4,
+    "viewers": 6,
     "startedAt": "2026-12-16T19:40:42Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tiger5016-{width}x{height}.jpg",
-    "rank": 212,
+    "rank": 206,
     "name": "Tiger5016#9456",
-    "rankScore": 58509,
+    "rankScore": 58627,
     "matchedBy": "name"
    },
    {
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] The Fastest Medium Alive | !clip !mineelim",
-    "viewers": 86,
+    "viewers": 84,
     "startedAt": "2026-12-16T21:42:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
-    "rank": 255,
+    "rank": 247,
     "name": "Sanguine#5740",
-    "rankScore": 57570,
+    "rankScore": 57702,
     "matchedBy": "name"
    },
    {
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] new frame warp = more AIM ASSIST !sens !roller !disc !socials",
-    "viewers": 3,
+    "viewers": 6,
     "startedAt": "2026-12-17T00:33:27Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
-    "rank": 275,
+    "rank": 276,
     "name": "TTVLman_GR#9418",
     "rankScore": 57188,
     "matchedBy": "name"
@@ -359,10 +423,10 @@
     "login": "grad",
     "displayName": "Grad",
     "title": "[drops] Matt Lowes vision(sniper) | TRYING TO GET PARTNER PLUS!  !prime !newvid",
-    "viewers": 114,
+    "viewers": 119,
     "startedAt": "2026-12-16T22:45:29Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
-    "rank": 276,
+    "rank": 277,
     "name": "Grad#4550",
     "rankScore": 57187,
     "matchedBy": "name"
@@ -376,36 +440,44 @@
     "viewers": 1,
     "startedAt": "2026-12-16T23:43:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+   },
+   {
+    "login": "malcovt",
+    "displayName": "malcovt",
+    "title": "💥 THE FINALS RANKED | ¡ROAD TO RUBÍ! 💎🔥 | RUMBO AL TOP 500 DEL MUNDO 🏆😎",
+    "viewers": 1,
+    "startedAt": "2026-12-17T00:41:07Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_malcovt-{width}x{height}.jpg"
    }
   ]
  },
  "regions": {
   "ready": true,
   "placed": {
-   "ruby": 439,
+   "ruby": 438,
    "all": 5196
   },
   "rubyByRegion": {
    "am": 188,
-   "eu": 157,
+   "eu": 156,
    "ap": 94
   },
   "window": {
    "am": {
-    "ruby": 21,
-    "all": 151
+    "ruby": 28,
+    "all": 168
    },
    "eu": {
-    "ruby": 9,
-    "all": 89
+    "ruby": 11,
+    "all": 73
    },
    "ap": {
-    "ruby": 3,
-    "all": 12
+    "ruby": 2,
+    "all": 9
    },
    "unplaced": {
     "ruby": 3,
-    "all": 86
+    "all": 83
    }
   }
  },

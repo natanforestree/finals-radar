@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-17T14:00:50Z",
+ "generatedAt": "2026-12-17T14:10:37Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-17T13:45:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 27,
  "allActive": 160,
  "rubyShare": 0.1688,
- "steamPlayers": 8454,
+ "steamPlayers": 8731,
  "rubyCutoff": 53442,
  "grinding": [
   {
@@ -67,7 +67,7 @@
    "delta": 63,
    "rankScore": 63065,
    "club": "CRU3L",
-   "twitch": "elfloridogaming"
+   "twitch": null
   },
   {
    "rank": 140,
@@ -179,7 +179,7 @@
    "delta": -146,
    "rankScore": 55547,
    "club": null,
-   "twitch": null
+   "twitch": "impieux"
   },
   {
    "rank": 370,
@@ -232,14 +232,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-17T14:00:50Z",
-  "totalStreams": 64,
+  "checkedAt": "2026-12-17T14:10:37Z",
+  "totalStreams": 76,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[99xDROPS] Rank #1 World! W Balance Patch !youtube !discord !coaching",
-    "viewers": 94,
+    "viewers": 107,
     "startedAt": "2026-12-17T08:02:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -248,22 +248,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "elfloridogaming",
-    "displayName": "ElFloridoGaming",
-    "title": "I CAN'T STOP PLAYING THIS GAME",
-    "viewers": 10,
-    "startedAt": "2026-12-17T08:05:47Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
-    "rank": 53,
-    "name": "FloridoGamingTTV#1606",
-    "rankScore": 63065,
-    "matchedBy": "name"
-   },
-   {
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM #VGGWIN // SOLO QUEUE !sens !bundle",
-    "viewers": 9,
+    "viewers": 10,
     "startedAt": "2026-12-17T13:44:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 230,
@@ -272,10 +260,34 @@
     "matchedBy": "name"
    },
    {
+    "login": "lman_gr",
+    "displayName": "Lman_GR",
+    "title": "[DROPS] new frame warp = more AIM ASSIST !sens !roller !disc !socials",
+    "viewers": 2,
+    "startedAt": "2026-12-17T14:03:59Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
+    "rank": 240,
+    "name": "TTVLman_GR#9418",
+    "rankScore": 57931,
+    "matchedBy": "name"
+   },
+   {
+    "login": "impieux",
+    "displayName": "impieux",
+    "title": "[DROPS!!! (For Pokemon and you cant get them by viewing me!] RUBY RANKED :  x55 ruby clanka",
+    "viewers": 30,
+    "startedAt": "2026-12-17T13:56:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
+    "rank": 357,
+    "name": "Impieux#3147",
+    "rankScore": 55547,
+    "matchedBy": "name"
+   },
+   {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "drops! roller gameplay doing some roller light to better developed my clanker hate   !GIVEAWAY (muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 44,
+    "viewers": 48,
     "startedAt": "2026-12-17T09:55:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 379,

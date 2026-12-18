@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T14:20:36Z",
+ "generatedAt": "2026-12-18T14:30:47Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-18T14:14:21Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 26,
  "allActive": 190,
  "rubyShare": 0.1368,
- "steamPlayers": 9283,
+ "steamPlayers": 9544,
  "rubyCutoff": 53468,
  "grinding": [
   {
@@ -224,14 +224,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-18T14:20:36Z",
-  "totalStreams": 70,
+  "checkedAt": "2026-12-18T14:30:47Z",
+  "totalStreams": 67,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[99xDROPS] Rank #1 // W Balance Patch !youtube !discord !coaching",
-    "viewers": 107,
+    "viewers": 97,
     "startedAt": "2026-12-18T09:10:14Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -240,10 +240,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "jumparau",
+    "displayName": "jumparau",
+    "title": "[Drops] Top 30 ruby - !res !sens !mouse !size",
+    "viewers": 2,
+    "startedAt": "2026-12-18T14:16:04Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jumparau-{width}x{height}.jpg",
+    "rank": 26,
+    "name": "Jumparau#2415",
+    "rankScore": 64668,
+    "matchedBy": "name"
+   },
+   {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 15,
+    "viewers": 17,
     "startedAt": "2026-12-18T13:38:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 150,
@@ -255,7 +267,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] ranking whilst ill :( !sens !roller !disc !socials",
-    "viewers": 6,
+    "viewers": 10,
     "startedAt": "2026-12-18T10:36:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 220,
@@ -264,10 +276,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "wutum",
+    "displayName": "WuTum",
+    "title": "TOP 8 AT TGM #VGGWIN // SOLO QUEUE !sens !bundle",
+    "viewers": 3,
+    "startedAt": "2026-12-18T14:21:31Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
+    "rank": 223,
+    "name": "WuTum#7032",
+    "rankScore": 58436,
+    "matchedBy": "name"
+   },
+   {
     "login": "zuki",
     "displayName": "zuki",
     "title": "[drops] NTMR Coach | heavy ranked | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 33,
+    "viewers": 40,
     "startedAt": "2026-12-18T11:02:35Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 338,
@@ -276,10 +300,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "appoh",
+    "displayName": "Appoh",
+    "title": "(!DROPS) EGG EL1 Day 2 - !Coach - Embark Partner - VGG Coach",
+    "viewers": 30,
+    "startedAt": "2026-12-18T14:15:39Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
+    "rank": 351,
+    "name": "Appoh#9173",
+    "rankScore": 55881,
+    "matchedBy": "name"
+   },
+   {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "drops! roller gameplay doing some roller light to better developed my clanker hate   !GIVEAWAY (muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 49,
+    "viewers": 47,
     "startedAt": "2026-12-18T11:33:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 389,
@@ -288,16 +324,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "readmyname_",
-    "displayName": "ReadMyName_",
-    "title": "FINALS clanker Ruby grind",
-    "viewers": 15,
-    "startedAt": "2026-12-18T10:27:52Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_readmyname_-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

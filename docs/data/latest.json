@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T18:40:35Z",
+ "generatedAt": "2026-12-18T18:50:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-18T18:33:19Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 48,
  "allActive": 292,
  "rubyShare": 0.1644,
- "steamPlayers": 12828,
+ "steamPlayers": 12956,
  "rubyCutoff": 53467,
  "grinding": [
   {
@@ -195,7 +195,7 @@
    "delta": -48,
    "rankScore": 58574,
    "club": "VGG",
-   "twitch": "wutum"
+   "twitch": null
   },
   {
    "rank": 224,
@@ -299,7 +299,7 @@
    "delta": 146,
    "rankScore": 56824,
    "club": "NTMR",
-   "twitch": "zuki"
+   "twitch": null
   },
   {
    "rank": 313,
@@ -400,14 +400,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-18T18:40:35Z",
-  "totalStreams": 152,
+  "checkedAt": "2026-12-18T18:50:34Z",
+  "totalStreams": 150,
   "rubyLive": [
    {
     "login": "etelco",
     "displayName": "Etelco",
     "title": "GIVING THE REPEATER A CHANCE, DAY32374 | Embark Partner 💎 !coaching !drops",
-    "viewers": 55,
+    "viewers": 60,
     "startedAt": "2026-12-18T14:59:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etelco-{width}x{height}.jpg",
     "rank": 141,
@@ -419,7 +419,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 17,
+    "viewers": 15,
     "startedAt": "2026-12-18T13:38:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 150,
@@ -428,39 +428,27 @@
     "matchedBy": "name"
    },
    {
-    "login": "wutum",
-    "displayName": "WuTum",
-    "title": "TOP 8 AT TGM #VGGWIN // RANKED WITH APPOH !sens !bundle",
-    "viewers": 22,
-    "startedAt": "2026-12-18T14:21:31Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
-    "rank": 221,
-    "name": "WuTum#7032",
-    "rankScore": 58574,
-    "matchedBy": "name"
-   },
-   {
-    "login": "zuki",
-    "displayName": "zuki",
-    "title": "[drops] NTMR Coach | heavy ranked | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 33,
-    "startedAt": "2026-12-18T11:02:35Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
-    "rank": 311,
-    "name": "zuki#8633",
-    "rankScore": 56824,
-    "matchedBy": "name"
-   },
-   {
     "login": "appoh",
     "displayName": "Appoh",
     "title": "(!DROPS) EGG EL1 Day 2 - !Coach - Embark Partner - VGG Coach",
-    "viewers": 72,
+    "viewers": 78,
     "startedAt": "2026-12-18T14:15:39Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 349,
     "name": "Appoh#9173",
     "rankScore": 56064,
+    "matchedBy": "name"
+   },
+   {
+    "login": "incgii",
+    "displayName": "incgii",
+    "title": "LIGNE ZERO / light ruby / RANKEDDDD",
+    "viewers": 1,
+    "startedAt": "2026-12-18T18:42:54Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_incgii-{width}x{height}.jpg",
+    "rank": 358,
+    "name": "IncGII#1058",
+    "rankScore": 55731,
     "matchedBy": "name"
    }
   ],
@@ -468,16 +456,24 @@
    {
     "login": "7vn_7",
     "displayName": "7vn_7",
-    "title": "Road to RUBY - апаем рубина | 53 000 RS RANKED mostly with DB, solo Q| THE FINALS | DROPS ON",
-    "viewers": 5,
+    "title": "Road to RUBY - апаем рубина | 53 000 RS RANKED with DB, solo Q| THE FINALS | DROPS ON",
+    "viewers": 3,
     "startedAt": "2026-12-18T16:25:01Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_7vn_7-{width}x{height}.jpg"
+   },
+   {
+    "login": "teoma96",
+    "displayName": "Teoma96",
+    "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
+    "viewers": 2,
+    "startedAt": "2026-12-18T16:55:26Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },
    {
     "login": "val3nvesp",
     "displayName": "val3nvesp",
     "title": "TOP 500 roller player playing on KBM",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-12-18T17:47:19Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_val3nvesp-{width}x{height}.jpg"
    },
@@ -488,14 +484,6 @@
     "viewers": 1,
     "startedAt": "2026-12-18T15:17:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigppgangsheet-{width}x{height}.jpg"
-   },
-   {
-    "login": "teoma96",
-    "displayName": "Teoma96",
-    "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 1,
-    "startedAt": "2026-12-18T16:55:26Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    }
   ]
  },

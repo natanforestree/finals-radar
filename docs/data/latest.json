@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T00:50:32Z",
+ "generatedAt": "2026-12-18T01:00:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-18T00:38:24Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 49,
  "allActive": 317,
  "rubyShare": 0.1546,
- "steamPlayers": 11628,
+ "steamPlayers": 11611,
  "rubyCutoff": 53443,
  "grinding": [
   {
@@ -203,7 +203,7 @@
    "delta": 106,
    "rankScore": 59495,
    "club": "MORI",
-   "twitch": "skreydeen"
+   "twitch": null
   },
   {
    "rank": 188,
@@ -408,14 +408,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-18T00:50:32Z",
-  "totalStreams": 195,
+  "checkedAt": "2026-12-18T01:00:36Z",
+  "totalStreams": 204,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) ill figure out a title later, will be catboy for ??  | lampischiller lampisenergy lampisgreenlion",
-    "viewers": 140,
+    "viewers": 139,
     "startedAt": "2026-12-17T19:55:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 31,
@@ -424,10 +424,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "lytettv",
+    "displayName": "LyteTTV",
+    "title": "X1 GAZILLION DROPS | TOP 500 RANKED",
+    "viewers": 0,
+    "startedAt": "2026-12-18T00:47:03Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lytettv-{width}x{height}.jpg",
+    "rank": 176,
+    "name": "Lyte#5886",
+    "rankScore": 59733,
+    "matchedBy": "name"
+   },
+   {
     "login": "tiger5016",
     "displayName": "Tiger5016",
     "title": "THE PUSH TO 60K! LET'S TRY THIS AGAIN! | RANKED",
-    "viewers": 8,
+    "viewers": 7,
     "startedAt": "2026-12-17T19:24:42Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tiger5016-{width}x{height}.jpg",
     "rank": 179,
@@ -436,22 +448,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "skreydeen",
-    "displayName": "SkreyDeen",
-    "title": "Fallen ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-17T19:28:26Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
-    "rank": 185,
-    "name": "SkreyDeen#2116",
-    "rankScore": 59495,
-    "matchedBy": "name"
-   },
-   {
     "login": "sanguine",
     "displayName": "Sanguine",
     "title": "[!Drops] LAST STREAM OF THE YEAR! | !clip !mineelim",
-    "viewers": 63,
+    "viewers": 56,
     "startedAt": "2026-12-17T23:39:39Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sanguine-{width}x{height}.jpg",
     "rank": 216,
@@ -463,7 +463,7 @@
     "login": "grad",
     "displayName": "Grad",
     "title": "[DROPS] my sleep is beyond ruined | TRYING TO GET PARTNER PLUS!  !prime !newvid",
-    "viewers": 37,
+    "viewers": 32,
     "startedAt": "2026-12-17T22:36:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 261,
@@ -501,17 +501,9 @@
     "login": "kailimmmm",
     "displayName": "kailimmmm",
     "title": "Ruby light chill stream",
-    "viewers": 15,
+    "viewers": 12,
     "startedAt": "2026-12-17T20:40:26Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kailimmmm-{width}x{height}.jpg"
-   },
-   {
-    "login": "evsitn",
-    "displayName": "evsitn",
-    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
-    "viewers": 1,
-    "startedAt": "2026-12-17T23:54:36Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    },
    {
     "login": "krisskash",
@@ -528,6 +520,14 @@
     "viewers": 1,
     "startedAt": "2026-12-18T00:28:48Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_malcovt-{width}x{height}.jpg"
+   },
+   {
+    "login": "evsitn",
+    "displayName": "evsitn",
+    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
+    "viewers": 0,
+    "startedAt": "2026-12-18T00:59:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    }
   ]
  },

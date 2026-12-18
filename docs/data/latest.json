@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T07:50:35Z",
+ "generatedAt": "2026-12-18T08:00:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-18T07:35:27Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 33,
  "allActive": 226,
  "rubyShare": 0.146,
- "steamPlayers": 6483,
+ "steamPlayers": 6216,
  "rubyCutoff": 53468,
  "grinding": [
   {
@@ -115,7 +115,7 @@
    "delta": 133,
    "rankScore": 57619,
    "club": "RATAZ",
-   "twitch": "kdkiller6021"
+   "twitch": null
   },
   {
    "rank": 289,
@@ -243,7 +243,7 @@
    "delta": 185,
    "rankScore": 54500,
    "club": "APES",
-   "twitch": "bio19k"
+   "twitch": null
   },
   {
    "rank": 436,
@@ -280,14 +280,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-18T07:50:35Z",
-  "totalStreams": 103,
+  "checkedAt": "2026-12-18T08:00:36Z",
+  "totalStreams": 95,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "TRY NOT TO CRASHOUT SOLO Q'ING CHALLENGE IMPOSSIBLE|TOP 25 RANKED THE FINALS PLAYER",
-    "viewers": 12,
+    "viewers": 16,
     "startedAt": "2026-12-18T07:07:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 24,
@@ -299,36 +299,12 @@
     "login": "udrakoni",
     "displayName": "udrakoni",
     "title": "(DROPS) tryin some new stuff @elevategg",
-    "viewers": 12,
+    "viewers": 13,
     "startedAt": "2026-12-18T04:44:45Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_udrakoni-{width}x{height}.jpg",
     "rank": 256,
     "name": "drak#4522",
     "rankScore": 57829,
-    "matchedBy": "name"
-   },
-   {
-    "login": "kdkiller6021",
-    "displayName": "KDKiller6021",
-    "title": "[DROPS] Aaaaand it's gone : )",
-    "viewers": 102,
-    "startedAt": "2026-12-18T02:41:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
-    "rank": 268,
-    "name": "KDKiller6021#4000",
-    "rankScore": 57619,
-    "matchedBy": "name"
-   },
-   {
-    "login": "bio19k",
-    "displayName": "Bio19k",
-    "title": "!dono Did i get the ruby buff yet?",
-    "viewers": 2,
-    "startedAt": "2026-12-18T02:39:36Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
-    "rank": 433,
-    "name": "Bio19K#4747",
-    "rankScore": 54500,
     "matchedBy": "name"
    }
   ],

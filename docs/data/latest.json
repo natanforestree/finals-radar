@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-18T08:10:35Z",
+ "generatedAt": "2026-12-18T08:20:50Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-18T08:05:39Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 40,
  "allActive": 210,
  "rubyShare": 0.1905,
- "steamPlayers": 6216,
+ "steamPlayers": 5961,
  "rubyCutoff": 53468,
  "grinding": [
   {
@@ -336,43 +336,23 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-18T08:10:35Z",
-  "totalStreams": 91,
+  "checkedAt": "2026-12-18T08:20:50Z",
+  "totalStreams": 94,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "TRY NOT TO CRASHOUT SOLO Q'ING CHALLENGE IMPOSSIBLE|TOP 25 RANKED THE FINALS PLAYER",
-    "viewers": 25,
+    "viewers": 18,
     "startedAt": "2026-12-18T07:07:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 24,
     "name": "Sly#1640",
     "rankScore": 65091,
     "matchedBy": "name"
-   },
-   {
-    "login": "udrakoni",
-    "displayName": "udrakoni",
-    "title": "(DROPS) tryin some new stuff @elevategg",
-    "viewers": 12,
-    "startedAt": "2026-12-18T04:44:45Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_udrakoni-{width}x{height}.jpg",
-    "rank": 256,
-    "name": "drak#4522",
-    "rankScore": 57829,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
-   {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-18T06:21:06Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
-   },
    {
     "login": "silver_surfer0930",
     "displayName": "silver_surfer0930",
@@ -380,6 +360,14 @@
     "viewers": 1,
     "startedAt": "2026-12-18T08:00:40Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_silver_surfer0930-{width}x{height}.jpg"
+   },
+   {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-18T06:21:06Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    }
   ]
  },

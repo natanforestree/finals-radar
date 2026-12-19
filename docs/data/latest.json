@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T06:52:46Z",
+ "generatedAt": "2026-12-19T07:00:45Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-19T06:41:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 44,
  "allActive": 304,
  "rubyShare": 0.1447,
- "steamPlayers": 9721,
+ "steamPlayers": 9255,
  "rubyCutoff": 53511,
  "grinding": [
   {
@@ -283,7 +283,7 @@
    "delta": -71,
    "rankScore": 54894,
    "club": "APES",
-   "twitch": "bio19k"
+   "twitch": null
   },
   {
    "rank": 417,
@@ -368,14 +368,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-19T06:52:46Z",
-  "totalStreams": 162,
+  "checkedAt": "2026-12-19T07:00:45Z",
+  "totalStreams": 155,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "DUO Q OF DOOM|TOP 25 RANKED THE FINALS PLAYER",
-    "viewers": 6,
+    "viewers": 10,
     "startedAt": "2026-12-19T04:56:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 24,
@@ -387,7 +387,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 127,
+    "viewers": 107,
     "startedAt": "2026-12-19T04:04:20Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 132,
@@ -399,24 +399,12 @@
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] Scrimmies for Moon Tourney",
-    "viewers": 33,
+    "viewers": 29,
     "startedAt": "2026-12-19T02:07:01Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 263,
     "name": "KDKiller6021#4000",
     "rankScore": 57903,
-    "matchedBy": "name"
-   },
-   {
-    "login": "bio19k",
-    "displayName": "Bio19k",
-    "title": "!dono 1 WEEK TIL CHRISTMAS RAAHHH",
-    "viewers": 5,
-    "startedAt": "2026-12-19T04:03:32Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
-    "rank": 415,
-    "name": "Bio19K#4747",
-    "rankScore": 54894,
     "matchedBy": "name"
    }
   ],
@@ -430,14 +418,6 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ltscallum-{width}x{height}.jpg"
    },
    {
-    "login": "evsitn",
-    "displayName": "evsitn",
-    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
-    "viewers": 2,
-    "startedAt": "2026-12-19T00:24:19Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
-   },
-   {
     "login": "egman39",
     "displayName": "egman39",
     "title": "TOP 500 GRIND W/ FOLLOWERS",
@@ -446,12 +426,28 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    },
    {
+    "login": "evsitn",
+    "displayName": "evsitn",
+    "title": "❄️☃️Drops Enabled + Mid Season Patch☃️❄️ Queuing Ruby Ranked | 2nd Week On PC | Decent Flex Player !socials !setup !controller !drops",
+    "viewers": 1,
+    "startedAt": "2026-12-19T00:24:19Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
+   },
+   {
     "login": "bigppgangsheet",
     "displayName": "bigppgangsheet",
     "title": "Cashout w keys top 500 push w sniper",
     "viewers": 1,
     "startedAt": "2026-12-18T15:17:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigppgangsheet-{width}x{height}.jpg"
+   },
+   {
+    "login": "egman39",
+    "displayName": "egman39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 1,
+    "startedAt": "2026-12-19T04:14:29Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    }
   ]
  },

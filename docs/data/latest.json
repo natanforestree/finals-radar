@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T13:40:34Z",
+ "generatedAt": "2026-12-19T13:50:37Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-19T13:33:00Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 239,
  "rubyShare": 0.1715,
- "steamPlayers": 9900,
+ "steamPlayers": 10072,
  "rubyCutoff": 53505,
  "grinding": [
   {
@@ -75,7 +75,7 @@
    "delta": 25,
    "rankScore": 63418,
    "club": "CRU3L",
-   "twitch": "elfloridogaming"
+   "twitch": null
   },
   {
    "rank": 69,
@@ -344,14 +344,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-19T13:40:34Z",
-  "totalStreams": 69,
+  "checkedAt": "2026-12-19T13:50:37Z",
+  "totalStreams": 63,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[DROPS] RANK #1 │ 35% OFF GIFTED SUBS  // It's almost Christmas omg omg omg !youtube !discord !coaching",
-    "viewers": 55,
+    "viewers": 73,
     "startedAt": "2026-12-19T13:09:55Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -363,7 +363,7 @@
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "[🎁DROPS] familly friendly stream",
-    "viewers": 45,
+    "viewers": 41,
     "startedAt": "2026-12-19T12:09:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 21,
@@ -372,22 +372,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "elfloridogaming",
-    "displayName": "ElFloridoGaming",
-    "title": "I CAN'T STOP PLAYING THIS GAME",
-    "viewers": 19,
-    "startedAt": "2026-12-19T09:12:10Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
-    "rank": 46,
-    "name": "FloridoGamingTTV#1606",
-    "rankScore": 63418,
-    "matchedBy": "name"
-   },
-   {
     "login": "cas_tff",
     "displayName": "Cas_tff",
     "title": "shitty bum plays w cool ruby players",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-19T10:57:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cas_tff-{width}x{height}.jpg",
     "rank": 63,
@@ -411,7 +399,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] ranking whilst ill :( !sens !roller !disc !socials",
-    "viewers": 13,
+    "viewers": 9,
     "startedAt": "2026-12-19T10:44:40Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 200,
@@ -423,7 +411,7 @@
     "login": "zyllm",
     "displayName": "Zyllm",
     "title": "Trying to secure ruby so I can play crimson dessert",
-    "viewers": 10,
+    "viewers": 9,
     "startedAt": "2026-12-19T10:58:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zyllm-{width}x{height}.jpg",
     "rank": 226,
@@ -432,16 +420,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "bigppgangsheet",
-    "displayName": "bigppgangsheet",
-    "title": "Cashout w keys top 500 push w sniper",
-    "viewers": 1,
-    "startedAt": "2026-12-18T15:17:18Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigppgangsheet-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

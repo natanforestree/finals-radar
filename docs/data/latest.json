@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T10:40:35Z",
+ "generatedAt": "2026-12-19T10:50:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-19T10:34:57Z",
  "window": {
@@ -216,19 +216,43 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-19T10:40:35Z",
-  "totalStreams": 69,
+  "checkedAt": "2026-12-19T10:50:35Z",
+  "totalStreams": 71,
   "rubyLive": [
    {
     "login": "elfloridogaming",
     "displayName": "ElFloridoGaming",
     "title": "I CAN'T STOP PLAYING THIS GAME",
-    "viewers": 4,
+    "viewers": 5,
     "startedAt": "2026-12-19T09:12:10Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
     "rank": 52,
     "name": "FloridoGamingTTV#1606",
     "rankScore": 63214,
+    "matchedBy": "name"
+   },
+   {
+    "login": "ilprune",
+    "displayName": "Ilprune",
+    "title": "The Finals RANKED",
+    "viewers": 4,
+    "startedAt": "2026-12-19T10:46:19Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
+    "rank": 154,
+    "name": "Ilprune#5174",
+    "rankScore": 60906,
+    "matchedBy": "name"
+   },
+   {
+    "login": "lman_gr",
+    "displayName": "Lman_GR",
+    "title": "[DROPS] ranking whilst ill :( !sens !roller !disc !socials",
+    "viewers": 1,
+    "startedAt": "2026-12-19T10:44:40Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
+    "rank": 210,
+    "name": "TTVLman_GR#9418",
+    "rankScore": 59056,
     "matchedBy": "name"
    }
   ],
@@ -237,7 +261,7 @@
     "login": "ltscallum",
     "displayName": "ltsCallum",
     "title": "(Drops) We back on the main! Ruby Grind continues!!!",
-    "viewers": 33,
+    "viewers": 28,
     "startedAt": "2026-12-19T06:16:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ltscallum-{width}x{height}.jpg"
    },

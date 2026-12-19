@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T09:10:33Z",
+ "generatedAt": "2026-12-19T09:20:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-19T09:02:17Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 23,
  "allActive": 183,
  "rubyShare": 0.1257,
- "steamPlayers": 6955,
+ "steamPlayers": 6927,
  "rubyCutoff": 53514,
  "grinding": [
   {
@@ -200,15 +200,28 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-19T09:10:33Z",
-  "totalStreams": 95,
-  "rubyLive": [],
+  "checkedAt": "2026-12-19T09:20:36Z",
+  "totalStreams": 91,
+  "rubyLive": [
+   {
+    "login": "elfloridogaming",
+    "displayName": "ElFloridoGaming",
+    "title": "I CAN'T STOP PLAYING THIS GAME",
+    "viewers": 3,
+    "startedAt": "2026-12-19T09:12:10Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
+    "rank": 54,
+    "name": "FloridoGamingTTV#1606",
+    "rankScore": 63127,
+    "matchedBy": "name"
+   }
+  ],
   "titleMentions": [
    {
     "login": "ltscallum",
     "displayName": "ltsCallum",
     "title": "(Drops) We back on the main! Ruby Grind continues!!!",
-    "viewers": 17,
+    "viewers": 18,
     "startedAt": "2026-12-19T06:16:32Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ltscallum-{width}x{height}.jpg"
    },

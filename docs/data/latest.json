@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-19T23:40:36Z",
+ "generatedAt": "2026-12-19T23:50:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-19T23:38:56Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 42,
  "allActive": 370,
  "rubyShare": 0.1135,
- "steamPlayers": 13665,
+ "steamPlayers": 13262,
  "rubyCutoff": 53658,
  "grinding": [
   {
@@ -43,7 +43,7 @@
    "delta": 26,
    "rankScore": 63305,
    "club": null,
-   "twitch": "cas_tff"
+   "twitch": null
   },
   {
    "rank": 54,
@@ -195,7 +195,7 @@
    "delta": 129,
    "rankScore": 57849,
    "club": "AUREA",
-   "twitch": "bobiduity"
+   "twitch": null
   },
   {
    "rank": 277,
@@ -352,14 +352,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-19T23:40:36Z",
-  "totalStreams": 186,
+  "checkedAt": "2026-12-19T23:50:34Z",
+  "totalStreams": 190,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) im fwiggin back and fwiggin stoked  | lampischiller lampisenergy lampisgreenlion",
-    "viewers": 229,
+    "viewers": 218,
     "startedAt": "2026-12-19T19:41:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 28,
@@ -368,22 +368,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "cas_tff",
-    "displayName": "Cas_tff",
-    "title": "shitty bum plays w cool ruby players",
-    "viewers": 1,
-    "startedAt": "2026-12-19T22:15:48Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cas_tff-{width}x{height}.jpg",
-    "rank": 50,
-    "name": "TTV_Cas_tff#2680",
-    "rankScore": 63305,
-    "matchedBy": "name"
-   },
-   {
     "login": "cueteepai",
     "displayName": "cueteepai",
     "title": "WORLD'S BEST SPEAR SOLO QUEUES?! 🌎 | SCRIMS VS KD, APPOH & BRENDY @ 8:30PM EST",
-    "viewers": 16,
+    "viewers": 31,
     "startedAt": "2026-12-19T23:11:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
     "rank": 214,
@@ -395,36 +383,12 @@
     "login": "kdkiller6021",
     "displayName": "KDKiller6021",
     "title": "[DROPS] 3rd place - Moon Tourney, Rankey rankey",
-    "viewers": 57,
+    "viewers": 48,
     "startedAt": "2026-12-19T16:48:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kdkiller6021-{width}x{height}.jpg",
     "rank": 234,
     "name": "KDKiller6021#4000",
     "rankScore": 58552,
-    "matchedBy": "name"
-   },
-   {
-    "login": "bobiduity",
-    "displayName": "bobiduity",
-    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
-    "viewers": 1,
-    "startedAt": "2026-12-19T19:25:02Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
-    "rank": 273,
-    "name": "bobiduity#2959",
-    "rankScore": 57849,
-    "matchedBy": "name"
-   },
-   {
-    "login": "pacolemttv",
-    "displayName": "PacolemTTV",
-    "title": "yes just vibing | DROP",
-    "viewers": 5,
-    "startedAt": "2026-12-19T20:36:15Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pacolemttv-{width}x{height}.jpg",
-    "rank": 473,
-    "name": "PacolemTTV#0439",
-    "rankScore": 53962,
     "matchedBy": "name"
    }
   ],
@@ -433,17 +397,9 @@
     "login": "epic_thefinals",
     "displayName": "epic_thefinals",
     "title": "RUBY SWORD |  ALT GRIND SOLO Q  | DROPS ENABLED | TheFinals",
-    "viewers": 6,
+    "viewers": 5,
     "startedAt": "2026-12-19T21:24:45Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epic_thefinals-{width}x{height}.jpg"
-   },
-   {
-    "login": "aniskw",
-    "displayName": "AniSkw",
-    "title": "Ani ROAD TO RUBY 💎 Heavy gameplay  w/ zute",
-    "viewers": 1,
-    "startedAt": "2026-12-19T22:47:00Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_aniskw-{width}x{height}.jpg"
    },
    {
     "login": "aniskw",
@@ -457,7 +413,7 @@
     "login": "lucas03gs",
     "displayName": "lucas03gs",
     "title": "The Finals Ruby Player?",
-    "viewers": 0,
+    "viewers": 1,
     "startedAt": "2026-12-19T23:38:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    },
@@ -465,7 +421,7 @@
     "login": "riverblastfps",
     "displayName": "RiverBlastFPS",
     "title": "**DROPS**Come and hang with me! Ranked to Ruby",
-    "viewers": 0,
+    "viewers": 1,
     "startedAt": "2026-12-19T22:35:41Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
    }

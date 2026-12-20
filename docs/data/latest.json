@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T09:20:41Z",
+ "generatedAt": "2026-12-20T09:30:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-20T09:03:21Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 29,
  "allActive": 188,
  "rubyShare": 0.1543,
- "steamPlayers": 7598,
+ "steamPlayers": 7565,
  "rubyCutoff": 53705,
  "grinding": [
   {
@@ -59,7 +59,7 @@
    "delta": 78,
    "rankScore": 61737,
    "club": null,
-   "twitch": "normalize"
+   "twitch": null
   },
   {
    "rank": 142,
@@ -248,26 +248,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-20T09:20:41Z",
-  "totalStreams": 96,
+  "checkedAt": "2026-12-20T09:30:36Z",
+  "totalStreams": 86,
   "rubyLive": [
-   {
-    "login": "normalize",
-    "displayName": "normalize",
-    "title": "short finals stream | finals tourney tomorrow w bizzy & las",
-    "viewers": 152,
-    "startedAt": "2026-12-20T06:17:18Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
-    "rank": 126,
-    "name": "normalize#0130",
-    "rankScore": 61737,
-    "matchedBy": "name"
-   },
    {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 9,
+    "viewers": 11,
     "startedAt": "2026-12-20T07:26:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 157,
@@ -279,7 +267,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] ranking whilst ill :( !sens !roller !disc !socials",
-    "viewers": 6,
+    "viewers": 7,
     "startedAt": "2026-12-20T07:45:18Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 183,

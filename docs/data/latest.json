@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-20T02:40:33Z",
+ "generatedAt": "2026-12-20T02:50:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-20T02:34:01Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 35,
  "allActive": 299,
  "rubyShare": 0.1171,
- "steamPlayers": 11622,
+ "steamPlayers": 11737,
  "rubyCutoff": 53670,
  "grinding": [
   {
@@ -267,7 +267,7 @@
    "delta": 236,
    "rankScore": 53918,
    "club": null,
-   "twitch": "lostorlucky"
+   "twitch": null
   },
   {
    "rank": 477,
@@ -296,14 +296,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-20T02:40:33Z",
-  "totalStreams": 202,
+  "checkedAt": "2026-12-20T02:50:34Z",
+  "totalStreams": 198,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) im fwiggin back and fwiggin stoked  | lampischiller lampisenergy lampisgreenlion",
-    "viewers": 224,
+    "viewers": 199,
     "startedAt": "2026-12-19T19:41:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 28,
@@ -315,7 +315,7 @@
     "login": "cueteepai",
     "displayName": "cueteepai",
     "title": "WORLD'S BEST SPEAR SOLO QUEUES?! 🌎 | SCRIMS VS KD, APPOH & BRENDY @ 8:30PM EST",
-    "viewers": 20,
+    "viewers": 17,
     "startedAt": "2026-12-19T23:11:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
     "rank": 215,
@@ -339,28 +339,24 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "(!DROPS) Scrim/ranked/tourney tomorrow - !Coach - Embark Partner - VGG Coach",
-    "viewers": 77,
+    "viewers": 80,
     "startedAt": "2026-12-20T00:55:02Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 348,
     "name": "Appoh#9173",
     "rankScore": 56228,
     "matchedBy": "name"
-   },
-   {
-    "login": "lostorlucky",
-    "displayName": "LostOrLucky",
-    "title": "why | top 500 plz",
-    "viewers": 1,
-    "startedAt": "2026-12-20T00:20:13Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lostorlucky-{width}x{height}.jpg",
-    "rank": 476,
-    "name": "LOL#0453",
-    "rankScore": 53918,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
+   {
+    "login": "igrerialyuu",
+    "displayName": "igrerialyuu",
+    "title": "Intentando llegar a Ruby [Consola/Esp]",
+    "viewers": 2,
+    "startedAt": "2026-12-20T01:44:54Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_igrerialyuu-{width}x{height}.jpg"
+   },
    {
     "login": "lucas03gs",
     "displayName": "lucas03gs",
@@ -370,12 +366,12 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lucas03gs-{width}x{height}.jpg"
    },
    {
-    "login": "gstringchicken",
-    "displayName": "GstringChicken",
-    "title": "hitting ruby TONIGHT",
+    "login": "igrerialyuu",
+    "displayName": "igrerialyuu",
+    "title": "Intentando llegar a Ruby [Consola/Esp]",
     "viewers": 2,
-    "startedAt": "2026-12-20T02:02:03Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_gstringchicken-{width}x{height}.jpg"
+    "startedAt": "2026-12-20T01:44:54Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_igrerialyuu-{width}x{height}.jpg"
    },
    {
     "login": "xtr3vex",
@@ -392,14 +388,6 @@
     "viewers": 1,
     "startedAt": "2026-12-20T01:38:02Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_toadfxx-{width}x{height}.jpg"
-   },
-   {
-    "login": "igrerialyuu",
-    "displayName": "igrerialyuu",
-    "title": "Intentando llegar a Ruby [Consola/Esp]",
-    "viewers": 1,
-    "startedAt": "2026-12-20T01:44:54Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_igrerialyuu-{width}x{height}.jpg"
    }
   ]
  },

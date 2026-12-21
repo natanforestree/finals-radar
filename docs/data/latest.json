@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T17:40:34Z",
+ "generatedAt": "2026-12-21T17:50:48Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-21T17:38:26Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 35,
  "allActive": 285,
  "rubyShare": 0.1228,
- "steamPlayers": 11936,
+ "steamPlayers": 12199,
  "rubyCutoff": 53842,
  "grinding": [
   {
@@ -219,7 +219,7 @@
    "delta": -322,
    "rankScore": 57643,
    "club": "APES",
-   "twitch": "yangdoun"
+   "twitch": null
   },
   {
    "rank": 342,
@@ -296,14 +296,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-21T17:40:34Z",
+  "checkedAt": "2026-12-21T17:50:48Z",
   "totalStreams": 126,
   "rubyLive": [
    {
     "login": "perzzon",
     "displayName": "Perzzon",
     "title": "[DROPS] 35% OFF GIFTED SUBS │VIEWER CUSTOMS // LAST STREAM OF THE YEAR !youtube !discord !coaching",
-    "viewers": 98,
+    "viewers": 83,
     "startedAt": "2026-12-21T09:37:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_perzzon-{width}x{height}.jpg",
     "rank": 1,
@@ -312,10 +312,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "stewj",
+    "displayName": "stewj",
+    "title": "(DROPS) Trying to get better, also buy the champs bundle please. It helps more then you can imagine.",
+    "viewers": 28,
+    "startedAt": "2026-12-21T17:43:00Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
+    "rank": 21,
+    "name": "stewj#8610",
+    "rankScore": 65946,
+    "matchedBy": "name"
+   },
+   {
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 18,
+    "viewers": 20,
     "startedAt": "2026-12-21T15:12:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 162,
@@ -327,7 +339,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] RANKING OFF WHILST ILL !sens !roller !disc !socials",
-    "viewers": 4,
+    "viewers": 5,
     "startedAt": "2026-12-21T17:02:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 166,
@@ -339,7 +351,7 @@
     "login": "syborg57",
     "displayName": "SyBorg57",
     "title": "[DROPS] 🟢 PRO PLAYER FOR TEAM @Alliance 🟢 Ranked w/ Kireki AND Dihrani (sleep deprived)",
-    "viewers": 26,
+    "viewers": 27,
     "startedAt": "2026-12-21T13:24:19Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_syborg57-{width}x{height}.jpg",
     "rank": 167,
@@ -351,7 +363,7 @@
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM // thank you for 4k followers !sens !bundle",
-    "viewers": 20,
+    "viewers": 15,
     "startedAt": "2026-12-21T15:00:11Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 201,
@@ -360,22 +372,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "yangdoun",
-    "displayName": "yangdoun",
-    "title": "Mindset Patch Complete  !sens !specs !gear !discord",
-    "viewers": 2,
-    "startedAt": "2026-12-21T05:58:48Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yangdoun-{width}x{height}.jpg",
-    "rank": 298,
-    "name": "YangDoun#0398",
-    "rankScore": 57643,
-    "matchedBy": "name"
-   },
-   {
     "login": "incgii",
     "displayName": "incgii",
     "title": "LIGNE ZERO / light ruby / RANKEDDDD",
-    "viewers": 2,
+    "viewers": 3,
     "startedAt": "2026-12-21T17:13:30Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_incgii-{width}x{height}.jpg",
     "rank": 451,
@@ -384,7 +384,16 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "progamerdx1",
+    "displayName": "progamerdx1",
+    "title": "1vs1 KING The Finals top 500",
+    "viewers": 0,
+    "startedAt": "2026-12-21T17:43:50Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-21T20:40:53Z",
+ "generatedAt": "2026-12-21T20:50:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-21T20:40:45Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 46,
  "allActive": 366,
  "rubyShare": 0.1257,
- "steamPlayers": 15206,
+ "steamPlayers": 15276,
  "rubyCutoff": 53842,
  "grinding": [
   {
@@ -203,7 +203,7 @@
    "delta": -44,
    "rankScore": 59322,
    "club": "ELV",
-   "twitch": "balise"
+   "twitch": null
   },
   {
    "rank": 223,
@@ -384,14 +384,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-21T20:40:53Z",
-  "totalStreams": 159,
+  "checkedAt": "2026-12-21T20:50:34Z",
+  "totalStreams": 147,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) Trying to get better, also buy the champs bundle please. It helps more then you can imagine.",
-    "viewers": 146,
+    "viewers": 145,
     "startedAt": "2026-12-21T17:43:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 21,
@@ -400,10 +400,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "lamp",
+    "displayName": "lamp",
+    "title": "(drops) reaction is reflection dawg| lampischiller lampisgenerative lampisgreenlion",
+    "viewers": 27,
+    "startedAt": "2026-12-21T20:39:07Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
+    "rank": 26,
+    "name": "lamp#5944",
+    "rankScore": 64879,
+    "matchedBy": "name"
+   },
+   {
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "the 60k today ?! (no)",
-    "viewers": 11,
+    "viewers": 17,
     "startedAt": "2026-12-21T20:05:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 210,
@@ -412,22 +424,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "balise",
-    "displayName": "Balise",
-    "title": "(DROPS 3X) YES! | BUY THE ELEVATE BUNDLE",
-    "viewers": 76,
-    "startedAt": "2026-12-21T18:55:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_balise-{width}x{height}.jpg",
-    "rank": 219,
-    "name": "Balise#2431",
-    "rankScore": 59322,
-    "matchedBy": "name"
-   },
-   {
     "login": "bizzy",
     "displayName": "Bizzy",
     "title": "[DROPS] BUY THE CHAMPS BUNDLE PLEASE | TGM26 WINNER | THANK YOU FOR PARTNER PLUS",
-    "viewers": 66,
+    "viewers": 69,
     "startedAt": "2026-12-21T18:05:37Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bizzy-{width}x{height}.jpg",
     "rank": 348,
@@ -439,7 +439,7 @@
     "login": "impieux",
     "displayName": "impieux",
     "title": "|DROPS| RUBY RANKED (35% OFF GIFTED SUBS ):  x55 ruby clanka",
-    "viewers": 22,
+    "viewers": 27,
     "startedAt": "2026-12-21T19:06:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 428,
@@ -453,7 +453,7 @@
     "login": "epic_thefinals",
     "displayName": "epic_thefinals",
     "title": "RUBY SWORD | Alt Grinding | DROPS ENABLED | TheFinals",
-    "viewers": 4,
+    "viewers": 6,
     "startedAt": "2026-12-21T20:28:08Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epic_thefinals-{width}x{height}.jpg"
    },

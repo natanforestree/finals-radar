@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T05:20:36Z",
+ "generatedAt": "2026-12-22T05:30:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-22T05:02:36Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 26,
  "allActive": 247,
  "rubyShare": 0.1053,
- "steamPlayers": 10252,
+ "steamPlayers": 9796,
  "rubyCutoff": 53885,
  "grinding": [
   {
@@ -224,19 +224,43 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-22T05:20:36Z",
-  "totalStreams": 183,
+  "checkedAt": "2026-12-22T05:30:35Z",
+  "totalStreams": 180,
   "rubyLive": [
+   {
+    "login": "sly_mee",
+    "displayName": "sly_mee",
+    "title": "HOW TO SOLO Q TO RUBY|TOP 25 RANKED THE FINALS PLAYER",
+    "viewers": 1,
+    "startedAt": "2026-12-22T05:20:54Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
+    "rank": 23,
+    "name": "Sly#1640",
+    "rankScore": 65609,
+    "matchedBy": "name"
+   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 106,
+    "viewers": 138,
     "startedAt": "2026-12-22T03:30:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 141,
     "name": "Digcron.TTV#3309",
     "rankScore": 61510,
+    "matchedBy": "name"
+   },
+   {
+    "login": "sepstar",
+    "displayName": "Sepstar",
+    "title": "Ranks Solo Q  ♦️",
+    "viewers": 4,
+    "startedAt": "2026-12-22T05:17:23Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sepstar-{width}x{height}.jpg",
+    "rank": 180,
+    "name": "Sepstar#3539",
+    "rankScore": 60531,
     "matchedBy": "name"
    },
    {
@@ -252,22 +276,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "appoh",
-    "displayName": "Appoh",
-    "title": "(!DROPS) Scrim then i unno - !Coach - Embark Partner - VGG Coach",
-    "viewers": 81,
-    "startedAt": "2026-12-22T01:15:13Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
-    "rank": 348,
-    "name": "Appoh#9173",
-    "rankScore": 56802,
-    "matchedBy": "name"
-   },
-   {
     "login": "impieux",
     "displayName": "impieux",
     "title": "|DROPS| RUBY RANKED (35% OFF GIFTED SUBS ):  x55 ruby clanka",
-    "viewers": 39,
+    "viewers": 58,
     "startedAt": "2026-12-22T01:25:04Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 421,
@@ -279,7 +291,7 @@
     "login": "bio19k",
     "displayName": "Bio19k",
     "title": "!dono Finna trap santa in my box like fort knox",
-    "viewers": 7,
+    "viewers": 9,
     "startedAt": "2026-12-22T03:27:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
     "rank": 431,
@@ -288,16 +300,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "egman39",
-    "displayName": "egman39",
-    "title": "TOP 500 GRIND W/ FOLLOWERS",
-    "viewers": 2,
-    "startedAt": "2026-12-22T04:55:54Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

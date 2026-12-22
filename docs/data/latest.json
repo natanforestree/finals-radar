@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T00:20:35Z",
+ "generatedAt": "2026-12-22T00:30:50Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-22T00:13:03Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 29,
  "allActive": 296,
  "rubyShare": 0.098,
- "steamPlayers": 12210,
+ "steamPlayers": 12101,
  "rubyCutoff": 53859,
  "grinding": [
   {
@@ -99,7 +99,7 @@
    "delta": 91,
    "rankScore": 60579,
    "club": "EDIH",
-   "twitch": "grad"
+   "twitch": null
   },
   {
    "rank": 178,
@@ -248,14 +248,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-22T00:20:35Z",
-  "totalStreams": 203,
+  "checkedAt": "2026-12-22T00:30:50Z",
+  "totalStreams": 190,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) Trying to get better, also buy the champs bundle please. It helps more then you can imagine.",
-    "viewers": 131,
+    "viewers": 119,
     "startedAt": "2026-12-21T17:43:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 18,
@@ -267,24 +267,12 @@
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) reaction is reflection dawg| lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 136,
+    "viewers": 155,
     "startedAt": "2026-12-21T20:39:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 25,
     "name": "lamp#5944",
     "rankScore": 65098,
-    "matchedBy": "name"
-   },
-   {
-    "login": "grad",
-    "displayName": "Grad",
-    "title": "[DROPS] 35% OFF GIFTED | worlds only overdraftionare | TRYING TO GET PARTNER PLUS!  !prime !newvid",
-    "viewers": 35,
-    "startedAt": "2026-12-21T20:59:12Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
-    "rank": 177,
-    "name": "Grad#4550",
-    "rankScore": 60579,
     "matchedBy": "name"
    },
    {
@@ -303,7 +291,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "the 60k today ?! (no)",
-    "viewers": 11,
+    "viewers": 7,
     "startedAt": "2026-12-21T20:05:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 219,
@@ -314,20 +302,20 @@
   ],
   "titleMentions": [
    {
-    "login": "progamerdx1",
-    "displayName": "progamerdx1",
-    "title": "1vs1 KING The Finals top 500",
-    "viewers": 1,
-    "startedAt": "2026-12-21T22:00:22Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
-   },
-   {
     "login": "etmufps",
     "displayName": "etmufps",
     "title": "174HR Diamond Player | Ruby Soon | Funmaxxer Hits Diamond | Facecam But Im Chopped | Quake Player Aura Exuding From My Veins |",
     "viewers": 1,
     "startedAt": "2026-12-21T21:28:09Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etmufps-{width}x{height}.jpg"
+   },
+   {
+    "login": "progamerdx1",
+    "displayName": "progamerdx1",
+    "title": "1vs1 KING The Finals top 500",
+    "viewers": 1,
+    "startedAt": "2026-12-21T22:00:22Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
    },
    {
     "login": "ogrumpycat",

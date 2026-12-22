@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-22T03:50:37Z",
+ "generatedAt": "2026-12-22T04:00:34Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-22T03:34:10Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 32,
  "allActive": 325,
  "rubyShare": 0.0985,
- "steamPlayers": 12150,
+ "steamPlayers": 11996,
  "rubyCutoff": 53859,
  "grinding": [
   {
@@ -43,7 +43,7 @@
    "delta": 44,
    "rankScore": 65030,
    "club": "LUMN",
-   "twitch": "lamp"
+   "twitch": null
   },
   {
    "rank": 29,
@@ -272,26 +272,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-22T03:50:37Z",
-  "totalStreams": 223,
+  "checkedAt": "2026-12-22T04:00:34Z",
+  "totalStreams": 218,
   "rubyLive": [
-   {
-    "login": "lamp",
-    "displayName": "lamp",
-    "title": "(drops) reaction is reflection dawg| lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 191,
-    "startedAt": "2026-12-21T20:39:07Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
-    "rank": 26,
-    "name": "lamp#5944",
-    "rankScore": 65030,
-    "matchedBy": "name"
-   },
    {
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
-    "viewers": 24,
+    "viewers": 44,
     "startedAt": "2026-12-22T03:30:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 152,
@@ -303,7 +291,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "the 60k today ?! (no)",
-    "viewers": 13,
+    "viewers": 9,
     "startedAt": "2026-12-21T20:05:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 201,
@@ -327,7 +315,7 @@
     "login": "appoh",
     "displayName": "Appoh",
     "title": "(!DROPS) Scrim then i unno - !Coach - Embark Partner - VGG Coach",
-    "viewers": 81,
+    "viewers": 67,
     "startedAt": "2026-12-22T01:15:13Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_appoh-{width}x{height}.jpg",
     "rank": 349,
@@ -339,7 +327,7 @@
     "login": "impieux",
     "displayName": "impieux",
     "title": "|DROPS| RUBY RANKED (35% OFF GIFTED SUBS ):  x55 ruby clanka",
-    "viewers": 33,
+    "viewers": 32,
     "startedAt": "2026-12-22T01:25:04Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 421,
@@ -360,16 +348,7 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": [
-   {
-    "login": "s3v3ri7y",
-    "displayName": "S3V3Ri7Y",
-    "title": "Feel bleugh, but we grind anyhow| TDM TOP 500 GRIND | G-Wolves Fenrir Max Asym",
-    "viewers": 1,
-    "startedAt": "2026-12-22T00:41:25Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_s3v3ri7y-{width}x{height}.jpg"
-   }
-  ]
+  "titleMentions": []
  },
  "regions": {
   "ready": true,

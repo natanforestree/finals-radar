@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-23T14:20:37Z",
+ "generatedAt": "2026-12-23T14:30:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-23T14:11:05Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 210,
  "rubyShare": 0.1619,
- "steamPlayers": 9325,
+ "steamPlayers": 9536,
  "rubyCutoff": 54073,
  "grinding": [
   {
@@ -115,7 +115,7 @@
    "delta": 81,
    "rankScore": 61398,
    "club": null,
-   "twitch": "lman_gr"
+   "twitch": null
   },
   {
    "rank": 168,
@@ -288,26 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-23T14:20:37Z",
-  "totalStreams": 78,
+  "checkedAt": "2026-12-23T14:30:36Z",
+  "totalStreams": 76,
   "rubyLive": [
-   {
-    "login": "lman_gr",
-    "displayName": "Lman_GR",
-    "title": "[DROPS] BOOSTING IN RANKED !sens !roller !disc !socials",
-    "viewers": 17,
-    "startedAt": "2026-12-23T11:17:49Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
-    "rank": 154,
-    "name": "TTVLman_GR#9418",
-    "rankScore": 61398,
-    "matchedBy": "name"
-   },
    {
     "login": "grad",
     "displayName": "Grad",
     "title": "[DROPS] 35% OFF GIFTED | hollyjollymaxxing | TRYING TO GET PARTNER PLUS!  !prime !newvid",
-    "viewers": 36,
+    "viewers": 49,
     "startedAt": "2026-12-23T14:00:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 170,
@@ -319,7 +307,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 12,
+    "viewers": 6,
     "startedAt": "2026-12-23T12:13:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 171,
@@ -331,7 +319,7 @@
     "login": "incgii",
     "displayName": "incgii",
     "title": "LIGNE ZERO / light ruby / RANKEDDDD",
-    "viewers": 6,
+    "viewers": 5,
     "startedAt": "2026-12-23T12:09:06Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_incgii-{width}x{height}.jpg",
     "rank": 424,
@@ -345,23 +333,15 @@
     "login": "luihunchoo",
     "displayName": "LuiHunchoo",
     "title": "DIH IN BUH Ruby Grinder | Signed to NFINITE | Top 5 Major #GrindingonPerzzon | !sens !roller !res",
-    "viewers": 16,
+    "viewers": 11,
     "startedAt": "2026-12-23T12:46:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_luihunchoo-{width}x{height}.jpg"
-   },
-   {
-    "login": "easttongg",
-    "displayName": "easttongg",
-    "title": "The Finals Ranked Solo to Ruby  !Drops turned on",
-    "viewers": 3,
-    "startedAt": "2026-12-23T14:02:35Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_easttongg-{width}x{height}.jpg"
    },
    {
     "login": "the_real_boxman",
     "displayName": "the_real_boxman",
     "title": "The Finals Return of the Box. Gold to Ruby",
-    "viewers": 2,
+    "viewers": 3,
     "startedAt": "2026-12-23T14:08:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_the_real_boxman-{width}x{height}.jpg"
    }

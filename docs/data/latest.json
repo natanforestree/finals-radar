@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24T00:50:36Z",
+ "generatedAt": "2026-12-24T01:00:48Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-24T00:36:16Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 334,
  "rubyShare": 0.1018,
- "steamPlayers": 11709,
+ "steamPlayers": 11571,
  "rubyCutoff": 54139,
  "grinding": [
   {
@@ -91,7 +91,7 @@
    "delta": 71,
    "rankScore": 62280,
    "club": "AIMRZ",
-   "twitch": null
+   "twitch": "sushxy"
   },
   {
    "rank": 127,
@@ -243,7 +243,7 @@
    "delta": 163,
    "rankScore": 55784,
    "club": null,
-   "twitch": "impieux"
+   "twitch": null
   },
   {
    "rank": 431,
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-24T00:50:36Z",
+  "checkedAt": "2026-12-24T01:00:48Z",
   "totalStreams": 174,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) Trying to get better, also buy the champs bundle please.",
-    "viewers": 119,
+    "viewers": 114,
     "startedAt": "2026-12-23T19:15:39Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 15,
@@ -307,7 +307,7 @@
     "login": "lamp",
     "displayName": "lamp",
     "title": "(drops) change only occurs in the present, SA12 only till its level 16| lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 181,
+    "viewers": 179,
     "startedAt": "2026-12-23T20:54:35Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 24,
@@ -319,7 +319,7 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "!DROPS | ranked w/ stew & lamp | FACECAM | !discord !sens",
-    "viewers": 60,
+    "viewers": 64,
     "startedAt": "2026-12-23T19:14:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 72,
@@ -328,10 +328,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "sushxy",
+    "displayName": "Sushxy",
+    "title": "Top ruby ranking while I lose my mind",
+    "viewers": 1,
+    "startedAt": "2026-12-23T21:49:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sushxy-{width}x{height}.jpg",
+    "rank": 103,
+    "name": "Sushxy.TTV#9802",
+    "rankScore": 62280,
+    "matchedBy": "name"
+   },
+   {
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "challenge: stay above 60k rs",
-    "viewers": 14,
+    "viewers": 15,
     "startedAt": "2026-12-23T19:26:33Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 182,
@@ -350,30 +362,6 @@
     "name": "bobiduity#2959",
     "rankScore": 59727,
     "matchedBy": "name"
-   },
-   {
-    "login": "impieux",
-    "displayName": "impieux",
-    "title": "|DROPS| RUBY RANKED (35% OFF GIFTED SUBS ):  x55 ruby clanka",
-    "viewers": 20,
-    "startedAt": "2026-12-23T21:13:48Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
-    "rank": 410,
-    "name": "Impieux#3147",
-    "rankScore": 55784,
-    "matchedBy": "name"
-   },
-   {
-    "login": "pacolemttv",
-    "displayName": "PacolemTTV",
-    "title": "just vibing| DROP",
-    "viewers": 9,
-    "startedAt": "2026-12-23T19:33:09Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pacolemttv-{width}x{height}.jpg",
-    "rank": 490,
-    "name": "PacolemTTV#0439",
-    "rankScore": 54248,
-    "matchedBy": "name"
    }
   ],
   "titleMentions": [
@@ -381,7 +369,7 @@
     "login": "epic_thefinals",
     "displayName": "epic_thefinals",
     "title": "RUBY SWORD | ALT GRINDING | DROPS ENABLED | TheFinals",
-    "viewers": 5,
+    "viewers": 9,
     "startedAt": "2026-12-24T00:16:08Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epic_thefinals-{width}x{height}.jpg"
    },

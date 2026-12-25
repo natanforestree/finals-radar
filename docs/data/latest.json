@@ -1,253 +1,249 @@
 {
- "generatedAt": "2026-12-25T02:30:36Z",
+ "generatedAt": "2026-12-25T02:40:35Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2026-12-25T02:02:30Z",
+ "leaderboardUpdatedAt": "2026-12-25T02:32:55Z",
  "window": {
-  "from": "2026-12-25T01:32:33Z",
-  "to": "2026-12-25T02:02:30Z",
-  "minutes": 30.0
+  "from": "2026-12-25T02:02:30Z",
+  "to": "2026-12-25T02:32:55Z",
+  "minutes": 30.4
  },
- "rubyActive": 28,
- "allActive": 211,
- "rubyShare": 0.1327,
- "steamPlayers": 8457,
+ "rubyActive": 26,
+ "allActive": 175,
+ "rubyShare": 0.1486,
+ "steamPlayers": 8459,
  "rubyCutoff": 54240,
  "grinding": [
   {
    "rank": 2,
    "name": "JollyPeri#1429",
-   "delta": 6,
-   "rankScore": 69624,
+   "delta": 13,
+   "rankScore": 69637,
    "club": "0USH1",
    "twitch": null
   },
   {
    "rank": 6,
    "name": "JollyRem#3598",
-   "delta": 7,
-   "rankScore": 68971,
+   "delta": 16,
+   "rankScore": 68987,
    "club": "0USH1",
    "twitch": null
   },
   {
-   "rank": 11,
+   "rank": 10,
    "name": "Deadplate#7806",
-   "delta": -25,
-   "rankScore": 67547,
+   "delta": 24,
+   "rankScore": 67571,
    "club": "NF",
    "twitch": null
   },
   {
    "rank": 17,
    "name": "JR#8549",
-   "delta": 30,
-   "rankScore": 66755,
+   "delta": 13,
+   "rankScore": 66768,
    "club": "LUMN",
    "twitch": null
   },
   {
    "rank": 19,
    "name": "ryze#6212",
-   "delta": 14,
-   "rankScore": 66412,
+   "delta": 32,
+   "rankScore": 66444,
    "club": "WAIM",
    "twitch": null
   },
   {
-   "rank": 33,
+   "rank": 32,
    "name": "HUNCHOP0RN#4645",
-   "delta": -46,
-   "rankScore": 64863,
+   "delta": 45,
+   "rankScore": 64908,
    "club": "NF",
    "twitch": null
   },
   {
    "rank": 41,
    "name": "TTV_Cas_tff#2680",
-   "delta": 21,
-   "rankScore": 64313,
+   "delta": 50,
+   "rankScore": 64363,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 44,
+   "rank": 43,
    "name": "Papercutz99#0736",
-   "delta": 22,
-   "rankScore": 64118,
+   "delta": 51,
+   "rankScore": 64169,
    "club": "FYR",
+   "twitch": null
+  },
+  {
+   "rank": 52,
+   "name": "tecniqr#7052",
+   "delta": 57,
+   "rankScore": 63651,
+   "club": "ABG4",
    "twitch": null
   },
   {
    "rank": 59,
    "name": "xoxo#6211",
-   "delta": -61,
-   "rankScore": 63311,
+   "delta": 59,
+   "rankScore": 63370,
    "club": "SIN",
    "twitch": null
   },
   {
-   "rank": 139,
-   "name": "BigPeenes#1256",
-   "delta": 74,
-   "rankScore": 62011,
-   "club": "ALLSZ",
+   "rank": 150,
+   "name": "SUPREME#1409",
+   "delta": 46,
+   "rankScore": 61634,
+   "club": "SIGMA",
    "twitch": null
   },
   {
-   "rank": 161,
-   "name": "M3TZ#0390",
-   "delta": 82,
-   "rankScore": 61372,
-   "club": "FK3RB",
-   "twitch": null
-  },
-  {
-   "rank": 214,
-   "name": "JOLLYKNOT4LONG#2769",
-   "delta": 42,
-   "rankScore": 60048,
-   "club": "ALL",
-   "twitch": null
-  },
-  {
-   "rank": 263,
-   "name": "Jetta#4627",
-   "delta": -101,
-   "rankScore": 58833,
-   "club": "FK3RB",
-   "twitch": null
-  },
-  {
-   "rank": 268,
-   "name": "feonikz#0069",
-   "delta": 50,
-   "rankScore": 58711,
-   "club": "43KAR",
-   "twitch": null
-  },
-  {
-   "rank": 276,
-   "name": "Lee#4449",
-   "delta": 119,
-   "rankScore": 58530,
+   "rank": 152,
+   "name": "GAYPILL#1410",
+   "delta": 79,
+   "rankScore": 61579,
    "club": "ABG4",
    "twitch": null
   },
   {
-   "rank": 283,
+   "rank": 211,
+   "name": "JOLLYKNOT4LONG#2769",
+   "delta": 97,
+   "rankScore": 60145,
+   "club": "ALL",
+   "twitch": null
+  },
+  {
+   "rank": 221,
+   "name": "rpf#1598",
+   "delta": 60,
+   "rankScore": 59846,
+   "club": "ONFNL",
+   "twitch": null
+  },
+  {
+   "rank": 264,
+   "name": "Jetta#4627",
+   "delta": -47,
+   "rankScore": 58786,
+   "club": "FK3RB",
+   "twitch": null
+  },
+  {
+   "rank": 270,
+   "name": "Lee#4449",
+   "delta": 118,
+   "rankScore": 58648,
+   "club": "ABG4",
+   "twitch": null
+  },
+  {
+   "rank": 272,
+   "name": "lotm#6125",
+   "delta": -219,
+   "rankScore": 58618,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 274,
+   "name": "feonikz#0069",
+   "delta": -120,
+   "rankScore": 58591,
+   "club": "43KAR",
+   "twitch": null
+  },
+  {
+   "rank": 291,
    "name": "loki#7717",
-   "delta": 52,
-   "rankScore": 58363,
+   "delta": -125,
+   "rankScore": 58238,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 285,
+   "rank": 294,
    "name": "Lurid7#5217",
-   "delta": 52,
-   "rankScore": 58344,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 333,
-   "name": "Elmeromeyer#3391",
-   "delta": 135,
-   "rankScore": 57494,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 368,
-   "name": "Foxov#3921",
    "delta": -126,
-   "rankScore": 56923,
+   "rankScore": 58218,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 324,
+   "name": "Elmeromeyer#3391",
+   "delta": 152,
+   "rankScore": 57646,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 370,
+   "name": "Foxov#3921",
+   "delta": -58,
+   "rankScore": 56865,
    "club": "SHKRS",
    "twitch": null
   },
   {
-   "rank": 384,
-   "name": "moere#5919",
-   "delta": 150,
-   "rankScore": 56570,
-   "club": "PL00B",
-   "twitch": null
-  },
-  {
-   "rank": 393,
-   "name": "Spitter#6333",
-   "delta": 156,
-   "rankScore": 56436,
-   "club": "NF",
-   "twitch": null
-  },
-  {
-   "rank": 408,
+   "rank": 409,
    "name": "aloneinnigeria#5572",
-   "delta": -442,
-   "rankScore": 56042,
+   "delta": -92,
+   "rankScore": 55950,
    "club": "XIM76",
    "twitch": null
   },
   {
-   "rank": 411,
-   "name": "Peter_Finals#4221",
-   "delta": 160,
-   "rankScore": 55897,
-   "club": null,
+   "rank": 435,
+   "name": "kaylaaaaa#0285",
+   "delta": 169,
+   "rankScore": 55416,
+   "club": "ABG4",
    "twitch": null
   },
   {
-   "rank": 448,
-   "name": "G-OneTyson#0229",
-   "delta": 49,
-   "rankScore": 55176,
-   "club": "PROIT",
-   "twitch": null
-  },
-  {
-   "rank": 452,
-   "name": "xDeaD#8104",
-   "delta": 49,
-   "rankScore": 55088,
-   "club": "PROIT",
-   "twitch": null
-  },
-  {
-   "rank": 474,
-   "name": "ORC#4432",
-   "delta": 184,
-   "rankScore": 54572,
-   "club": "BEACH",
-   "twitch": null
-  },
-  {
-   "rank": 478,
-   "name": "Chris#1854",
-   "delta": -161,
-   "rankScore": 54534,
-   "club": null,
-   "twitch": null
-  },
-  {
-   "rank": 494,
+   "rank": 480,
    "name": "joewoahseph#8833",
-   "delta": 189,
-   "rankScore": 54327,
+   "delta": 185,
+   "rankScore": 54512,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 486,
+   "name": "Chris#1854",
+   "delta": -75,
+   "rankScore": 54459,
    "club": null,
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-25T02:30:36Z",
-  "totalStreams": 139,
+  "checkedAt": "2026-12-25T02:40:35Z",
+  "totalStreams": 144,
   "rubyLive": [
+   {
+    "login": "digcron",
+    "displayName": "digcron",
+    "title": "[DROPS] Ruby Flex Player | Buy the MOON THEORY BUNDLE! | NEW YT VIDEO !YT",
+    "viewers": 39,
+    "startedAt": "2026-12-25T02:29:41Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
+    "rank": 85,
+    "name": "Digcron.TTV#3309",
+    "rankScore": 62565,
+    "matchedBy": "name"
+   },
    {
     "login": "snake_nade",
     "displayName": "Snake_Nade",
     "title": "drops! Multibucks for xmas come come   !GIVEAWAY (muiltbucks) 💎🧙‍♂️👅Embark Partner👅",
-    "viewers": 18,
+    "viewers": 25,
     "startedAt": "2026-12-25T02:00:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_snake_nade-{width}x{height}.jpg",
     "rank": 388,
@@ -261,9 +257,17 @@
     "login": "jaydenneirbo",
     "displayName": "jaydenneirbo",
     "title": "MERRY CHRISTMAS!! | GOING FOR 1k YT SUBS !youtube | TOP 100 CASHOUT PLAYER | GET IN HERE",
-    "viewers": 4,
+    "viewers": 9,
     "startedAt": "2026-12-25T02:22:24Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_jaydenneirbo-{width}x{height}.jpg"
+   },
+   {
+    "login": "tactitighe",
+    "displayName": "TactiTighe",
+    "title": "The Finals Competitive with @itschrispyz | Going for Ruby |",
+    "viewers": 2,
+    "startedAt": "2026-12-25T02:27:21Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tactitighe-{width}x{height}.jpg"
    },
    {
     "login": "xtr3vex",
@@ -278,30 +282,30 @@
  "regions": {
   "ready": true,
   "placed": {
-   "ruby": 435,
-   "all": 4884
+   "ruby": 434,
+   "all": 4890
   },
   "rubyByRegion": {
-   "am": 185,
+   "am": 184,
    "eu": 150,
    "ap": 100
   },
   "window": {
    "am": {
-    "ruby": 15,
-    "all": 113
+    "ruby": 18,
+    "all": 102
    },
    "eu": {
-    "ruby": 12,
-    "all": 39
+    "ruby": 7,
+    "all": 21
    },
    "ap": {
-    "ruby": 0,
-    "all": 4
+    "ruby": 1,
+    "all": 11
    },
    "unplaced": {
-    "ruby": 1,
-    "all": 55
+    "ruby": 0,
+    "all": 41
    }
   }
  },

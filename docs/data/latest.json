@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T00:20:34Z",
+ "generatedAt": "2026-12-25T00:30:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-25T00:07:53Z",
  "window": {
@@ -152,10 +152,18 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-25T00:20:34Z",
-  "totalStreams": 127,
+  "checkedAt": "2026-12-25T00:30:35Z",
+  "totalStreams": 128,
   "rubyLive": [],
   "titleMentions": [
+   {
+    "login": "bluastrobot",
+    "displayName": "bluastrobot",
+    "title": "ROAD TO RUBY",
+    "viewers": 2,
+    "startedAt": "2026-12-24T20:54:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bluastrobot-{width}x{height}.jpg"
+   },
    {
     "login": "xtr3vex",
     "displayName": "xtr3vex",
@@ -163,14 +171,6 @@
     "viewers": 2,
     "startedAt": "2026-12-24T18:23:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
-   },
-   {
-    "login": "bluastrobot",
-    "displayName": "bluastrobot",
-    "title": "ROAD TO RUBY",
-    "viewers": 1,
-    "startedAt": "2026-12-24T20:54:43Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bluastrobot-{width}x{height}.jpg"
    }
   ]
  },

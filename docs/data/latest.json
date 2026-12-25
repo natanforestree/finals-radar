@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25T23:10:36Z",
+ "generatedAt": "2026-12-25T23:20:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-25T23:02:22Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 37,
  "allActive": 253,
  "rubyShare": 0.1462,
- "steamPlayers": 12067,
+ "steamPlayers": 12031,
  "rubyCutoff": 54364,
  "grinding": [
   {
@@ -155,7 +155,7 @@
    "delta": 108,
    "rankScore": 60216,
    "club": "MOON",
-   "twitch": null
+   "twitch": "lytettv"
   },
   {
    "rank": 221,
@@ -312,14 +312,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-25T23:10:36Z",
-  "totalStreams": 170,
+  "checkedAt": "2026-12-25T23:20:35Z",
+  "totalStreams": 173,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "(DROPS) MERRY CHRISTMAS! Trying to get better, also buy the champs bundle please.",
-    "viewers": 183,
+    "viewers": 189,
     "startedAt": "2026-12-25T16:12:46Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 14,
@@ -331,7 +331,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 32,
+    "viewers": 26,
     "startedAt": "2026-12-25T16:05:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 186,
@@ -352,10 +352,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "lytettv",
+    "displayName": "LyteTTV",
+    "title": "X1 GAZILLION DROPS | SOLO Q TOP 500 RANKED",
+    "viewers": 2,
+    "startedAt": "2026-12-25T23:08:23Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lytettv-{width}x{height}.jpg",
+    "rank": 210,
+    "name": "Lyte#5886",
+    "rankScore": 60216,
+    "matchedBy": "name"
+   },
+   {
     "login": "pacolemttv",
     "displayName": "PacolemTTV",
     "title": "just vibing| DROP",
-    "viewers": 10,
+    "viewers": 12,
     "startedAt": "2026-12-25T23:03:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_pacolemttv-{width}x{height}.jpg",
     "rank": 495,

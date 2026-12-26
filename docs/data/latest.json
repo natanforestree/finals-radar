@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T02:20:36Z",
+ "generatedAt": "2026-12-26T02:30:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-26T02:03:35Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 28,
  "allActive": 223,
  "rubyShare": 0.1256,
- "steamPlayers": 10308,
+ "steamPlayers": 10368,
  "rubyCutoff": 54394,
  "grinding": [
   {
@@ -27,7 +27,7 @@
    "delta": 24,
    "rankScore": 67476,
    "club": "NTMR",
-   "twitch": "stewj"
+   "twitch": null
   },
   {
    "rank": 26,
@@ -240,21 +240,9 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-26T02:20:36Z",
-  "totalStreams": 160,
+  "checkedAt": "2026-12-26T02:30:36Z",
+  "totalStreams": 173,
   "rubyLive": [
-   {
-    "login": "stewj",
-    "displayName": "stewj",
-    "title": "(DROPS) MERRY CHRISTMAS! Trying to get better, also buy the champs bundle please.",
-    "viewers": 188,
-    "startedAt": "2026-12-25T16:12:46Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
-    "rank": 13,
-    "name": "stewj#8610",
-    "rankScore": 67476,
-    "matchedBy": "name"
-   },
    {
     "login": "bobiduity",
     "displayName": "bobiduity",
@@ -271,7 +259,7 @@
     "login": "bio19k",
     "displayName": "Bio19k",
     "title": "!dono CHRISTMAAAAASSSS STRREEAAAAAAMMM",
-    "viewers": 4,
+    "viewers": 3,
     "startedAt": "2026-12-26T00:15:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
     "rank": 414,
@@ -307,7 +295,7 @@
     "login": "zeek4bleek",
     "displayName": "ZEEK4BLEEK",
     "title": "They told me not to play FINALS but I'm here anyways | !discord | Top 5 cashout | DROPS | DAY 90",
-    "viewers": 6,
+    "viewers": 9,
     "startedAt": "2026-12-26T01:48:14Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zeek4bleek-{width}x{height}.jpg",
     "rank": 454,
@@ -321,25 +309,25 @@
     "login": "cl_bubbles",
     "displayName": "cl_bubbles",
     "title": "The only ruby cl-40 - giving free tshirts to players - [Noobin on my toob]",
-    "viewers": 9,
+    "viewers": 10,
     "startedAt": "2026-12-26T01:32:30Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cl_bubbles-{width}x{height}.jpg"
-   },
-   {
-    "login": "tactitighe",
-    "displayName": "TactiTighe",
-    "title": "The Finals Competitive with @itschrispyz | Going for Ruby | Currently Gold 2",
-    "viewers": 3,
-    "startedAt": "2026-12-26T01:33:18Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tactitighe-{width}x{height}.jpg"
    },
    {
     "login": "evsitn",
     "displayName": "evsitn",
     "title": "❄️Drops Enabled❄️ Ruby Grind | Medium Main | Flex Player | !socials !setup !controller !drops",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-12-26T02:07:23Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
+   },
+   {
+    "login": "tactitighe",
+    "displayName": "TactiTighe",
+    "title": "The Finals Competitive with @itschrispyz | Going for Ruby | Currently Gold 2",
+    "viewers": 2,
+    "startedAt": "2026-12-26T01:33:18Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tactitighe-{width}x{height}.jpg"
    }
   ]
  },

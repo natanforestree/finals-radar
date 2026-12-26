@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T06:40:35Z",
+ "generatedAt": "2026-12-26T06:50:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-26T06:38:12Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 21,
  "allActive": 201,
  "rubyShare": 0.1045,
- "steamPlayers": 9052,
+ "steamPlayers": 8878,
  "rubyCutoff": 54382,
  "grinding": [
   {
@@ -184,14 +184,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-26T06:40:35Z",
-  "totalStreams": 135,
+  "checkedAt": "2026-12-26T06:50:36Z",
+  "totalStreams": 130,
   "rubyLive": [
    {
     "login": "impieux",
     "displayName": "impieux",
     "title": "|DROPS| RUBY RANKED (35% OFF GIFTED SUBS ):  x55 ruby clanka",
-    "viewers": 45,
+    "viewers": 44,
     "startedAt": "2026-12-26T01:30:27Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_impieux-{width}x{height}.jpg",
     "rank": 418,
@@ -214,6 +214,14 @@
   ],
   "titleMentions": [
    {
+    "login": "riverblastfps",
+    "displayName": "RiverBlastFPS",
+    "title": "**DROPS**Come and hang with me! Ranked to Ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-26T06:31:51Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
+   },
+   {
     "login": "midnightent",
     "displayName": "MidnightENT",
     "title": "PLAYING RANKED UNTIL I GET TO RUBY",
@@ -228,14 +236,6 @@
     "viewers": 0,
     "startedAt": "2026-12-26T06:03:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
-   },
-   {
-    "login": "riverblastfps",
-    "displayName": "RiverBlastFPS",
-    "title": "**DROPS**Come and hang with me! Ranked to Ruby",
-    "viewers": 0,
-    "startedAt": "2026-12-26T06:31:51Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
    }
   ]
  },

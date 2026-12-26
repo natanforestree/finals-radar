@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-26T10:10:34Z",
+ "generatedAt": "2026-12-26T10:20:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-26T10:02:19Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 24,
  "allActive": 159,
  "rubyShare": 0.1509,
- "steamPlayers": 6117,
+ "steamPlayers": 6214,
  "rubyCutoff": 54394,
  "grinding": [
   {
@@ -208,19 +208,31 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-26T10:10:34Z",
-  "totalStreams": 56,
+  "checkedAt": "2026-12-26T10:20:36Z",
+  "totalStreams": 55,
   "rubyLive": [
    {
     "login": "elfloridogaming",
     "displayName": "ElFloridoGaming",
     "title": "I CAN'T STOP PLAYING THIS GAME",
-    "viewers": 27,
+    "viewers": 23,
     "startedAt": "2026-12-26T07:44:04Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elfloridogaming-{width}x{height}.jpg",
     "rank": 32,
     "name": "FloridoGamingTTV#1606",
     "rankScore": 64998,
+    "matchedBy": "name"
+   },
+   {
+    "login": "antiparty",
+    "displayName": "Antiparty",
+    "title": "[DROPS] to be clanker or not to be - !finalsRS !yt !discord",
+    "viewers": 4,
+    "startedAt": "2026-12-26T10:03:58Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
+    "rank": 224,
+    "name": "Antiparty#0866",
+    "rankScore": 59879,
     "matchedBy": "name"
    }
   ],
@@ -229,7 +241,7 @@
     "login": "opportunehook9",
     "displayName": "OpportuneHook9",
     "title": "Diamond Player striving for Ruby",
-    "viewers": 5,
+    "viewers": 6,
     "startedAt": "2026-12-26T06:03:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
@@ -237,7 +249,7 @@
     "login": "riverblastfps",
     "displayName": "RiverBlastFPS",
     "title": "**DROPS**Come and hang with me! Ranked to Ruby",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-26T06:31:51Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
    }

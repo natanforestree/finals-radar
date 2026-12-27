@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T05:50:33Z",
+ "generatedAt": "2026-12-27T06:00:37Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-27T05:32:28Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 38,
  "allActive": 260,
  "rubyShare": 0.1462,
- "steamPlayers": 10872,
+ "steamPlayers": 10665,
  "rubyCutoff": 54533,
  "grinding": [
   {
@@ -107,7 +107,7 @@
    "delta": -74,
    "rankScore": 61201,
    "club": "AUREA",
-   "twitch": "bobiduity"
+   "twitch": null
   },
   {
    "rank": 177,
@@ -320,26 +320,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-27T05:50:33Z",
-  "totalStreams": 181,
+  "checkedAt": "2026-12-27T06:00:37Z",
+  "totalStreams": 176,
   "rubyLive": [
-   {
-    "login": "bobiduity",
-    "displayName": "bobiduity",
-    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
-    "viewers": 1,
-    "startedAt": "2026-12-27T01:54:54Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
-    "rank": 175,
-    "name": "bobiduity#2959",
-    "rankScore": 61201,
-    "matchedBy": "name"
-   },
    {
     "login": "antiparty",
     "displayName": "Antiparty",
     "title": "[DROPS] to be clanker or not to be - !finalsRS !yt !discord",
-    "viewers": 17,
+    "viewers": 19,
     "startedAt": "2026-12-27T02:07:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
     "rank": 200,
@@ -351,7 +339,7 @@
     "login": "bio19k",
     "displayName": "Bio19k",
     "title": "!dono Forget we left EK in sweden",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-27T02:04:57Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
     "rank": 411,
@@ -363,7 +351,7 @@
     "login": "zeek4bleek",
     "displayName": "ZEEK4BLEEK",
     "title": "Grind time | !discord | Top 5 cashout | DROPS | DAY 90",
-    "viewers": 14,
+    "viewers": 17,
     "startedAt": "2026-12-26T23:20:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zeek4bleek-{width}x{height}.jpg",
     "rank": 463,
@@ -374,28 +362,20 @@
   ],
   "titleMentions": [
    {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 2,
+    "startedAt": "2026-12-27T04:08:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
+   },
+   {
     "login": "egman39",
     "displayName": "EGMAN39",
     "title": "TOP 500 GRIND W/ FOLLOWERS",
     "viewers": 1,
     "startedAt": "2026-12-27T04:50:56Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
-   },
-   {
-    "login": "lilbeaup",
-    "displayName": "LilBeauP",
-    "title": "Top 100 Ruby Finals Gameplay",
-    "viewers": 1,
-    "startedAt": "2026-12-27T05:33:58Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilbeaup-{width}x{height}.jpg"
-   },
-   {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-27T04:08:43Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
    {
     "login": "novemori",
@@ -406,12 +386,28 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novemori-{width}x{height}.jpg"
    },
    {
+    "login": "lilbeaup",
+    "displayName": "LilBeauP",
+    "title": "Top 100 Ruby Finals Gameplay",
+    "viewers": 1,
+    "startedAt": "2026-12-27T05:33:58Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lilbeaup-{width}x{height}.jpg"
+   },
+   {
     "login": "midnightent",
     "displayName": "MidnightENT",
     "title": "PLAYING RANKED UNTIL I GET TO RUBY",
     "viewers": 1,
     "startedAt": "2026-12-27T04:42:09Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_midnightent-{width}x{height}.jpg"
+   },
+   {
+    "login": "egman39",
+    "displayName": "EGMAN39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 1,
+    "startedAt": "2026-12-27T04:50:56Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    }
   ]
  },

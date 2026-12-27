@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-27T23:40:43Z",
+ "generatedAt": "2026-12-27T23:50:43Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-27T23:34:53Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 40,
  "allActive": 369,
  "rubyShare": 0.1084,
- "steamPlayers": 13953,
+ "steamPlayers": 13582,
  "rubyCutoff": 54616,
  "grinding": [
   {
@@ -336,14 +336,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-27T23:40:43Z",
-  "totalStreams": 164,
+  "checkedAt": "2026-12-27T23:50:43Z",
+  "totalStreams": 177,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
-    "title": "(DROPS) grinding, duo queue with uni",
-    "viewers": 142,
+    "title": "(DROPS) grinding, duo queue with grad",
+    "viewers": 146,
     "startedAt": "2026-12-27T17:56:44Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 11,
@@ -355,12 +355,36 @@
     "login": "lamp",
     "displayName": "lamp",
     "title": "between clueless and present, lvl 16 SA12 #needdat | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 139,
+    "viewers": 127,
     "startedAt": "2026-12-27T21:02:03Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 23,
     "name": "lamp#5944",
     "rankScore": 66231,
+    "matchedBy": "name"
+   },
+   {
+    "login": "grad",
+    "displayName": "Grad",
+    "title": "35% OFF GIFTED + BONUS SUB | 右上角下拉菜单 | TRYING TO GET PARTNER PLUS!  !prime !newvid",
+    "viewers": 19,
+    "startedAt": "2026-12-27T23:40:51Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
+    "rank": 77,
+    "name": "Grad#4550",
+    "rankScore": 63043,
+    "matchedBy": "name"
+   },
+   {
+    "login": "cueteepai",
+    "displayName": "cueteepai",
+    "title": "Playing ranked until I lose 1  🌎 | we will see how this goes LMAO",
+    "viewers": 5,
+    "startedAt": "2026-12-27T23:47:38Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_cueteepai-{width}x{height}.jpg",
+    "rank": 283,
+    "name": "cueteepai.tv#9915",
+    "rankScore": 59139,
     "matchedBy": "name"
    },
    {
@@ -401,7 +425,7 @@
     "login": "teoma96",
     "displayName": "Teoma96",
     "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 5,
+    "viewers": 4,
     "startedAt": "2026-12-27T21:31:00Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },
@@ -417,25 +441,17 @@
     "login": "evsitn",
     "displayName": "evsitn",
     "title": "❄️Drops Enabled❄️ Ruby Grind | Medium Main | Flex Player | !socials !setup !controller !drops",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-27T19:22:14Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_evsitn-{width}x{height}.jpg"
    },
    {
-    "login": "raviolir0b",
-    "displayName": "raviolir0b",
-    "title": "ALMOST RUBY",
+    "login": "riverblastfps",
+    "displayName": "RiverBlastFPS",
+    "title": "**DROPS**Come and hang with me! Ranked to Ruby",
     "viewers": 1,
-    "startedAt": "2026-12-27T21:21:20Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raviolir0b-{width}x{height}.jpg"
-   },
-   {
-    "login": "progamerdx1",
-    "displayName": "progamerdx1",
-    "title": "1vs1 KING The Finals top 500",
-    "viewers": 1,
-    "startedAt": "2026-12-27T16:45:48Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
+    "startedAt": "2026-12-27T21:16:34Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
    },
    {
     "login": "opportunehook9",
@@ -446,12 +462,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
    {
-    "login": "riverblastfps",
-    "displayName": "RiverBlastFPS",
-    "title": "**DROPS**Come and hang with me! Ranked to Ruby",
+    "login": "progamerdx1",
+    "displayName": "progamerdx1",
+    "title": "1vs1 KING The Finals top 500",
     "viewers": 1,
-    "startedAt": "2026-12-27T21:16:34Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_riverblastfps-{width}x{height}.jpg"
+    "startedAt": "2026-12-27T16:45:48Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
+   },
+   {
+    "login": "raviolir0b",
+    "displayName": "raviolir0b",
+    "title": "ALMOST RUBY",
+    "viewers": 1,
+    "startedAt": "2026-12-27T21:21:20Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raviolir0b-{width}x{height}.jpg"
    }
   ]
  },

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T15:10:34Z",
+ "generatedAt": "2026-12-28T15:20:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-28T15:04:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 219,
  "rubyShare": 0.1872,
- "steamPlayers": 9905,
+ "steamPlayers": 10140,
  "rubyCutoff": 54722,
  "grinding": [
   {
@@ -99,7 +99,7 @@
    "delta": 91,
    "rankScore": 60589,
    "club": "GOONU",
-   "twitch": "antiparty"
+   "twitch": null
   },
   {
    "rank": 220,
@@ -344,14 +344,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-28T15:10:34Z",
-  "totalStreams": 83,
+  "checkedAt": "2026-12-28T15:20:35Z",
+  "totalStreams": 80,
   "rubyLive": [
    {
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "[🎁DROPS] bald + good aim must watch",
-    "viewers": 62,
+    "viewers": 66,
     "startedAt": "2026-12-28T08:43:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 18,
@@ -363,7 +363,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 7,
+    "viewers": 6,
     "startedAt": "2026-12-28T12:54:17Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 200,
@@ -372,22 +372,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "antiparty",
-    "displayName": "Antiparty",
-    "title": "[DROPS] claude make my shi clap - !finalsRS !yt !discord",
-    "viewers": 14,
-    "startedAt": "2026-12-28T10:38:05Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
-    "rank": 211,
-    "name": "Antiparty#0866",
-    "rankScore": 60589,
-    "matchedBy": "name"
-   },
-   {
     "login": "yangdoun",
     "displayName": "yangdoun",
     "title": "With a new character image!",
-    "viewers": 7,
+    "viewers": 10,
     "startedAt": "2026-12-28T10:35:28Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_yangdoun-{width}x{height}.jpg",
     "rank": 409,
@@ -396,7 +384,16 @@
     "matchedBy": "name"
    }
   ],
-  "titleMentions": []
+  "titleMentions": [
+   {
+    "login": "himothyfinalist",
+    "displayName": "himothyfinalist",
+    "title": "Ruby player?? XD",
+    "viewers": 1,
+    "startedAt": "2026-12-28T15:10:10Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himothyfinalist-{width}x{height}.jpg"
+   }
+  ]
  },
  "regions": {
   "ready": true,

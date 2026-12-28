@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T17:50:48Z",
+ "generatedAt": "2026-12-28T18:00:39Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-28T17:36:31Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 45,
  "allActive": 266,
  "rubyShare": 0.1692,
- "steamPlayers": 12671,
+ "steamPlayers": 12892,
  "rubyCutoff": 54727,
  "grinding": [
   {
@@ -376,14 +376,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-28T17:50:48Z",
-  "totalStreams": 133,
+  "checkedAt": "2026-12-28T18:00:39Z",
+  "totalStreams": 141,
   "rubyLive": [
    {
     "login": "naghostx6",
     "displayName": "NAGHOSTX6",
     "title": "[🎁DROPS] bald + good aim must watch",
-    "viewers": 72,
+    "viewers": 76,
     "startedAt": "2026-12-28T08:43:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_naghostx6-{width}x{height}.jpg",
     "rank": 18,
@@ -392,10 +392,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "sepstar",
+    "displayName": "Sepstar",
+    "title": "Ruby  ♦️ (Light-Medium)",
+    "viewers": 9,
+    "startedAt": "2026-12-28T17:41:41Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sepstar-{width}x{height}.jpg",
+    "rank": 185,
+    "name": "Sepstar#3539",
+    "rankScore": 61179,
+    "matchedBy": "name"
+   },
+   {
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM // ruby solo queue !sens !bundle",
-    "viewers": 26,
+    "viewers": 31,
     "startedAt": "2026-12-28T16:47:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 192,
@@ -407,7 +419,7 @@
     "login": "ilprune",
     "displayName": "Ilprune",
     "title": "The Finals RANKED",
-    "viewers": 18,
+    "viewers": 19,
     "startedAt": "2026-12-28T12:54:17Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ilprune-{width}x{height}.jpg",
     "rank": 201,
@@ -418,18 +430,10 @@
   ],
   "titleMentions": [
    {
-    "login": "visceral_ttv",
-    "displayName": "Visceral_TTV",
-    "title": "[DROPS] 💉RANKED GRIND💉 | 💀FORMER TOP 500💀 | !elgato !discord !pp",
-    "viewers": 3,
-    "startedAt": "2026-12-28T16:02:36Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_visceral_ttv-{width}x{height}.jpg"
-   },
-   {
     "login": "himothyfinalist",
     "displayName": "himothyfinalist",
     "title": "Ruby player?? XD",
-    "viewers": 1,
+    "viewers": 4,
     "startedAt": "2026-12-28T15:10:10Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_himothyfinalist-{width}x{height}.jpg"
    },
@@ -437,9 +441,17 @@
     "login": "teoma96",
     "displayName": "Teoma96",
     "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-12-28T16:04:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
+   },
+   {
+    "login": "visceral_ttv",
+    "displayName": "Visceral_TTV",
+    "title": "[DROPS] 💉RANKED GRIND💉 | 💀FORMER TOP 500💀 | !elgato !discord !pp",
+    "viewers": 1,
+    "startedAt": "2026-12-28T16:02:36Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_visceral_ttv-{width}x{height}.jpg"
    }
   ]
  },

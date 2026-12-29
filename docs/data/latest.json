@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-28T23:50:33Z",
+ "generatedAt": "2026-12-29T00:00:37Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-28T23:33:21Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 59,
  "allActive": 368,
  "rubyShare": 0.1603,
- "steamPlayers": 13190,
+ "steamPlayers": 13022,
  "rubyCutoff": 54782,
  "grinding": [
   {
@@ -27,7 +27,7 @@
    "delta": 20,
    "rankScore": 68146,
    "club": "NTMR",
-   "twitch": "stewj"
+   "twitch": null
   },
   {
    "rank": 20,
@@ -488,26 +488,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-28T23:50:33Z",
-  "totalStreams": 178,
+  "checkedAt": "2026-12-29T00:00:37Z",
+  "totalStreams": 176,
   "rubyLive": [
-   {
-    "login": "stewj",
-    "displayName": "stewj",
-    "title": "(DROPS) grinding, please buy the champs bundle if you haven't already.",
-    "viewers": 96,
-    "startedAt": "2026-12-28T18:14:51Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
-    "rank": 10,
-    "name": "stewj#8610",
-    "rankScore": 68146,
-    "matchedBy": "name"
-   },
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "interpret as you will ig, lvl 16 SA12 #needdat | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 105,
+    "viewers": 122,
     "startedAt": "2026-12-28T20:57:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 22,
@@ -519,7 +507,7 @@
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] PUSHING FOR TOP 100 RANKED !sens !roller !disc !socials",
-    "viewers": 11,
+    "viewers": 21,
     "startedAt": "2026-12-28T20:47:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 115,
@@ -531,7 +519,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "PewPew on people",
-    "viewers": 6,
+    "viewers": 8,
     "startedAt": "2026-12-28T22:28:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 181,
@@ -543,7 +531,7 @@
     "login": "kafeneio",
     "displayName": "KAFENEIO",
     "title": "Calm finals getting worse 350ms vrt",
-    "viewers": 18,
+    "viewers": 24,
     "startedAt": "2026-12-28T21:00:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kafeneio-{width}x{height}.jpg",
     "rank": 277,
@@ -555,7 +543,7 @@
     "login": "zuki",
     "displayName": "zuki",
     "title": "[drops] NTMR Coach | grinding ranked with clankers | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 16,
+    "viewers": 21,
     "startedAt": "2026-12-28T19:03:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 300,
@@ -569,9 +557,17 @@
     "login": "matotm",
     "displayName": "MatoTM",
     "title": "Not Your Average Former Ruby Player  (I'm Below Average)",
-    "viewers": 9,
+    "viewers": 16,
     "startedAt": "2026-12-28T21:00:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_matotm-{width}x{height}.jpg"
+   },
+   {
+    "login": "kts_yg",
+    "displayName": "kts_yg",
+    "title": "Rank grind to ruby",
+    "viewers": 0,
+    "startedAt": "2026-12-28T23:56:02Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kts_yg-{width}x{height}.jpg"
    }
   ]
  },

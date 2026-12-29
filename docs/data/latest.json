@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T06:00:37Z",
+ "generatedAt": "2026-12-29T06:10:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-29T05:41:40Z",
  "window": {
@@ -211,7 +211,7 @@
    "delta": 145,
    "rankScore": 56846,
    "club": null,
-   "twitch": null
+   "twitch": "elmeromeyer"
   },
   {
    "rank": 400,
@@ -304,14 +304,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-29T06:00:37Z",
-  "totalStreams": 140,
+  "checkedAt": "2026-12-29T06:10:36Z",
+  "totalStreams": 137,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "TURNT ASF ND PLAYING RANKED SOLO|TOP 25 RANKED THE FINALS PLAYER",
-    "viewers": 28,
+    "viewers": 21,
     "startedAt": "2026-12-29T03:01:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 25,
@@ -323,7 +323,7 @@
     "login": "digcron",
     "displayName": "digcron",
     "title": "[DROPS] Ruby any class type shi no ads",
-    "viewers": 77,
+    "viewers": 92,
     "startedAt": "2026-12-29T03:54:37Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_digcron-{width}x{height}.jpg",
     "rank": 68,
@@ -344,10 +344,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "elmeromeyer",
+    "displayName": "elmeromeyer",
+    "title": "(DROPS)TOP ECUADORIAN ROAD TO RUBY SOLO Q!  FELIZ NAVIDAD",
+    "viewers": 2,
+    "startedAt": "2026-12-29T05:57:44Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_elmeromeyer-{width}x{height}.jpg",
+    "rank": 398,
+    "name": "Elmeromeyer#3391",
+    "rankScore": 56846,
+    "matchedBy": "name"
+   },
+   {
     "login": "zetoniez",
     "displayName": "zetoniez",
     "title": "LATE NIGHT RANK! with mdiym??",
-    "viewers": 16,
+    "viewers": 17,
     "startedAt": "2026-12-29T04:37:07Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zetoniez-{width}x{height}.jpg",
     "rank": 480,
@@ -366,20 +378,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ltscallum-{width}x{height}.jpg"
    },
    {
-    "login": "opportunehook9",
-    "displayName": "OpportuneHook9",
-    "title": "Diamond Player striving for Ruby",
-    "viewers": 3,
-    "startedAt": "2026-12-29T03:49:45Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
-   },
-   {
     "login": "egman39",
     "displayName": "EGMAN39",
     "title": "TOP 500 GRIND W/ FOLLOWERS",
     "viewers": 1,
     "startedAt": "2026-12-29T04:59:37Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
+   },
+   {
+    "login": "opportunehook9",
+    "displayName": "OpportuneHook9",
+    "title": "Diamond Player striving for Ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-29T03:49:45Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    }
   ]
  },

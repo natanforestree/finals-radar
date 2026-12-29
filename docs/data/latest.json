@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T01:20:35Z",
+ "generatedAt": "2026-12-29T01:30:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-29T01:04:43Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 41,
  "allActive": 313,
  "rubyShare": 0.131,
- "steamPlayers": 12402,
+ "steamPlayers": 12493,
  "rubyCutoff": 54786,
  "grinding": [
   {
@@ -51,7 +51,7 @@
    "delta": 32,
    "rankScore": 66349,
    "club": "LUMN",
-   "twitch": "lamp"
+   "twitch": null
   },
   {
    "rank": 26,
@@ -344,26 +344,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-29T01:20:35Z",
-  "totalStreams": 196,
+  "checkedAt": "2026-12-29T01:30:35Z",
+  "totalStreams": 173,
   "rubyLive": [
-   {
-    "login": "lamp",
-    "displayName": "lamp",
-    "title": "interpret as you will ig, lvl 16 SA12 #needdat | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 109,
-    "startedAt": "2026-12-28T20:57:38Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
-    "rank": 22,
-    "name": "lamp#5944",
-    "rankScore": 66349,
-    "matchedBy": "name"
-   },
    {
     "login": "lman_gr",
     "displayName": "Lman_GR",
     "title": "[DROPS] PUSHING FOR TOP 100 RANKED !sens !roller !disc !socials",
-    "viewers": 28,
+    "viewers": 31,
     "startedAt": "2026-12-28T20:47:47Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lman_gr-{width}x{height}.jpg",
     "rank": 103,
@@ -372,10 +360,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "bobiduity",
+    "displayName": "bobiduity",
+    "title": "Prime Time BABY | The Finals | Ruby Speed Run",
+    "viewers": 1,
+    "startedAt": "2026-12-29T01:23:13Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
+    "rank": 162,
+    "name": "bobiduity#2959",
+    "rankScore": 61753,
+    "matchedBy": "name"
+   },
+   {
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "PewPew on people",
-    "viewers": 9,
+    "viewers": 8,
     "startedAt": "2026-12-28T22:28:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 179,
@@ -387,12 +387,24 @@
     "login": "st0nkerz_ttv",
     "displayName": "st0nkerz_ttv",
     "title": "Top 300 alt account rankeds| NERF SWORD",
-    "viewers": 2,
+    "viewers": 1,
     "startedAt": "2026-12-29T01:16:49Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_st0nkerz_ttv-{width}x{height}.jpg",
     "rank": 274,
     "name": "LilPeenes#2887",
     "rankScore": 59484,
+    "matchedBy": "name"
+   },
+   {
+    "login": "isogodlegend",
+    "displayName": "IsoGodLegend",
+    "title": "Luffy",
+    "viewers": 1,
+    "startedAt": "2026-12-29T01:16:52Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_isogodlegend-{width}x{height}.jpg",
+    "rank": 318,
+    "name": "Iso#7371",
+    "rankScore": 58366,
     "matchedBy": "name"
    },
    {
@@ -411,7 +423,7 @@
     "login": "def_noxttv",
     "displayName": "def_noxTTV",
     "title": "lil scrims maybe sum ranked after (DROPS)",
-    "viewers": 2,
+    "viewers": 5,
     "startedAt": "2026-12-29T00:54:16Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
     "rank": 370,
@@ -425,7 +437,7 @@
     "login": "tanasroom",
     "displayName": "tanasroom",
     "title": "back on finals ranked grind, first season im ruby!",
-    "viewers": 34,
+    "viewers": 108,
     "startedAt": "2026-12-29T00:04:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tanasroom-{width}x{height}.jpg"
    },
@@ -433,7 +445,7 @@
     "login": "opportunehook9",
     "displayName": "OpportuneHook9",
     "title": "Diamond Player striving for Ruby",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-12-29T00:38:06Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
@@ -441,17 +453,17 @@
     "login": "opportunehook9",
     "displayName": "OpportuneHook9",
     "title": "Diamond Player striving for Ruby",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-12-29T00:38:06Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_opportunehook9-{width}x{height}.jpg"
    },
    {
-    "login": "andurilc",
-    "displayName": "andurilc",
-    "title": "The finals|top 500 |late night stream",
+    "login": "raviolir0b",
+    "displayName": "raviolir0b",
+    "title": "ALMOST RUBY",
     "viewers": 1,
-    "startedAt": "2026-12-29T01:11:42Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_andurilc-{width}x{height}.jpg"
+    "startedAt": "2026-12-29T01:22:01Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raviolir0b-{width}x{height}.jpg"
    },
    {
     "login": "kts_yg",

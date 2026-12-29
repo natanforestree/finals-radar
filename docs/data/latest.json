@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29T03:20:35Z",
+ "generatedAt": "2026-12-29T03:30:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-29T03:08:17Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 45,
  "allActive": 308,
  "rubyShare": 0.1461,
- "steamPlayers": 12456,
+ "steamPlayers": 12465,
  "rubyCutoff": 54819,
  "grinding": [
   {
@@ -283,7 +283,7 @@
    "delta": 127,
    "rankScore": 58025,
    "club": "L2G",
-   "twitch": null
+   "twitch": "kizmetty"
   },
   {
    "rank": 353,
@@ -376,14 +376,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-29T03:20:35Z",
-  "totalStreams": 171,
+  "checkedAt": "2026-12-29T03:30:35Z",
+  "totalStreams": 179,
   "rubyLive": [
    {
     "login": "sly_mee",
     "displayName": "sly_mee",
     "title": "TURNT ASF ND PLAYING RANKED SOLO|TOP 25 RANKED THE FINALS PLAYER",
-    "viewers": 25,
+    "viewers": 21,
     "startedAt": "2026-12-29T03:01:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_sly_mee-{width}x{height}.jpg",
     "rank": 26,
@@ -419,7 +419,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "PewPew on people",
-    "viewers": 10,
+    "viewers": 6,
     "startedAt": "2026-12-28T22:28:25Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 192,
@@ -428,10 +428,22 @@
     "matchedBy": "name"
    },
    {
+    "login": "kizmetty",
+    "displayName": "kizmetty",
+    "title": "Sniper only to ruby",
+    "viewers": 1,
+    "startedAt": "2026-12-29T03:25:48Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kizmetty-{width}x{height}.jpg",
+    "rank": 340,
+    "name": "kizmettyttv#6925",
+    "rankScore": 58025,
+    "matchedBy": "name"
+   },
+   {
     "login": "bio19k",
     "displayName": "Bio19k",
     "title": "!dono I really need a haircut....",
-    "viewers": 11,
+    "viewers": 9,
     "startedAt": "2026-12-29T01:45:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bio19k-{width}x{height}.jpg",
     "rank": 408,
@@ -445,7 +457,7 @@
     "login": "tanasroom",
     "displayName": "tanasroom",
     "title": "back on finals ranked grind, first season im ruby!",
-    "viewers": 55,
+    "viewers": 58,
     "startedAt": "2026-12-29T00:04:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_tanasroom-{width}x{height}.jpg"
    },
@@ -464,14 +476,6 @@
     "viewers": 1,
     "startedAt": "2026-12-29T01:22:01Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raviolir0b-{width}x{height}.jpg"
-   },
-   {
-    "login": "kts_yg",
-    "displayName": "kts_yg",
-    "title": "Solo Q Rank grind to ruby",
-    "viewers": 1,
-    "startedAt": "2026-12-29T00:40:20Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_kts_yg-{width}x{height}.jpg"
    }
   ]
  },

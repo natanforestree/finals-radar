@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-30T19:40:35Z",
+ "generatedAt": "2026-12-30T19:50:36Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-30T19:38:23Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 34,
  "allActive": 287,
  "rubyShare": 0.1185,
- "steamPlayers": 13696,
+ "steamPlayers": 14118,
  "rubyCutoff": 54925,
  "grinding": [
   {
@@ -115,7 +115,7 @@
    "delta": 84,
    "rankScore": 61153,
    "club": "GOONU",
-   "twitch": "antiparty"
+   "twitch": null
   },
   {
    "rank": 223,
@@ -288,14 +288,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-30T19:40:35Z",
-  "totalStreams": 152,
+  "checkedAt": "2026-12-30T19:50:36Z",
+  "totalStreams": 160,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "still trying to get better, please buy the champs bundle if you haven't already.",
-    "viewers": 42,
+    "viewers": 46,
     "startedAt": "2026-12-30T19:05:15Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 9,
@@ -307,7 +307,7 @@
     "login": "grad",
     "displayName": "Grad",
     "title": "35% OFF GIFTED + BONUS SUB | TRYNA GET PARTNER PLUS | !prime !newvid",
-    "viewers": 24,
+    "viewers": 36,
     "startedAt": "2026-12-30T19:04:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 56,
@@ -319,7 +319,7 @@
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM // new mousepad same beams !sens !bundle",
-    "viewers": 43,
+    "viewers": 32,
     "startedAt": "2026-12-30T14:00:50Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 124,
@@ -328,22 +328,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "antiparty",
-    "displayName": "Antiparty",
-    "title": "its infested rn - !finalsRS !yt !discord",
-    "viewers": 24,
-    "startedAt": "2026-12-30T15:49:06Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
-    "rank": 204,
-    "name": "Antiparty#0866",
-    "rankScore": 61153,
-    "matchedBy": "name"
-   },
-   {
     "login": "zuki",
     "displayName": "zuki",
     "title": "[drops] NTMR Coach | trying to aim consistently, coaching sessions at 3 EST | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 39,
+    "viewers": 29,
     "startedAt": "2026-12-30T14:15:59Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 310,
@@ -354,10 +342,18 @@
   ],
   "titleMentions": [
    {
+    "login": "egman39",
+    "displayName": "EGMAN39",
+    "title": "TOP 500 GRIND W/ FOLLOWERS",
+    "viewers": 3,
+    "startedAt": "2026-12-30T19:22:47Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
+   },
+   {
     "login": "teoma96",
     "displayName": "Teoma96",
     "title": "RANKED  ROAD TO RUBY |  S12 | !sens !res !id",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2026-12-30T19:22:43Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_teoma96-{width}x{height}.jpg"
    },
@@ -368,14 +364,6 @@
     "viewers": 1,
     "startedAt": "2026-12-30T18:34:38Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_confettai-{width}x{height}.jpg"
-   },
-   {
-    "login": "egman39",
-    "displayName": "EGMAN39",
-    "title": "TOP 500 GRIND W/ FOLLOWERS",
-    "viewers": 1,
-    "startedAt": "2026-12-30T19:22:47Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
    }
   ]
  },

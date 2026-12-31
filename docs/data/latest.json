@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31T00:00:34Z",
+ "generatedAt": "2026-12-31T00:10:35Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2026-12-30T23:41:29Z",
  "window": {
@@ -35,7 +35,7 @@
    "delta": 19,
    "rankScore": 68547,
    "club": "NTMR",
-   "twitch": "stewj"
+   "twitch": null
   },
   {
    "rank": 13,
@@ -91,7 +91,7 @@
    "delta": 49,
    "rankScore": 64356,
    "club": "MOON",
-   "twitch": "grad"
+   "twitch": null
   },
   {
    "rank": 58,
@@ -376,33 +376,9 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2026-12-31T00:00:34Z",
-  "totalStreams": 167,
+  "checkedAt": "2026-12-31T00:10:35Z",
+  "totalStreams": 175,
   "rubyLive": [
-   {
-    "login": "stewj",
-    "displayName": "stewj",
-    "title": "still trying to get better, please buy the champs bundle if you haven't already.",
-    "viewers": 104,
-    "startedAt": "2026-12-30T19:05:15Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
-    "rank": 9,
-    "name": "stewj#8610",
-    "rankScore": 68547,
-    "matchedBy": "name"
-   },
-   {
-    "login": "grad",
-    "displayName": "Grad",
-    "title": "35% OFF GIFTED + BONUS SUB | TRYNA GET PARTNER PLUS | !prime !newvid",
-    "viewers": 54,
-    "startedAt": "2026-12-30T19:04:22Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
-    "rank": 47,
-    "name": "Grad#4550",
-    "rankScore": 64356,
-    "matchedBy": "name"
-   },
    {
     "login": "plsjax",
     "displayName": "plsJax",
@@ -431,7 +407,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "Sick pp",
-    "viewers": 14,
+    "viewers": 15,
     "startedAt": "2026-12-30T22:07:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 204,
@@ -443,7 +419,7 @@
     "login": "mikewiththebow",
     "displayName": "MikeWithTheBow",
     "title": "SEASON 12 - WUBY WUN  #1 bow",
-    "viewers": 1,
+    "viewers": 2,
     "startedAt": "2026-12-30T22:13:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_mikewiththebow-{width}x{height}.jpg",
     "rank": 283,
@@ -455,7 +431,7 @@
     "login": "zuki",
     "displayName": "zuki",
     "title": "[drops] NTMR Coach | trying to aim consistently, coaching sessions at 3 EST | Embark Creator | !coaching !mouse !sens !res !femboy",
-    "viewers": 31,
+    "viewers": 129,
     "startedAt": "2026-12-30T14:15:59Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zuki-{width}x{height}.jpg",
     "rank": 311,
@@ -466,12 +442,28 @@
   ],
   "titleMentions": [
    {
+    "login": "epic_thefinals",
+    "displayName": "epic_thefinals",
+    "title": "RUBY SWORD | ALT GRINDING | DROPS ENABLED | TheFinals",
+    "viewers": 8,
+    "startedAt": "2026-12-30T23:58:04Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epic_thefinals-{width}x{height}.jpg"
+   },
+   {
     "login": "xtr3vex",
     "displayName": "xtr3vex",
     "title": "Oooiiiweeee The Finals!!! Comp - NEW UPDATE!!!!!!! Grind To Ruby!!!???!!?!?!?",
     "viewers": 2,
     "startedAt": "2026-12-30T23:20:46Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtr3vex-{width}x{height}.jpg"
+   },
+   {
+    "login": "zazavegasss",
+    "displayName": "ZazaVegasss",
+    "title": "ROAD 2 RUBY",
+    "viewers": 1,
+    "startedAt": "2026-12-31T00:01:24Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_zazavegasss-{width}x{height}.jpg"
    }
   ]
  },

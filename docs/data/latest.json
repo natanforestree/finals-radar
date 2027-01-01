@@ -1,173 +1,245 @@
 {
- "generatedAt": "2027-01-01T02:30:30Z",
+ "generatedAt": "2027-01-01T02:40:31Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2027-01-01T02:03:04Z",
+ "leaderboardUpdatedAt": "2027-01-01T02:32:58Z",
  "window": {
-  "from": "2027-01-01T01:32:57Z",
-  "to": "2027-01-01T02:03:04Z",
-  "minutes": 30.1
+  "from": "2027-01-01T02:03:04Z",
+  "to": "2027-01-01T02:32:58Z",
+  "minutes": 29.9
  },
- "rubyActive": 18,
- "allActive": 195,
- "rubyShare": 0.0923,
- "steamPlayers": 9752,
+ "rubyActive": 27,
+ "allActive": 186,
+ "rubyShare": 0.1452,
+ "steamPlayers": 9615,
  "rubyCutoff": 55178,
  "grinding": [
   {
-   "rank": 36,
-   "name": "tecniqr#7052",
+   "rank": 5,
+   "name": "Que#2889",
+   "delta": 14,
+   "rankScore": 69472,
+   "club": "FYR",
+   "twitch": null
+  },
+  {
+   "rank": 13,
+   "name": "Choobz#9757",
+   "delta": 23,
+   "rankScore": 67820,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 42,
+   "name": "12Bit#1648",
    "delta": 46,
-   "rankScore": 64790,
-   "club": "ABG4",
+   "rankScore": 64730,
+   "club": "AIMRZ",
    "twitch": null
   },
   {
    "rank": 53,
    "name": "plsJax#5938",
-   "delta": 50,
-   "rankScore": 64315,
+   "delta": 21,
+   "rankScore": 64336,
    "club": "ABG4",
+   "twitch": null
+  },
+  {
+   "rank": 63,
+   "name": "KatzeMitGlatze#0666",
+   "delta": 54,
+   "rankScore": 63891,
+   "club": "SIN",
    "twitch": null
   },
   {
    "rank": 73,
    "name": "ahsaha#9839",
-   "delta": 25,
-   "rankScore": 63562,
+   "delta": -60,
+   "rankScore": 63502,
    "club": "MORI",
    "twitch": null
   },
   {
-   "rank": 104,
+   "rank": 99,
    "name": "unfortunate#0650",
-   "delta": -27,
-   "rankScore": 62638,
+   "delta": 67,
+   "rankScore": 62705,
    "club": "HFJR",
    "twitch": null
   },
   {
-   "rank": 148,
+   "rank": 138,
    "name": "mec#0490",
-   "delta": 73,
-   "rankScore": 62105,
+   "delta": 72,
+   "rankScore": 62177,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 159,
+   "rank": 149,
    "name": "NightTiger#7485",
    "delta": 73,
-   "rankScore": 62040,
+   "rankScore": 62113,
    "club": "X82",
    "twitch": null
   },
   {
-   "rank": 192,
-   "name": "SkreyDeen#2116",
+   "rank": 175,
+   "name": "unknowN#4378",
+   "delta": 76,
+   "rankScore": 61819,
+   "club": "NF",
+   "twitch": null
+  },
+  {
+   "rank": 203,
+   "name": "Nimitz#4385",
    "delta": 83,
-   "rankScore": 61483,
-   "club": "MORI",
-   "twitch": null
-  },
-  {
-   "rank": 235,
-   "name": "BlackMamba#5962",
-   "delta": 39,
-   "rankScore": 60643,
-   "club": "AVOW",
-   "twitch": null
-  },
-  {
-   "rank": 248,
-   "name": "K1shin#9422",
-   "delta": 95,
-   "rankScore": 60356,
-   "club": "TOXIK",
-   "twitch": null
-  },
-  {
-   "rank": 288,
-   "name": "FinalFractal#7181",
-   "delta": -106,
-   "rankScore": 59529,
-   "club": "UEPAR",
-   "twitch": null
-  },
-  {
-   "rank": 290,
-   "name": "Police#6947",
-   "delta": 106,
-   "rankScore": 59493,
-   "club": "RIKEN",
-   "twitch": null
-  },
-  {
-   "rank": 360,
-   "name": "stabsyoucutely#9555",
-   "delta": -232,
-   "rankScore": 58124,
-   "club": "SW0RD",
-   "twitch": null
-  },
-  {
-   "rank": 381,
-   "name": "Evo.Ruka#4207",
-   "delta": 56,
-   "rankScore": 57662,
-   "club": "SUGR",
-   "twitch": null
-  },
-  {
-   "rank": 382,
-   "name": "WhyYouMad#3600",
-   "delta": -54,
-   "rankScore": 57634,
+   "rankScore": 61329,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 403,
+   "rank": 234,
+   "name": "BlackMamba#5962",
+   "delta": 38,
+   "rankScore": 60681,
+   "club": "AVOW",
+   "twitch": null
+  },
+  {
+   "rank": 239,
+   "name": "HNDRXX#0542",
+   "delta": 91,
+   "rankScore": 60587,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 242,
+   "name": "K1shin#9422",
+   "delta": 93,
+   "rankScore": 60449,
+   "club": "TOXIK",
+   "twitch": null
+  },
+  {
+   "rank": 284,
+   "name": "ChuchoIzHere#1960",
+   "delta": 103,
+   "rankScore": 59694,
+   "club": "FYR",
+   "twitch": null
+  },
+  {
+   "rank": 288,
+   "name": "MIKE#2590",
+   "delta": 104,
+   "rankScore": 59611,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 289,
+   "name": "Police#6947",
+   "delta": 104,
+   "rankScore": 59597,
+   "club": "RIKEN",
+   "twitch": null
+  },
+  {
+   "rank": 295,
+   "name": "9kusanagi#8963",
+   "delta": 107,
+   "rankScore": 59470,
+   "club": "DK5",
+   "twitch": null
+  },
+  {
+   "rank": 376,
+   "name": "Evo.Ruka#4207",
+   "delta": 130,
+   "rankScore": 57792,
+   "club": "SUGR",
+   "twitch": null
+  },
+  {
+   "rank": 378,
+   "name": "WhyYouMad#3600",
+   "delta": 131,
+   "rankScore": 57765,
+   "club": null,
+   "twitch": null
+  },
+  {
+   "rank": 396,
    "name": "cal#9219",
-   "delta": -138,
-   "rankScore": 57381,
+   "delta": 135,
+   "rankScore": 57516,
    "club": "NIM",
    "twitch": null
   },
   {
-   "rank": 416,
+   "rank": 408,
+   "name": "KAI#4664",
+   "delta": 139,
+   "rankScore": 57224,
+   "club": "KCP",
+   "twitch": null
+  },
+  {
+   "rank": 411,
    "name": "Elcazador#5129",
-   "delta": 142,
-   "rankScore": 57022,
+   "delta": 141,
+   "rankScore": 57163,
    "club": "SW0RD",
    "twitch": null
   },
   {
-   "rank": 419,
+   "rank": 413,
+   "name": "Az#1693",
+   "delta": 140,
+   "rankScore": 57148,
+   "club": "TF",
+   "twitch": null
+  },
+  {
+   "rank": 418,
    "name": "SKY#0227",
-   "delta": -146,
-   "rankScore": 56913,
+   "delta": 142,
+   "rankScore": 57055,
    "club": "NIM",
    "twitch": null
   },
   {
-   "rank": 491,
+   "rank": 448,
+   "name": "miku.miku-BEAM#5460",
+   "delta": 155,
+   "rankScore": 56235,
+   "club": "D3NT",
+   "twitch": null
+  },
+  {
+   "rank": 485,
    "name": "eugene#2850",
-   "delta": -69,
-   "rankScore": 55301,
+   "delta": 168,
+   "rankScore": 55469,
    "club": "ONFNL",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T02:30:30Z",
-  "totalStreams": 164,
+  "checkedAt": "2027-01-01T02:40:31Z",
+  "totalStreams": 172,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "no plan only beer, come as you are | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 103,
+    "viewers": 96,
     "startedAt": "2027-01-01T01:57:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 25,
@@ -211,29 +283,29 @@
   "ready": true,
   "placed": {
    "ruby": 430,
-   "all": 4625
+   "all": 4632
   },
   "rubyByRegion": {
-   "am": 184,
-   "eu": 142,
+   "am": 185,
+   "eu": 141,
    "ap": 104
   },
   "window": {
    "am": {
-    "ruby": 12,
-    "all": 110
+    "ruby": 18,
+    "all": 120
    },
    "eu": {
-    "ruby": 3,
-    "all": 26
+    "ruby": 4,
+    "all": 25
    },
    "ap": {
-    "ruby": 3,
-    "all": 14
+    "ruby": 4,
+    "all": 10
    },
    "unplaced": {
-    "ruby": 0,
-    "all": 45
+    "ruby": 1,
+    "all": 31
    }
   }
  },

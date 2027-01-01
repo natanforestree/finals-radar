@@ -1,128 +1,172 @@
 {
- "generatedAt": "2027-01-01T00:30:31Z",
+ "generatedAt": "2027-01-01T00:40:49Z",
  "season": "s12",
- "leaderboardUpdatedAt": "2027-01-01T00:02:09Z",
+ "leaderboardUpdatedAt": "2027-01-01T00:38:26Z",
  "window": {
-  "from": "2026-12-31T23:37:58Z",
-  "to": "2027-01-01T00:02:09Z",
-  "minutes": 24.2
+  "from": "2027-01-01T00:02:09Z",
+  "to": "2027-01-01T00:38:26Z",
+  "minutes": 36.3
  },
- "rubyActive": 13,
- "allActive": 197,
- "rubyShare": 0.066,
- "steamPlayers": 11004,
+ "rubyActive": 17,
+ "allActive": 220,
+ "rubyShare": 0.0773,
+ "steamPlayers": 10872,
  "rubyCutoff": 55178,
  "grinding": [
   {
-   "rank": 9,
-   "name": "stewj#8610",
-   "delta": 17,
-   "rankScore": 68673,
-   "club": "NTMR",
-   "twitch": null
-  },
-  {
    "rank": 13,
    "name": "Choobz#9757",
-   "delta": 23,
-   "rankScore": 67788,
+   "delta": -24,
+   "rankScore": 67764,
    "club": null,
    "twitch": null
   },
   {
    "rank": 22,
    "name": "UNI#1741",
-   "delta": 32,
-   "rankScore": 66399,
+   "delta": 51,
+   "rankScore": 66450,
    "club": "ENVY",
+   "twitch": null
+  },
+  {
+   "rank": 26,
+   "name": "Sly#1640",
+   "delta": 14,
+   "rankScore": 66264,
+   "club": null,
    "twitch": null
   },
   {
    "rank": 28,
    "name": "Str0mboli#5729",
-   "delta": 34,
-   "rankScore": 66137,
+   "delta": -35,
+   "rankScore": 66102,
    "club": "FRE5H",
    "twitch": null
   },
   {
-   "rank": 40,
-   "name": "Grad#4550",
-   "delta": 46,
-   "rankScore": 64738,
-   "club": "MOON",
+   "rank": 98,
+   "name": "A9#3294",
+   "delta": 28,
+   "rankScore": 62718,
+   "club": "ABG4",
    "twitch": null
   },
   {
-   "rank": 191,
+   "rank": 188,
    "name": "HOYT#0432",
    "delta": 34,
-   "rankScore": 61503,
+   "rankScore": 61537,
    "club": "SYPHN",
    "twitch": null
   },
   {
-   "rank": 293,
+   "rank": 235,
+   "name": "BlackMamba#5962",
+   "delta": -36,
+   "rankScore": 60641,
+   "club": "AVOW",
+   "twitch": null
+  },
+  {
+   "rank": 243,
+   "name": "Controller-Uni#2582",
+   "delta": 126,
+   "rankScore": 60407,
+   "club": "TF",
+   "twitch": null
+  },
+  {
+   "rank": 281,
+   "name": "FinalFractal#7181",
+   "delta": -41,
+   "rankScore": 59751,
+   "club": "UEPAR",
+   "twitch": null
+  },
+  {
+   "rank": 300,
    "name": "MIKE#2590",
-   "delta": 106,
-   "rankScore": 59465,
+   "delta": -109,
+   "rankScore": 59356,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 376,
-   "name": "cal#9219",
-   "delta": 130,
-   "rankScore": 57799,
-   "club": "NIM",
+   "rank": 330,
+   "name": "Elmeromeyer#3391",
+   "delta": 49,
+   "rankScore": 58886,
+   "club": null,
    "twitch": null
   },
   {
-   "rank": 394,
+   "rank": 390,
    "name": "WhyYouMad#3600",
-   "delta": -401,
-   "rankScore": 57499,
+   "delta": 57,
+   "rankScore": 57556,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 395,
+   "rank": 391,
    "name": "JoeMama#6989",
-   "delta": 58,
-   "rankScore": 57487,
+   "delta": 57,
+   "rankScore": 57544,
    "club": null,
    "twitch": null
   },
   {
-   "rank": 397,
+   "rank": 399,
    "name": "Jericho.TTV#9300",
-   "delta": 135,
-   "rankScore": 57481,
+   "delta": -55,
+   "rankScore": 57426,
    "club": "NIM",
    "twitch": null
   },
   {
-   "rank": 406,
+   "rank": 408,
    "name": "SKY#0227",
-   "delta": 139,
-   "rankScore": 57272,
+   "delta": -56,
+   "rankScore": 57216,
    "club": "NIM",
    "twitch": null
   },
   {
-   "rank": 477,
+   "rank": 427,
+   "name": "Elcazador#5129",
+   "delta": 152,
+   "rankScore": 56735,
+   "club": "SW0RD",
+   "twitch": null
+  },
+  {
+   "rank": 467,
    "name": "LeadingCat#7365",
-   "delta": 70,
-   "rankScore": 55563,
+   "delta": 164,
+   "rankScore": 55727,
    "club": "ALLSZ",
    "twitch": null
   }
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T00:30:31Z",
-  "totalStreams": 163,
+  "checkedAt": "2027-01-01T00:40:49Z",
+  "totalStreams": 156,
   "rubyLive": [
+   {
+    "login": "plsjax",
+    "displayName": "plsJax",
+    "title": "LATE NIGHT RANKED | 8X Ruby, TGM26 NA Closed #7, TRYING NEW VERY FAST SENS TO LOCK IN ROLLER H",
+    "viewers": 4,
+    "startedAt": "2027-01-01T00:34:43Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_plsjax-{width}x{height}.jpg",
+    "rank": 53,
+    "name": "plsJax#5938",
+    "rankScore": 64214,
+    "matchedBy": "name"
+   },
    {
     "login": "bobiduity",
     "displayName": "bobiduity",
@@ -144,6 +188,14 @@
     "viewers": 1,
     "startedAt": "2026-12-31T19:34:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bigppgangsheet-{width}x{height}.jpg"
+   },
+   {
+    "login": "raviolir0b",
+    "displayName": "raviolir0b",
+    "title": "ALMOST RUBY",
+    "viewers": 0,
+    "startedAt": "2027-01-01T00:29:51Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_raviolir0b-{width}x{height}.jpg"
    }
   ]
  },
@@ -151,7 +203,7 @@
   "ready": true,
   "placed": {
    "ruby": 430,
-   "all": 4632
+   "all": 4631
   },
   "rubyByRegion": {
    "am": 184,
@@ -160,20 +212,20 @@
   },
   "window": {
    "am": {
-    "ruby": 9,
-    "all": 106
+    "ruby": 11,
+    "all": 125
    },
    "eu": {
-    "ruby": 3,
-    "all": 43
+    "ruby": 4,
+    "all": 45
    },
    "ap": {
-    "ruby": 1,
-    "all": 6
+    "ruby": 2,
+    "all": 11
    },
    "unplaced": {
     "ruby": 0,
-    "all": 42
+    "all": 39
    }
   }
  },

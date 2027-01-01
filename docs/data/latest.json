@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T14:50:31Z",
+ "generatedAt": "2027-01-01T15:00:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-01T14:32:13Z",
  "window": {
@@ -168,15 +168,28 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T14:50:31Z",
-  "totalStreams": 64,
-  "rubyLive": [],
+  "checkedAt": "2027-01-01T15:00:32Z",
+  "totalStreams": 61,
+  "rubyLive": [
+   {
+    "login": "antiparty",
+    "displayName": "Antiparty",
+    "title": "we balling - !finalsRS !yt !discord",
+    "viewers": 10,
+    "startedAt": "2027-01-01T14:50:34Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
+    "rank": 199,
+    "name": "Antiparty#0866",
+    "rankScore": 61447,
+    "matchedBy": "name"
+   }
+  ],
   "titleMentions": [
    {
     "login": "epic_thefinals",
     "displayName": "epic_thefinals",
     "title": "RUBY SWORD | ALT GRINDING | DROPS ENABLED | TheFinals",
-    "viewers": 15,
+    "viewers": 16,
     "startedAt": "2027-01-01T14:15:58Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_epic_thefinals-{width}x{height}.jpg"
    },
@@ -184,7 +197,7 @@
     "login": "niceboyx_x",
     "displayName": "NiceBoyx_x",
     "title": "Happy New Years!!! Top 500 Ruby Heavy!",
-    "viewers": 7,
+    "viewers": 3,
     "startedAt": "2027-01-01T11:58:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_niceboyx_x-{width}x{height}.jpg"
    }

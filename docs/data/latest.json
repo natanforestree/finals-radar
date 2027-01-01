@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T20:21:33Z",
+ "generatedAt": "2027-01-01T20:30:32Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-01T20:04:19Z",
  "window": {
@@ -75,7 +75,7 @@
    "delta": 68,
    "rankScore": 62549,
    "club": "UPP1E",
-   "twitch": "xtwyst"
+   "twitch": null
   },
   {
    "rank": 123,
@@ -312,14 +312,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T20:21:33Z",
-  "totalStreams": 176,
+  "checkedAt": "2027-01-01T20:30:32Z",
+  "totalStreams": 169,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "Happy New Years! Grinding",
-    "viewers": 106,
+    "viewers": 114,
     "startedAt": "2027-01-01T19:03:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 9,
@@ -328,22 +328,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "xtwyst",
-    "displayName": "xTwyst",
-    "title": "AM I FINALLY SAFE RUBY?? - RANKED W/iBloody & Lesik",
-    "viewers": 4,
-    "startedAt": "2027-01-01T18:35:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtwyst-{width}x{height}.jpg",
-    "rank": 114,
-    "name": "Twyst#7365",
-    "rankScore": 62549,
-    "matchedBy": "name"
-   },
-   {
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM // ruby ranked !sens !bundle",
-    "viewers": 41,
+    "viewers": 42,
     "startedAt": "2027-01-01T15:27:40Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 123,
@@ -355,7 +343,7 @@
     "login": "antiparty",
     "displayName": "Antiparty",
     "title": "I’m Keylo’s daddy ksrachTongue2 (sponsored by prismo) - !finalsRS !yt !discord",
-    "viewers": 56,
+    "viewers": 54,
     "startedAt": "2027-01-01T14:50:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
     "rank": 187,
@@ -374,20 +362,20 @@
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
    },
    {
-    "login": "ileviser_live",
-    "displayName": "ileviser_live",
-    "title": "Reaching RUBY using only the Spear - Day 26 | THE FINALS | S12 | RTX 5090 | 4K #26 #ReachTheFinals",
-    "viewers": 1,
-    "startedAt": "2027-01-01T19:55:04Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ileviser_live-{width}x{height}.jpg"
-   },
-   {
     "login": "egman39",
     "displayName": "EGMAN39",
     "title": "TOP 500 GRIND W/ FOLLOWERS",
     "viewers": 1,
     "startedAt": "2027-01-01T19:53:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_egman39-{width}x{height}.jpg"
+   },
+   {
+    "login": "ileviser_live",
+    "displayName": "ileviser_live",
+    "title": "Reaching RUBY using only the Spear - Day 26 | THE FINALS | S12 | RTX 5090 | 4K #26 #ReachTheFinals",
+    "viewers": 1,
+    "startedAt": "2027-01-01T19:55:04Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_ileviser_live-{width}x{height}.jpg"
    }
   ]
  },

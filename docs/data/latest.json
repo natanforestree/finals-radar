@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T02:10:32Z",
+ "generatedAt": "2027-01-01T02:20:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-01T02:03:04Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 18,
  "allActive": 195,
  "rubyShare": 0.0923,
- "steamPlayers": 9848,
+ "steamPlayers": 9818,
  "rubyCutoff": 55178,
  "grinding": [
   {
@@ -27,7 +27,7 @@
    "delta": 50,
    "rankScore": 64315,
    "club": "ABG4",
-   "twitch": "plsjax"
+   "twitch": null
   },
   {
    "rank": 73,
@@ -160,31 +160,19 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T02:10:32Z",
-  "totalStreams": 175,
+  "checkedAt": "2027-01-01T02:20:31Z",
+  "totalStreams": 174,
   "rubyLive": [
    {
     "login": "lamp",
     "displayName": "lamp",
     "title": "no plan only beer, come as you are | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 40,
+    "viewers": 84,
     "startedAt": "2027-01-01T01:57:21Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 25,
     "name": "lamp#5944",
     "rankScore": 66336,
-    "matchedBy": "name"
-   },
-   {
-    "login": "plsjax",
-    "displayName": "plsJax",
-    "title": "LATE NIGHT RANKED | 8X Ruby, TGM26 NA Closed #7, TRYING NEW VERY FAST SENS TO LOCK IN ROLLER H",
-    "viewers": 5,
-    "startedAt": "2027-01-01T00:34:43Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_plsjax-{width}x{height}.jpg",
-    "rank": 53,
-    "name": "plsJax#5938",
-    "rankScore": 64315,
     "matchedBy": "name"
    },
    {

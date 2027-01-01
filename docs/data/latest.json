@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-01T15:40:31Z",
+ "generatedAt": "2027-01-01T15:50:31Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-01T15:33:30Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 24,
  "allActive": 193,
  "rubyShare": 0.1244,
- "steamPlayers": 10505,
+ "steamPlayers": 10744,
  "rubyCutoff": 55271,
  "grinding": [
   {
@@ -208,14 +208,26 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-01T15:40:31Z",
-  "totalStreams": 81,
+  "checkedAt": "2027-01-01T15:50:31Z",
+  "totalStreams": 90,
   "rubyLive": [
+   {
+    "login": "bobiduity",
+    "displayName": "bobiduity",
+    "title": "Happy New Year | The Finals | Ruby Secured",
+    "viewers": 0,
+    "startedAt": "2027-01-01T15:43:14Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_bobiduity-{width}x{height}.jpg",
+    "rank": 108,
+    "name": "bobiduity#2959",
+    "rankScore": 62565,
+    "matchedBy": "name"
+   },
    {
     "login": "wutum",
     "displayName": "WuTum",
     "title": "TOP 8 AT TGM // ruby solo queue !sens !bundle",
-    "viewers": 28,
+    "viewers": 34,
     "startedAt": "2027-01-01T15:27:40Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_wutum-{width}x{height}.jpg",
     "rank": 117,
@@ -227,7 +239,7 @@
     "login": "antiparty",
     "displayName": "Antiparty",
     "title": "we balling - !finalsRS !yt !discord",
-    "viewers": 18,
+    "viewers": 11,
     "startedAt": "2027-01-01T14:50:34Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_antiparty-{width}x{height}.jpg",
     "rank": 191,
@@ -241,7 +253,7 @@
     "login": "niceboyx_x",
     "displayName": "NiceBoyx_x",
     "title": "Happy New Years!!! Top 500 Ruby Heavy!",
-    "viewers": 4,
+    "viewers": 6,
     "startedAt": "2027-01-01T11:58:31Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_niceboyx_x-{width}x{height}.jpg"
    }

@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T00:10:30Z",
+ "generatedAt": "2027-01-02T00:20:30Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-02T00:02:23Z",
  "window": {
@@ -10,7 +10,7 @@
  "rubyActive": 48,
  "allActive": 352,
  "rubyShare": 0.1364,
- "steamPlayers": 14624,
+ "steamPlayers": 14356,
  "rubyCutoff": 55346,
  "grinding": [
   {
@@ -115,7 +115,7 @@
    "delta": 67,
    "rankScore": 62656,
    "club": "UPP1E",
-   "twitch": "xtwyst"
+   "twitch": null
   },
   {
    "rank": 107,
@@ -400,14 +400,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-02T00:10:30Z",
-  "totalStreams": 213,
+  "checkedAt": "2027-01-02T00:20:30Z",
+  "totalStreams": 208,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "Happy New Years! Grinding",
-    "viewers": 88,
+    "viewers": 85,
     "startedAt": "2027-01-01T19:03:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 8,
@@ -419,7 +419,7 @@
     "login": "lamp",
     "displayName": "lamp",
     "title": "alternative careers for 2027: Missing Hiker, Vanished at Sea | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 107,
+    "viewers": 110,
     "startedAt": "2027-01-01T21:38:41Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
     "rank": 22,
@@ -431,7 +431,7 @@
     "login": "grad",
     "displayName": "Grad",
     "title": "35% OFF GIFTED + BONUS SUB | TRYNA GET PARTNER PLUS | !prime !newvid",
-    "viewers": 22,
+    "viewers": 37,
     "startedAt": "2027-01-01T22:55:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 39,
@@ -443,7 +443,7 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "ranked w/ stew & grad | Embark Creator | !discord !sens",
-    "viewers": 38,
+    "viewers": 41,
     "startedAt": "2027-01-01T22:52:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 49,
@@ -464,22 +464,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "xtwyst",
-    "displayName": "xTwyst",
-    "title": "AM I FINALLY SAFE RUBY?? - RANKED W/iBloody & Lesik",
-    "viewers": 1,
-    "startedAt": "2027-01-01T22:29:09Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_xtwyst-{width}x{height}.jpg",
-    "rank": 106,
-    "name": "Twyst#7365",
-    "rankScore": 62656,
-    "matchedBy": "name"
-   },
-   {
     "login": "st0nkerz_ttv",
     "displayName": "st0nkerz_ttv",
     "title": "NERF SWORD m3tz and vatira are ahh",
-    "viewers": 21,
+    "viewers": 20,
     "startedAt": "2027-01-01T21:01:39Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_st0nkerz_ttv-{width}x{height}.jpg",
     "rank": 138,
@@ -498,6 +486,18 @@
     "name": "SkreyDeen#2116",
     "rankScore": 60661,
     "matchedBy": "name"
+   },
+   {
+    "login": "def_noxttv",
+    "displayName": "def_noxTTV",
+    "title": "sum ranked maybe apex later (DROPS)",
+    "viewers": 2,
+    "startedAt": "2027-01-01T23:42:22Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
+    "rank": 378,
+    "name": "def.nox#9033",
+    "rankScore": 57915,
+    "matchedBy": "name"
    }
   ],
   "titleMentions": [
@@ -505,17 +505,9 @@
     "login": "etycolgnd",
     "displayName": "EtycoLGND",
     "title": "✅[NUEVOS DROPS]✅🔥ROAD TO RUBY QUETEPLO QUETEPLO🔥",
-    "viewers": 6,
+    "viewers": 8,
     "startedAt": "2027-01-01T18:04:29Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etycolgnd-{width}x{height}.jpg"
-   },
-   {
-    "login": "leftclicksnipe",
-    "displayName": "LeftClickSnipe",
-    "title": "Slacking on le ranked. Ruby might be cooked. Happy New year!",
-    "viewers": 5,
-    "startedAt": "2027-01-01T22:30:36Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_leftclicksnipe-{width}x{height}.jpg"
    },
    {
     "login": "chiki_147",
@@ -524,6 +516,14 @@
     "viewers": 4,
     "startedAt": "2027-01-01T22:17:35Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_chiki_147-{width}x{height}.jpg"
+   },
+   {
+    "login": "leftclicksnipe",
+    "displayName": "LeftClickSnipe",
+    "title": "Slacking on le ranked. Ruby might be cooked. Happy New year!",
+    "viewers": 4,
+    "startedAt": "2027-01-01T22:30:36Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_leftclicksnipe-{width}x{height}.jpg"
    },
    {
     "login": "ileviser_live",

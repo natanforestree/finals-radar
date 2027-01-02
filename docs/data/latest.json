@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T01:10:31Z",
+ "generatedAt": "2027-01-02T01:20:48Z",
  "season": "s12",
  "leaderboardUpdatedAt": "2027-01-02T01:03:00Z",
  "window": {
@@ -51,7 +51,7 @@
    "delta": 32,
    "rankScore": 66525,
    "club": "LUMN",
-   "twitch": "lamp"
+   "twitch": null
   },
   {
    "rank": 35,
@@ -352,14 +352,14 @@
  ],
  "twitch": {
   "enabled": true,
-  "checkedAt": "2027-01-02T01:10:31Z",
+  "checkedAt": "2027-01-02T01:20:48Z",
   "totalStreams": 194,
   "rubyLive": [
    {
     "login": "stewj",
     "displayName": "stewj",
     "title": "Happy New Years! Grinding",
-    "viewers": 88,
+    "viewers": 98,
     "startedAt": "2027-01-01T19:03:53Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_stewj-{width}x{height}.jpg",
     "rank": 8,
@@ -368,22 +368,10 @@
     "matchedBy": "name"
    },
    {
-    "login": "lamp",
-    "displayName": "lamp",
-    "title": "alternative careers for 2027: Missing Hiker, Vanished at Sea | lampischiller lampisgenerative lampisgreenlion",
-    "viewers": 102,
-    "startedAt": "2027-01-01T21:38:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_lamp-{width}x{height}.jpg",
-    "rank": 22,
-    "name": "lamp#5944",
-    "rankScore": 66525,
-    "matchedBy": "name"
-   },
-   {
     "login": "grad",
     "displayName": "Grad",
     "title": "35% OFF GIFTED + BONUS SUB | TRYNA GET PARTNER PLUS | !prime !newvid",
-    "viewers": 38,
+    "viewers": 96,
     "startedAt": "2027-01-01T22:55:12Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_grad-{width}x{height}.jpg",
     "rank": 38,
@@ -395,7 +383,7 @@
     "login": "normalize",
     "displayName": "normalize",
     "title": "ranked w/ stew & grad | Embark Creator | !discord !sens",
-    "viewers": 44,
+    "viewers": 38,
     "startedAt": "2027-01-01T22:52:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_normalize-{width}x{height}.jpg",
     "rank": 48,
@@ -419,7 +407,7 @@
     "login": "skreydeen",
     "displayName": "SkreyDeen",
     "title": "Still sick but alive",
-    "viewers": 13,
+    "viewers": 10,
     "startedAt": "2027-01-01T21:27:52Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_skreydeen-{width}x{height}.jpg",
     "rank": 232,
@@ -431,7 +419,7 @@
     "login": "def_noxttv",
     "displayName": "def_noxTTV",
     "title": "sum ranked maybe apex later (DROPS)",
-    "viewers": 3,
+    "viewers": 2,
     "startedAt": "2027-01-01T23:42:22Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_def_noxttv-{width}x{height}.jpg",
     "rank": 365,
@@ -445,7 +433,7 @@
     "login": "leftclicksnipe",
     "displayName": "LeftClickSnipe",
     "title": "Slacking on le ranked. Ruby might be cooked. Happy New year!",
-    "viewers": 7,
+    "viewers": 6,
     "startedAt": "2027-01-01T22:30:36Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_leftclicksnipe-{width}x{height}.jpg"
    },
@@ -453,25 +441,33 @@
     "login": "etycolgnd",
     "displayName": "EtycoLGND",
     "title": "✅[NUEVOS DROPS]✅🔥ROAD TO RUBY QUETEPLO QUETEPLO🔥",
-    "viewers": 5,
+    "viewers": 4,
     "startedAt": "2027-01-01T18:04:29Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_etycolgnd-{width}x{height}.jpg"
-   },
-   {
-    "login": "progamerdx1",
-    "displayName": "progamerdx1",
-    "title": "1vs1 KING The Finals top 500",
-    "viewers": 2,
-    "startedAt": "2027-01-02T00:36:41Z",
-    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
    },
    {
     "login": "novemori",
     "displayName": "Novemori",
     "title": "A NEW START! (54K) (RUBY GRIND)",
-    "viewers": 1,
+    "viewers": 3,
     "startedAt": "2027-01-01T21:45:59Z",
     "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_novemori-{width}x{height}.jpg"
+   },
+   {
+    "login": "progamerdx1",
+    "displayName": "progamerdx1",
+    "title": "1vs1 KING The Finals top 500",
+    "viewers": 1,
+    "startedAt": "2027-01-02T00:36:41Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
+   },
+   {
+    "login": "progamerdx1",
+    "displayName": "progamerdx1",
+    "title": "1vs1 KING The Finals top 500",
+    "viewers": 1,
+    "startedAt": "2027-01-02T00:36:41Z",
+    "thumbnail": "https://static-cdn.jtvnw.net/previews-ttv/live_user_progamerdx1-{width}x{height}.jpg"
    }
   ]
  },
